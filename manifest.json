@@ -1,6 +1,6 @@
 {
-  "version": "localai-3",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-3/tasks.json",
-  "sha256": "43c465b7edcc03d40f1a1336543b814b3797fd26860c360e68cae407f05bc18a",
-  "notes": "local_ai dotaz: oprava v62 cedule bedny mrizka plosina"
+  "version": "model-65",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-65/tasks.json",
+  "sha256": "f367f2871e0b33bc33d206a596224edf2568e4d906709238804bc772b39be617",
+  "notes": "v63 oprava cedule bedny naraznik plosina"
 }
