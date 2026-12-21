@@ -1,6 +1,6 @@
 {
-  "version": "model-52",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-52/tasks.json",
-  "sha256": "0afc815dc43441a228180a64f041112f5ffdb01441a301a4f137a1cb016c2f43",
-  "notes": "v50 oprava kompilace C4456"
+  "version": "model-53",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-53/tasks.json",
+  "sha256": "01512c63ad6eb1832c2a73fcbe3a422ef4f43a1c6e294c878db5d608cb86938d",
+  "notes": "v51 UV+JPEG textura 1000 MB (Qwenuv postup)"
 }
