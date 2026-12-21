@@ -1,0 +1,88 @@
+{
+  "tasks": [
+    {
+      "id": "model14c-01-compile",
+      "type": "unreal_compile",
+      "args": {
+        "timeout_seconds": 3600
+      }
+    },
+    {
+      "id": "model14c-02-garaz",
+      "type": "unreal_run",
+      "depends_on": [
+        "model14c-01-compile"
+      ],
+      "args": {
+        "seconds": 30,
+        "screenshot": "model-14-garaz.png"
+      }
+    },
+    {
+      "id": "model14c-03-pribram",
+      "type": "unreal_run",
+      "depends_on": [
+        "model14c-01-compile"
+      ],
+      "args": {
+        "seconds": 30,
+        "screenshot": "model-14-pribram.png"
+      }
+    },
+    {
+      "id": "model14c-04-mesto",
+      "type": "unreal_run",
+      "depends_on": [
+        "model14c-01-compile"
+      ],
+      "args": {
+        "seconds": 30,
+        "screenshot": "model-14-mesto.png"
+      }
+    },
+    {
+      "id": "model14c-05-svata",
+      "type": "unreal_run",
+      "depends_on": [
+        "model14c-01-compile"
+      ],
+      "args": {
+        "seconds": 30,
+        "screenshot": "model-14-svata.png"
+      }
+    },
+    {
+      "id": "model14c-06-litavka",
+      "type": "unreal_run",
+      "depends_on": [
+        "model14c-01-compile"
+      ],
+      "args": {
+        "seconds": 30,
+        "screenshot": "model-14-litavka.png"
+      }
+    },
+    {
+      "id": "model14c-07-noviny",
+      "type": "unreal_run",
+      "depends_on": [
+        "model14c-01-compile"
+      ],
+      "args": {
+        "seconds": 30,
+        "screenshot": "model-14-noviny.png"
+      }
+    },
+    {
+      "id": "model14c-08-dily",
+      "type": "unreal_run",
+      "depends_on": [
+        "model14c-01-compile"
+      ],
+      "args": {
+        "seconds": 30,
+        "screenshot": "model-14-dily.png"
+      }
+    }
+  ]
+}
