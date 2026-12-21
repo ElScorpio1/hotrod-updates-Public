@@ -1,1 +1,6 @@
-{"notes":"Test auto-agenta: jediny ping ukol test-auto-01.","package_url":"https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/test-auto/tasks.json","sha256":"ccbfc4e20260c7dab6c95fa7b184bed85fe3f260cec4a73086b51f2e6b883e6c","version":"test-auto"}
+{
+  "version": "model-14-cast1",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-14-cast1/tasks.json",
+  "sha256": "d335de3a33139ef7951b800a582b2438e6b103d1b8fd2bade3d585d4f005345d",
+  "notes": "Model-14 cast 1/4: zapis souboru."
+}
