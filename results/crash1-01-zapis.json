@@ -1,0 +1,16 @@
+{
+  "id": "crash1-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T01:44:31+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 71535,
+        "sha256": "b193a7f3369b8f74"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T01:44:31+00:00"
+}
