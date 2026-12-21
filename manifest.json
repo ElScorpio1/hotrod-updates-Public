@@ -1,6 +1,6 @@
 {
-  "version": "model-56",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-56/tasks.json",
-  "sha256": "e5922ef63ba0bbdb662b1c6f50d84109f5d066491c67b3b6c1dc336b29762b39",
-  "notes": "v54 skla+detaily snap na mesh, sedy chrom"
+  "version": "model-57",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-57/tasks.json",
+  "sha256": "b00ee5d1d5ff12c83fd8cdbb805abab81d53925dab0489367c2b8c3d3df6ef7b",
+  "notes": "v55 tmave sklo, sedy chrom pres MP.Color, tenke bile boky"
 }
