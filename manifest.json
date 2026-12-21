@@ -1,6 +1,6 @@
 {
-  "version": "model-39",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-39/tasks.json",
-  "sha256": "d90ddd4fd7668290b3f38564b266076ee28bf7829440c1523f658c4c41216279",
-  "notes": "model-39 textury jemnejsi kontrast, strechy, obloha, zrcatko"
+  "version": "model-40",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-40/tasks.json",
+  "sha256": "3d594f9e14bd01babab45d6285015dbbb7fbc8495f3d770b959224077f2df13f",
+  "notes": "model-40 taskove strechy, svetla obloha, stromy, tmava okna, zrcatko, lak"
 }
