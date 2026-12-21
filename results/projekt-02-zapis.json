@@ -1,0 +1,91 @@
+{
+  "id": "projekt-02-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T00:54:48+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Config/DefaultEngine.ini",
+        "bytes": 724,
+        "sha256": "a11c6d1ac2f60036"
+      },
+      {
+        "path": "Config/DefaultGame.ini",
+        "bytes": 279,
+        "sha256": "c2405ee48e030dfb"
+      },
+      {
+        "path": "Config/DefaultInput.ini",
+        "bytes": 654,
+        "sha256": "475e9905d8010df7"
+      },
+      {
+        "path": "Content/Maps/README.txt",
+        "bytes": 210,
+        "sha256": "d293081d47186af6"
+      },
+      {
+        "path": "HotRod.uproject",
+        "bytes": 346,
+        "sha256": "13a0733438b4bee6"
+      },
+      {
+        "path": "Source/HotRod.Target.cs",
+        "bytes": 368,
+        "sha256": "f659e65c9e22ffa3"
+      },
+      {
+        "path": "Source/HotRod/HotRod.Build.cs",
+        "bytes": 366,
+        "sha256": "0c56cc95f525d608"
+      },
+      {
+        "path": "Source/HotRod/HotRod.cpp",
+        "bytes": 129,
+        "sha256": "572ff53fadcc00ea"
+      },
+      {
+        "path": "Source/HotRod/HotRod.h",
+        "bytes": 39,
+        "sha256": "021d1e841155967a"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 9088,
+        "sha256": "73ecd55ae45447e7"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.h",
+        "bytes": 1745,
+        "sha256": "7d3b5945233619bf"
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 9119,
+        "sha256": "f78ab7538d3eb658"
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.h",
+        "bytes": 478,
+        "sha256": "06ab0a0928849ca2"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 1559,
+        "sha256": "4fe57caa9a9b5820"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.h",
+        "bytes": 665,
+        "sha256": "409aec87b85c35fc"
+      },
+      {
+        "path": "Source/HotRodEditor.Target.cs",
+        "bytes": 382,
+        "sha256": "aba80ba681f1c606"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T00:54:48+00:00"
+}
