@@ -1,8 +1,16 @@
 {
   "id": "model14b-07-noviny",
   "type": "unreal_run",
-  "started_at": "2026-12-21T09:42:24+00:00",
-  "status": "blocked_or_failed",
-  "error": "Zavislosti nesplneny: ['model14b-01-compile']",
-  "finished_at": "2026-12-21T09:42:24+00:00"
+  "started_at": "2026-12-21T09:45:48+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "artifacts": [
+      "results/artifacts/model-14-noviny.png"
+    ],
+    "screenshot_exists": true
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T09:46:30+00:00"
 }
