@@ -1,6 +1,6 @@
 {
-  "version": "model-18",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-18/tasks.json",
-  "sha256": "76dca122e1f1238521c6aaee7459705da88ca0fce10b8162983fa2380bd39aaa",
-  "notes": "model-18: bez normal mapy, zem, garaz"
+  "version": "model-19",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-19/tasks.json",
+  "sha256": "0f5b9ea57b069c84eb2e7243a30c4f99c36d215af8f1a58d0cf71a3128f2829a",
+  "notes": "model-19: ambient, fill, zem normala"
 }
