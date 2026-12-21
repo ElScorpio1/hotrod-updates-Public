@@ -1,6 +1,6 @@
 {
-  "version": "model-46",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-46/tasks.json",
-  "sha256": "79ae4811de59f479164bf4d366e13cf3ca9884e064ecc4a11dfdaa210c3bde5d",
-  "notes": "model-46 kontrast stinovani, textura omitky, fasady, lak"
+  "version": "compute-ping-1",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/compute-ping-1/tasks.json",
+  "sha256": "c0a35911f9106b97e8e19c8655dab6474ffbc288cd72b0575fb2d7f0a40c10e4",
+  "notes": "ping_compute test vypocetniho agenta"
 }
