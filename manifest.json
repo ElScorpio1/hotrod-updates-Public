@@ -1,6 +1,6 @@
 {
-  "version": "localai-4",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-4/tasks.json",
-  "sha256": "8331f6b80011e0d8593445ed9b9aa81608cc56355dfc6f9a95fbc8e3ac19d070",
-  "notes": "local_ai dotaz oprava v63 cele"
+  "version": "model-66",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-66/tasks.json",
+  "sha256": "ecef52b6a5efa07c6bd9cab5d46889cb488197c7f46db37d956eaed2cad7b439",
+  "notes": "v64 oprava v63 cele + VSM vypnuto"
 }
