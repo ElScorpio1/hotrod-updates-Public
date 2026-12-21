@@ -1,6 +1,6 @@
 {
-  "version": "model-44",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-44/tasks.json",
-  "sha256": "a88bc17a4e235fea913d5be87f1931f377bd6c1d54ed7e1a427059c6071ddf81",
-  "notes": "model-44 svetlo, delsi cekani na shadery"
+  "version": "model-45",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-45/tasks.json",
+  "sha256": "5ba7cc2608d66f5379987bf065d9f3659dddd2f87027b9c03ceae97dc42552ff",
+  "notes": "model-45 slunecni stinovani v shaderu, fresnel lak"
 }
