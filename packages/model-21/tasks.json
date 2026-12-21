@@ -1,0 +1,1 @@
+{"tasks": [{"id": "model21-01-pribram", "type": "unreal_run", "args": {"seconds": 90, "screenshot": "model-21-pribram.png"}}, {"id": "model21-02-mesto", "type": "unreal_run", "args": {"seconds": 90, "screenshot": "model-21-mesto.png"}}, {"id": "model21-03-garaz", "type": "unreal_run", "args": {"seconds": 90, "screenshot": "model-21-garaz.png"}}]}
