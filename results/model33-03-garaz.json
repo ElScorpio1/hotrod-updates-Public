@@ -1,0 +1,16 @@
+{
+  "id": "model33-03-garaz",
+  "type": "unreal_run",
+  "started_at": "2026-12-21T12:36:49+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "artifacts": [
+      "results/artifacts/model-33-garaz.png"
+    ],
+    "screenshot_exists": true
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T12:38:01+00:00"
+}
