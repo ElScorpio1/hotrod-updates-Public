@@ -1,0 +1,12 @@
+{
+  "id": "compute-install-2",
+  "type": "install_compute",
+  "started_at": "2026-12-21T19:52:13+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "Plan instalace do: C:\\AI unreal a pokusy\\HotRodBridge\\compute\nPOZOR: tenhle Python je 3.15.2. Blender, ffmpeg a Meshroom pujdou, ale AI cast (Hunyuan) preskakuji: potrebuje Python 3.11 nebo 3.12 vedle nej.\nBlender uz je v compute/blender, preskakuji.\nffmpeg uz je v compute/ffmpeg, preskakuji.\nHunyuan/AI preskakuji cele: tenhle Python je 3.15.2, potrebuje 3.11 nebo 3.12 vedle nej.\nMeshroom zatim chybi: stahni 2025.1.0 pro Windows z\nhttps://github.com/alicevision/Meshroom/releases\na rozbal do compute/meshroom/ (musi tam byt meshroom_batch.exe).\nSouhrn: Blender=OK; ffmpeg=OK; Hunyuan/AI=OK\nINSTALL_COMPUTE_OK\n",
+    "stderr": ""
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T19:52:13+00:00"
+}
