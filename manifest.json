@@ -1,6 +1,6 @@
 {
-  "version": "model-21",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-21/tasks.json",
-  "sha256": "b8b50c1d08ba3131c28114a55ef648ae00a0d52009fd89d4abe59e2b28e61379",
-  "notes": "model-21: jen screenshoty 90s, shader cache"
+  "version": "model-22",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-22/tasks.json",
+  "sha256": "670cca3a4232b2db8a80a177df23962be3addd0eb52bb3478e4c7c155a05076b",
+  "notes": "model-22 emissive test"
 }
