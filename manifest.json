@@ -1,6 +1,6 @@
 {
-  "version": "model-40",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-40/tasks.json",
-  "sha256": "3d594f9e14bd01babab45d6285015dbbb7fbc8495f3d770b959224077f2df13f",
-  "notes": "model-40 taskove strechy, svetla obloha, stromy, tmava okna, zrcatko, lak"
+  "version": "model-41",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-41/tasks.json",
+  "sha256": "d6369c623cf8eb98792db897d5e3e0368679a1f8c5da082a35363d12e3987b24",
+  "notes": "model-41 okna sklo pred ramem, bez zrcatka, jemnejsi strechy/fasady/stromy/mraky/lak"
 }
