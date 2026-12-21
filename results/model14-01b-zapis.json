@@ -1,0 +1,71 @@
+{
+  "id": "model14-01b-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T09:21:12+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodTextureData3.h",
+        "bytes": 893508,
+        "sha256": "e93472c9a3e90535"
+      },
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData.h",
+        "bytes": 325141,
+        "sha256": "f65bc6a39a29fc74"
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 268695,
+        "sha256": "af2135b8c9d3e505"
+      },
+      {
+        "path": "Source/HotRod/HotRodSoundData.h",
+        "bytes": 241587,
+        "sha256": "80c31721cc397970"
+      },
+      {
+        "path": "Source/HotRod/HotRodMaterials.cpp",
+        "bytes": 20496,
+        "sha256": "05abd3cc468ae92b"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.h",
+        "bytes": 10440,
+        "sha256": "4a088e4d98eb7ef0"
+      },
+      {
+        "path": "Source/HotRod/HotRodPlayerController.cpp",
+        "bytes": 4927,
+        "sha256": "85fe0cd2f9168bc5"
+      },
+      {
+        "path": "README-PRIBRAM-OSM.md",
+        "bytes": 3136,
+        "sha256": "cc2590f2755bf102"
+      },
+      {
+        "path": "Source/HotRod/HotRodSound.h",
+        "bytes": 1969,
+        "sha256": "85aa193bdb38eccb"
+      },
+      {
+        "path": "Config/DefaultInput.ini",
+        "bytes": 757,
+        "sha256": "9ecec0ddc1272324"
+      },
+      {
+        "path": "Source/HotRod/HotRod.Build.cs",
+        "bytes": 405,
+        "sha256": "8f0481547b04bab0"
+      },
+      {
+        "path": "Source/HotRod.Target.cs",
+        "bytes": 368,
+        "sha256": "f659e65c9e22ffa3"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T09:21:12+00:00"
+}
