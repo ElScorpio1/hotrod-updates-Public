@@ -1,6 +1,6 @@
 {
-  "version": "model-36",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-36/tasks.json",
-  "sha256": "b3a8f75694eb8ed95f0232e0b8eda3c8f9eb43a65d4ee2b35cce53fa5f088c4e",
-  "notes": "model-36 svetla obloha, overeni noviny+kokpit"
+  "version": "model-37",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-37/tasks.json",
+  "sha256": "3bac4fe909cd5baac234118bb645ac5e9e16c26dc96fb033c451f3f42ca07b42",
+  "notes": "model-37 textury dvou-skalove, mensi opakovani, svetla obloha"
 }
