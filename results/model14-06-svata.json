@@ -1,8 +1,16 @@
 {
   "id": "model14-06-svata",
   "type": "unreal_run",
-  "started_at": "2026-12-21T09:31:26+00:00",
-  "status": "blocked_or_failed",
-  "error": "Zavislosti nesplneny: ['model14-02-compile']",
-  "finished_at": "2026-12-21T09:31:26+00:00"
+  "started_at": "2026-12-21T09:33:28+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "artifacts": [
+      "results/artifacts/model-14-svata.png"
+    ],
+    "screenshot_exists": true
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T09:34:09+00:00"
 }
