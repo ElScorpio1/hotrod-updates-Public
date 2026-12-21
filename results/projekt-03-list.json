@@ -1,0 +1,80 @@
+{
+  "id": "projekt-03-list",
+  "type": "list_files",
+  "started_at": "2026-12-21T00:54:48+00:00",
+  "output": {
+    "files": [
+      {
+        "path": "AHOJ_JANE.txt",
+        "bytes": 153
+      },
+      {
+        "path": "Config/DefaultEngine.ini",
+        "bytes": 724
+      },
+      {
+        "path": "Config/DefaultGame.ini",
+        "bytes": 279
+      },
+      {
+        "path": "Config/DefaultInput.ini",
+        "bytes": 654
+      },
+      {
+        "path": "Content/Maps/README.txt",
+        "bytes": 210
+      },
+      {
+        "path": "HotRod.uproject",
+        "bytes": 346
+      },
+      {
+        "path": "Source/HotRod/HotRod.Build.cs",
+        "bytes": 366
+      },
+      {
+        "path": "Source/HotRod/HotRod.cpp",
+        "bytes": 129
+      },
+      {
+        "path": "Source/HotRod/HotRod.h",
+        "bytes": 39
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 9088
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.h",
+        "bytes": 1745
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 9119
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.h",
+        "bytes": 478
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 1559
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.h",
+        "bytes": 665
+      },
+      {
+        "path": "Source/HotRod.Target.cs",
+        "bytes": 368
+      },
+      {
+        "path": "Source/HotRodEditor.Target.cs",
+        "bytes": 382
+      }
+    ],
+    "count": 17
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T00:54:48+00:00"
+}
