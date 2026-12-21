@@ -1,6 +1,6 @@
 {
-  "version": "model-65",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-65/tasks.json",
-  "sha256": "f367f2871e0b33bc33d206a596224edf2568e4d906709238804bc772b39be617",
-  "notes": "v63 oprava cedule bedny naraznik plosina"
+  "version": "localai-4",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-4/tasks.json",
+  "sha256": "8331f6b80011e0d8593445ed9b9aa81608cc56355dfc6f9a95fbc8e3ac19d070",
+  "notes": "local_ai dotaz oprava v63 cele"
 }
