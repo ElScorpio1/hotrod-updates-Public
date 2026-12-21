@@ -1,6 +1,6 @@
 {
-  "version": "model-14e",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-14e/tasks.json",
-  "sha256": "ace103df38c3fd21073f93293ead17054cccaaddc4c1c6251b27b65613c8bdef",
-  "notes": "Model-14e: oprava Max3 float/double a Headline shadow, compile a 7 screenshotu."
+  "version": "model-14f",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-14f/tasks.json",
+  "sha256": "949dff9fea4a60ebee1a09a1ac13c826f520ef8a23980329d24dd29cd890952f",
+  "notes": "Model-14f: oprava UBrushComponent Cast, compile a 7 screenshotu."
 }
