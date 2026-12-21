@@ -1,0 +1,8 @@
+{
+  "id": "model14e-03-garaz",
+  "type": "unreal_run",
+  "started_at": "2026-12-21T10:03:19+00:00",
+  "status": "blocked_or_failed",
+  "error": "Zavislosti nesplneny: ['model14e-02-compile']",
+  "finished_at": "2026-12-21T10:03:19+00:00"
+}
