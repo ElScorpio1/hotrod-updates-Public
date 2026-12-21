@@ -1,6 +1,6 @@
 {
-  "version": "model-14d",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-14d/tasks.json",
-  "sha256": "00cdc3d4c78337a441f5cffca32150c1a673c4b41b14ae6c0c0169f78ee29850",
-  "notes": "Model-14d: oprava compile chyb (MouseScrollUp/Down, u8 literaly), compile a 7 screenshotu."
+  "version": "model-14e",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-14e/tasks.json",
+  "sha256": "ace103df38c3fd21073f93293ead17054cccaaddc4c1c6251b27b65613c8bdef",
+  "notes": "Model-14e: oprava Max3 float/double a Headline shadow, compile a 7 screenshotu."
 }
