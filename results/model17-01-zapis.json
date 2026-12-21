@@ -1,0 +1,21 @@
+{
+  "id": "model17-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T10:40:51+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 271606,
+        "sha256": "212792505872cfcb"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 100914,
+        "sha256": "be103cf01c67b254"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T10:40:51+00:00"
+}
