@@ -1,0 +1,21 @@
+{
+  "id": "okoli1-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T01:55:11+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 73873,
+        "sha256": "14857b4106384c80"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 73898,
+        "sha256": "47f653b5781095c7"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T01:55:11+00:00"
+}
