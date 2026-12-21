@@ -1,0 +1,16 @@
+{
+  "id": "model28-04-mesto",
+  "type": "unreal_run",
+  "started_at": "2026-12-21T12:01:05+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "artifacts": [
+      "results/artifacts/model-28-mesto.png"
+    ],
+    "screenshot_exists": true
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T12:01:59+00:00"
+}
