@@ -1,6 +1,6 @@
 {
-  "version": "model-51",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-51/tasks.json",
-  "sha256": "28da69efbd19a85d2f42a0e9500498a46eca2e2d8f718346a5fd2b908efcc53e",
-  "notes": "v50 exterier 1000MB: winding, two-sided lak, sytost barev, fresnel"
+  "version": "model-52",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-52/tasks.json",
+  "sha256": "0afc815dc43441a228180a64f041112f5ffdb01441a301a4f137a1cb016c2f43",
+  "notes": "v50 oprava kompilace C4456"
 }
