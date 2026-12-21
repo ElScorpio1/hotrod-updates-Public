@@ -1,6 +1,6 @@
 {
-  "version": "model-22",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-22/tasks.json",
-  "sha256": "670cca3a4232b2db8a80a177df23962be3addd0eb52bb3478e4c7c155a05076b",
-  "notes": "model-22 emissive test"
+  "version": "model-23",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-23/tasks.json",
+  "sha256": "4095315790730f5ede472591d24e797f0ce04da004876e61c747eacced864e66",
+  "notes": "model-23 PBR2 emissive param"
 }
