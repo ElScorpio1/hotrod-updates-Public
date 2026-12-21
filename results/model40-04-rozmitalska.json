@@ -1,0 +1,16 @@
+{
+  "id": "model40-04-rozmitalska",
+  "type": "unreal_run",
+  "started_at": "2026-12-21T13:27:01+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "artifacts": [
+      "results/artifacts/model-40-rozmitalska.png"
+    ],
+    "screenshot_exists": true
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T13:27:59+00:00"
+}
