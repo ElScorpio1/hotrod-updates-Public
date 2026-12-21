@@ -1,0 +1,76 @@
+{
+  "id": "hra1-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T01:24:18+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "HotRod.uproject",
+        "bytes": 458,
+        "sha256": "afcf50ffbd7fa776"
+      },
+      {
+        "path": "Config/DefaultInput.ini",
+        "bytes": 757,
+        "sha256": "9ecec0ddc1272324"
+      },
+      {
+        "path": "Source/HotRod/HotRodTypes.h",
+        "bytes": 2168,
+        "sha256": "db477d9d1a7893f0"
+      },
+      {
+        "path": "Source/HotRod/HotRodSaveGame.h",
+        "bytes": 992,
+        "sha256": "9f093204e2811126"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.h",
+        "bytes": 4695,
+        "sha256": "d928311932c0c65b"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 33944,
+        "sha256": "707734e81c26c19a"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.h",
+        "bytes": 3834,
+        "sha256": "1443c08a161fd43b"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 35365,
+        "sha256": "e64ef9ac9686d045"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.h",
+        "bytes": 2060,
+        "sha256": "d374d36518fdc23c"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 18432,
+        "sha256": "4b1dd742c5d6ff7c"
+      },
+      {
+        "path": "Source/HotRod/HotRodPlayerController.h",
+        "bytes": 741,
+        "sha256": "affdad12c129aab9"
+      },
+      {
+        "path": "Source/HotRod/HotRodPlayerController.cpp",
+        "bytes": 2882,
+        "sha256": "9401cc0727cf5acb"
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 11787,
+        "sha256": "ae5ac5e954330659"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T01:24:18+00:00"
+}
