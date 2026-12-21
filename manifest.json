@@ -1,6 +1,6 @@
 {
-  "version": "model-60",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-60/tasks.json",
-  "sha256": "1a03b7b3ec9c0e3009c9ca129108df857f3ec5e6d227012e02695004bd73400c",
-  "notes": "v58 sklo Unlit + chrom fresnel (znovu, Live Coding blokoval compile)"
+  "version": "model-61",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-61/tasks.json",
+  "sha256": "b7019b8c9371fc941fc445f0b09f55463ed1f4356e376fc544b0e108fb5bd4d4",
+  "notes": "v59 komplet detaily vcetne narazniku, snap raycast"
 }
