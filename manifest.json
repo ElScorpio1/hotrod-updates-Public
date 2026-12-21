@@ -1,6 +1,6 @@
 {
-  "version": "model-35",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-35/tasks.json",
-  "sha256": "46840591a0abfffd83613aa81911c02819e16c641b4193d43b5bdf17239a701a",
-  "notes": "model-35 garaz teple barvy, paint/metal unlit"
+  "version": "model-36",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-36/tasks.json",
+  "sha256": "b3a8f75694eb8ed95f0232e0b8eda3c8f9eb43a65d4ee2b35cce53fa5f088c4e",
+  "notes": "model-36 svetla obloha, overeni noviny+kokpit"
 }
