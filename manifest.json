@@ -1,6 +1,6 @@
 {
-  "version": "model-48",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-48/tasks.json",
-  "sha256": "7bafb655cccd5ccc6c45049c386c7ce74040e94fe5da7ad5086b482987c6bdfe",
-  "notes": "fix float literals"
+  "version": "model-49",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-49/tasks.json",
+  "sha256": "154773a39baccbf0876cb62b5b98747cb853b402d05bba665fe78c001fe07b8a",
+  "notes": "v48 stamp + MB render images"
 }
