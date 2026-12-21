@@ -1,6 +1,6 @@
 {
-  "version": "model-55",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-55/tasks.json",
-  "sha256": "8a439b2fdfc4001e6dd5743baca21e89d445fdff49504c07bd05ec4eabef557e",
-  "notes": "v53 skla + detaily 1000 MB (Qwen postup)"
+  "version": "model-56",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-56/tasks.json",
+  "sha256": "e5922ef63ba0bbdb662b1c6f50d84109f5d066491c67b3b6c1dc336b29762b39",
+  "notes": "v54 skla+detaily snap na mesh, sedy chrom"
 }
