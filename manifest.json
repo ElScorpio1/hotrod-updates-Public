@@ -1,6 +1,6 @@
 {
-  "version": "model-26",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-26/tasks.json",
-  "sha256": "0cb30ada8170447f6d7c2da30d90d306c8b57db9eb35ae70ed9fb9a9f1b1f1c6",
-  "notes": "model-26 PBR3"
+  "version": "model-27",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-27/tasks.json",
+  "sha256": "d260487020371f6727b310648c1bcd2dcda84f0bbb456ffcae4b9514f25971f5",
+  "notes": "model-27 bez stinu + kokpit"
 }
