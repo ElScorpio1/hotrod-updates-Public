@@ -1,6 +1,6 @@
 {
-  "version": "model-14c",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-14c/tasks.json",
-  "sha256": "9baea1261a1ac7862897fb5c6419343aec596aedb983f72c7a2408bf0001f7d4",
-  "notes": "Model-14 retry c: jen compile a 7 screenshotu po zavreni Unreal Editoru (Live Coding blokoval compile, screenshoty byly stare v9)."
+  "version": "model-14d",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-14d/tasks.json",
+  "sha256": "00cdc3d4c78337a441f5cffca32150c1a673c4b41b14ae6c0c0169f78ee29850",
+  "notes": "Model-14d: oprava compile chyb (MouseScrollUp/Down, u8 literaly), compile a 7 screenshotu."
 }
