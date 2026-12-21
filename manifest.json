@@ -1,6 +1,6 @@
 {
-  "version": "model-15",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-15/tasks.json",
-  "sha256": "7ec04feae53f25cb92ef18b84ea2a14664a9ccd1a233bfa5e7ad5cd7686ecbf6",
-  "notes": "model-15: teren/zeme, svetlo, garaz uvnitr, noviny na stole"
+  "version": "model-16",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-16/tasks.json",
+  "sha256": "605440dab0d83154a83e45762592802fb7c0ee409b686b9131db784e6c7166fc",
+  "notes": "model-16: slunce/skylight, mraky vys, garaz bez budov pres ni"
 }
