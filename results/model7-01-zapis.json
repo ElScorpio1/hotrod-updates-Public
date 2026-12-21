@@ -1,0 +1,186 @@
+{
+  "id": "model7-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T03:13:27+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "README-model.md",
+        "bytes": 6924,
+        "sha256": "297bad8c39689b05"
+      },
+      {
+        "path": "README-zvuk.md",
+        "bytes": 2810,
+        "sha256": "1def3ba16fe69408"
+      },
+      {
+        "path": "README-PRIBRAM-OSM.md",
+        "bytes": 1300,
+        "sha256": "eb8218a2db4cd197"
+      },
+      {
+        "path": "HotRod.uproject",
+        "bytes": 653,
+        "sha256": "b7ca058f3dbb0873"
+      },
+      {
+        "path": "Source/HotRod.Target.cs",
+        "bytes": 368,
+        "sha256": "f659e65c9e22ffa3"
+      },
+      {
+        "path": "Source/HotRodEditor.Target.cs",
+        "bytes": 382,
+        "sha256": "aba80ba681f1c606"
+      },
+      {
+        "path": "Config/DefaultEngine.ini",
+        "bytes": 724,
+        "sha256": "a11c6d1ac2f60036"
+      },
+      {
+        "path": "Config/DefaultGame.ini",
+        "bytes": 279,
+        "sha256": "c2405ee48e030dfb"
+      },
+      {
+        "path": "Config/DefaultInput.ini",
+        "bytes": 757,
+        "sha256": "9ecec0ddc1272324"
+      },
+      {
+        "path": "Source/HotRod/DinerMotelMeshData.h",
+        "bytes": 329316,
+        "sha256": "83f81b4cb3cd44df"
+      },
+      {
+        "path": "Source/HotRod/GasStationMeshData.h",
+        "bytes": 318587,
+        "sha256": "45f0c484f9e06d52"
+      },
+      {
+        "path": "Source/HotRod/HotRod.Build.cs",
+        "bytes": 405,
+        "sha256": "8f0481547b04bab0"
+      },
+      {
+        "path": "Source/HotRod/HotRod.cpp",
+        "bytes": 129,
+        "sha256": "572ff53fadcc00ea"
+      },
+      {
+        "path": "Source/HotRod/HotRod.h",
+        "bytes": 39,
+        "sha256": "021d1e841155967a"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 126753,
+        "sha256": "10e9144d4d24095a"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.h",
+        "bytes": 9605,
+        "sha256": "5e90485a41ec9b9d"
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvMeshData.h",
+        "bytes": 730,
+        "sha256": "a4f4977b322e1b14"
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 190330,
+        "sha256": "ea4fc9845d53baf9"
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.h",
+        "bytes": 2180,
+        "sha256": "3c3a41ecc78d5ba2"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 90132,
+        "sha256": "3c3171a121980ddb"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.h",
+        "bytes": 9705,
+        "sha256": "aa7ed6c8e9e53f63"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 60122,
+        "sha256": "03f03bf38dbe48b1"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.h",
+        "bytes": 3450,
+        "sha256": "72ff27bd4f4cec8e"
+      },
+      {
+        "path": "Source/HotRod/HotRodPlayerController.cpp",
+        "bytes": 3185,
+        "sha256": "c239a5a62509dfd7"
+      },
+      {
+        "path": "Source/HotRod/HotRodPlayerController.h",
+        "bytes": 741,
+        "sha256": "affdad12c129aab9"
+      },
+      {
+        "path": "Source/HotRod/HotRodSaveGame.h",
+        "bytes": 1394,
+        "sha256": "6b99c048ca668428"
+      },
+      {
+        "path": "Source/HotRod/HotRodSound.cpp",
+        "bytes": 12588,
+        "sha256": "734827a5d58c6810"
+      },
+      {
+        "path": "Source/HotRod/HotRodSound.h",
+        "bytes": 1969,
+        "sha256": "85aa193bdb38eccb"
+      },
+      {
+        "path": "Source/HotRod/HotRodSoundData.h",
+        "bytes": 241587,
+        "sha256": "80c31721cc397970"
+      },
+      {
+        "path": "Source/HotRod/HotRodTypes.h",
+        "bytes": 2222,
+        "sha256": "6781c1b6e635e5f3"
+      },
+      {
+        "path": "Source/HotRod/PribramOsmData.h",
+        "bytes": 51607,
+        "sha256": "2c385ca1d4330ee3"
+      },
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData.h",
+        "bytes": 325141,
+        "sha256": "f65bc6a39a29fc74"
+      },
+      {
+        "path": "Source/HotRod/Skoda120MeshData.h",
+        "bytes": 239360,
+        "sha256": "df81d4910cd273d7"
+      },
+      {
+        "path": "Source/HotRod/HotRodMaterials.h",
+        "bytes": 1669,
+        "sha256": "a2d940dcfd754c97"
+      },
+      {
+        "path": "Source/HotRod/HotRodMaterials.cpp",
+        "bytes": 6036,
+        "sha256": "b96df6e065b26a22"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T03:13:27+00:00"
+}
