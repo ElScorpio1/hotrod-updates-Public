@@ -1,0 +1,17 @@
+{
+  "id": "meshy-render-1",
+  "type": "blender_render",
+  "started_at": "2026-12-21T20:02:49+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "21:02:51 | INFO: Data are loaded, start creating Blender stuff\n21:02:51 | INFO: Blender create Mesh node mesh\n21:02:51 | INFO: glTF import finished in 0.04s\nBlender 4.2.8 LTS (hash 7685fdbb99ae built 2025-03-18 01:34:37)\nFra:1 Mem:79.07M (Peak 86.42M) | Time:00:16.05 | Rendering 1 / 64 samples\nFra:1 Mem:79.07M (Peak 86.42M) | Time:00:16.54 | Rendering 25 / 64 samples\nFra:1 Mem:79.07M (Peak 86.42M) | Time:00:16.74 | Rendering 50 / 64 samples\nFra:1 Mem:79.07M (Peak 86.42M) | Time:00:16.75 | Rendering 64 / 64 samples\nSaved: 'C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results\\meshy-model-zepredu.png'\nTime: 00:16.93 (Saving: 00:00.15)\n\nFra:1 Mem:79.07M (Peak 86.50M) | Time:00:00.03 | Rendering 1 / 64 samples\nFra:1 Mem:79.07M (Peak 86.50M) | Time:00:00.06 | Rendering 25 / 64 samples\nFra:1 Mem:79.07M (Peak 86.50M) | Time:00:00.08 | Rendering 50 / 64 samples\nFra:1 Mem:79.07M (Peak 86.50M) | Time:00:00.10 | Rendering 64 / 64 samples\nSaved: 'C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results\\meshy-model-zboku.png'\nTime: 00:00.20 (Saving: 00:00.07)\n\nFra:1 Mem:79.07M (Peak 86.50M) | Time:00:00.03 | Rendering 1 / 64 samples\nFra:1 Mem:79.07M (Peak 86.50M) | Time:00:00.06 | Rendering 25 / 64 samples\nFra:1 Mem:79.07M (Peak 86.50M) | Time:00:00.08 | Rendering 50 / 64 samples\nFra:1 Mem:79.07M (Peak 86.50M) | Time:00:00.09 | Rendering 64 / 64 samples\nSaved: 'C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results\\meshy-model-zezadu.png'\nTime: 00:00.20 (Saving: 00:00.08)\n\nRENDER_OK zepredu C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results\\meshy-model-zepredu.png\nRENDER_OK zboku C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results\\meshy-model-zboku.png\nRENDER_OK zezadu C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results\\meshy-model-zezadu.png\nBLENDER_RENDER_OK\n\nBlender quit\n",
+    "stderr": "TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize\n",
+    "renders": [
+      "compute/results/meshy-model-zepredu.png",
+      "compute/results/meshy-model-zboku.png",
+      "compute/results/meshy-model-zezadu.png"
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T20:03:08+00:00"
+}
