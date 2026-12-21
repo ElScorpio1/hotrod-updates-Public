@@ -1,0 +1,13 @@
+{
+  "id": "localai-3",
+  "type": "local_ai",
+  "started_at": "2026-12-21T23:37:21+00:00",
+  "output": {
+    "model": "qwen3.5:35b",
+    "response": "",
+    "eval_count": 3654,
+    "total_duration_ns": 87180863300
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T23:38:48+00:00"
+}
