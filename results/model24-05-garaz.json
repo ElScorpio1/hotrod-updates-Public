@@ -1,0 +1,16 @@
+{
+  "id": "model24-05-garaz",
+  "type": "unreal_run",
+  "started_at": "2026-12-21T11:36:13+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "artifacts": [
+      "results/artifacts/model-24-garaz.png"
+    ],
+    "screenshot_exists": true
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T11:37:06+00:00"
+}
