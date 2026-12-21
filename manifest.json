@@ -1,6 +1,6 @@
 {
-  "version": "model-43",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-43/tasks.json",
-  "sha256": "02319b543de20db2237ba2dc19f8b53684c39c219056d1d23cbe8453e19d3d5f",
-  "notes": "model-43 svetlo stiny clearcoat lak"
+  "version": "model-44",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-44/tasks.json",
+  "sha256": "a88bc17a4e235fea913d5be87f1931f377bd6c1d54ed7e1a427059c6071ddf81",
+  "notes": "model-44 svetlo, delsi cekani na shadery"
 }
