@@ -1,6 +1,6 @@
 {
-  "version": "model-45",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-45/tasks.json",
-  "sha256": "5ba7cc2608d66f5379987bf065d9f3659dddd2f87027b9c03ceae97dc42552ff",
-  "notes": "model-45 slunecni stinovani v shaderu, fresnel lak"
+  "version": "model-46",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-46/tasks.json",
+  "sha256": "79ae4811de59f479164bf4d366e13cf3ca9884e064ecc4a11dfdaa210c3bde5d",
+  "notes": "model-46 kontrast stinovani, textura omitky, fasady, lak"
 }
