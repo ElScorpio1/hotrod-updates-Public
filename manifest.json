@@ -1,6 +1,6 @@
 {
-  "version": "model-30",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-30/tasks.json",
-  "sha256": "7cbf0e2b3de9f42252a4e4501a612f3bc0086dc8f97245c5ebc44d3810873f55",
-  "notes": "model-30 svetlo ambient"
+  "version": "model-31",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-31/tasks.json",
+  "sha256": "a92f24b64f458f71de091590282c3e8c2ba8a8b9e87e864e74bc92266b4b1b47",
+  "notes": "model-31 PBR bez AO/normal, normaly sten+zem"
 }
