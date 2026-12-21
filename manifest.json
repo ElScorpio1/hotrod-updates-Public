@@ -1,6 +1,6 @@
 {
-  "version": "model-28",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-28/tasks.json",
-  "sha256": "a76fcf515bd750ecc4b498fcde720c5bd1578fecbcb718f63797da4139ff76f4",
-  "notes": "model-28 normaly fasad + two-sided + emissive"
+  "version": "model-29",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-29/tasks.json",
+  "sha256": "71efc069541d61635c1c1ed13f1e5250fa009fb1af3e452fb2ad156615aaebad",
+  "notes": "model-29 oprava kompilace kokpit"
 }
