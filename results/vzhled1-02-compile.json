@@ -1,0 +1,8 @@
+{
+  "id": "vzhled1-02-compile",
+  "type": "unreal_compile",
+  "started_at": "2026-12-21T01:39:35+00:00",
+  "status": "blocked_or_failed",
+  "error": "V config.json chybi platna cesta unreal_build_tool.",
+  "finished_at": "2026-12-21T01:39:35+00:00"
+}
