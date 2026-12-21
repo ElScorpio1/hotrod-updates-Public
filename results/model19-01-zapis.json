@@ -1,0 +1,8 @@
+{
+  "id": "model19-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T10:57:26+00:00",
+  "status": "error",
+  "error": "PermissionError: [WinError 5] Přístup byl odepřen: 'C:\\\\AI unreal a pokusy\\\\HotRodBridge\\\\project\\\\Source\\\\HotRod\\\\HotRodEnvironment.cpp.tmp' -> 'C:\\\\AI unreal a pokusy\\\\HotRodBridge\\\\project\\\\Source\\\\HotRod\\\\HotRodEnvironment.cpp'",
+  "finished_at": "2026-12-21T10:57:26+00:00"
+}
