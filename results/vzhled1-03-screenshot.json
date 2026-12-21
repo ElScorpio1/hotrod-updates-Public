@@ -1,0 +1,8 @@
+{
+  "id": "vzhled1-03-screenshot",
+  "type": "unreal_run",
+  "started_at": "2026-12-21T01:39:35+00:00",
+  "status": "blocked_or_failed",
+  "error": "V config.json chybi platna cesta unreal_editor_path.",
+  "finished_at": "2026-12-21T01:39:35+00:00"
+}
