@@ -1,6 +1,6 @@
 {
-  "version": "localai-2",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-2/tasks.json",
-  "sha256": "7609ffe884a56f8e2e93a455a09fd5ee1e0ca08147e8daa9f9759569ef8aea40",
-  "notes": "local_ai dotaz garaz+noviny podle navrhu"
+  "version": "model-64",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-64/tasks.json",
+  "sha256": "5c3f74278dbdc2fb664acb2e36edf76fbaf7ab366e88d9f57287937fa7e05bee",
+  "notes": "v62 garaz+noviny podle puvodnich navrhu cele"
 }
