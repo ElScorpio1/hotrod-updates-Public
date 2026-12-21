@@ -1,0 +1,16 @@
+{
+  "id": "model21-01-pribram",
+  "type": "unreal_run",
+  "started_at": "2026-12-21T11:08:13+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "artifacts": [
+      "results/artifacts/model-21-pribram.png"
+    ],
+    "screenshot_exists": true
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T11:09:55+00:00"
+}
