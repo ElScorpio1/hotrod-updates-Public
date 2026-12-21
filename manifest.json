@@ -1,6 +1,6 @@
 {
-  "version": "model-37",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-37/tasks.json",
-  "sha256": "3bac4fe909cd5baac234118bb645ac5e9e16c26dc96fb033c451f3f42ca07b42",
-  "notes": "model-37 textury dvou-skalove, mensi opakovani, svetla obloha"
+  "version": "model-38",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-38/tasks.json",
+  "sha256": "a92e06d01b1724cac0f32434cec455d149463d10418549b56e4f895468d40606",
+  "notes": "model-38 kokpit bez prekryvu, ostrejsi palubka 1920, textury, fasady"
 }
