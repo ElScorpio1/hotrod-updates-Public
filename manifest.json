@@ -1,6 +1,6 @@
 {
-  "version": "compute-install-1",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/compute-install-1/tasks.json",
-  "sha256": "a8f18665be96f97b5a1bdbc927930321b7df8aa939064a5e07c043bb2f79fd25",
-  "notes": "install_compute Blender ffmpeg schvaleno Janem"
+  "version": "compute-install-2",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/compute-install-2/tasks.json",
+  "sha256": "6662b074dd2712b6d793a6a47c9351a8f3424453b9030784b931073416aad628",
+  "notes": "install_compute Blender ffmpeg opravene zrcadlo schvaleno Janem"
 }
