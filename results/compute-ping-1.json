@@ -1,0 +1,21 @@
+{
+  "id": "compute-ping-1",
+  "type": "ping_compute",
+  "started_at": "2026-12-21T19:42:51+00:00",
+  "output": {
+    "compute_enabled": true,
+    "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER, 16376 MiB, 12265 MiB, 621.47",
+    "disk_free_gb": 22.0,
+    "disk_total_gb": 1999.2,
+    "blender": "nenalezen (compute/blender, config, PATH)",
+    "ffmpeg": "nenalezen",
+    "meshroom": "nenalezen",
+    "ai_installed": false,
+    "compute_inbox": "C:\\AI unreal a pokusy\\HotRodBridge\\compute\\inbox",
+    "compute_results": "C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results",
+    "python": "3.15.2",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T19:42:51+00:00"
+}
