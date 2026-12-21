@@ -1,6 +1,6 @@
 {
-  "version": "model-14f",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-14f/tasks.json",
-  "sha256": "949dff9fea4a60ebee1a09a1ac13c826f520ef8a23980329d24dd29cd890952f",
-  "notes": "Model-14f: oprava UBrushComponent Cast, compile a 7 screenshotu."
+  "version": "model-15",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-15/tasks.json",
+  "sha256": "7ec04feae53f25cb92ef18b84ea2a14664a9ccd1a233bfa5e7ad5cd7686ecbf6",
+  "notes": "model-15: teren/zeme, svetlo, garaz uvnitr, noviny na stole"
 }
