@@ -1,6 +1,6 @@
 {
-  "version": "model-33",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-33/tasks.json",
-  "sha256": "f448369e347fe0294e8fc9dd9b0862c917dd8fc8d29de41c2e4c31d2019ec1eb",
-  "notes": "model-33 unlit barvy, fotky noviny/palubka, Rozmitalska 136"
+  "version": "model-34",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-34/tasks.json",
+  "sha256": "d13a8b62a94674b00bdc80aea83aecd8411705b17d58791fea6db79d55d51dbd",
+  "notes": "model-34 oprava kompilace"
 }
