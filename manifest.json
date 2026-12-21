@@ -1,6 +1,6 @@
 {
-  "version": "model-57",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-57/tasks.json",
-  "sha256": "b00ee5d1d5ff12c83fd8cdbb805abab81d53925dab0489367c2b8c3d3df6ef7b",
-  "notes": "v55 tmave sklo, sedy chrom pres MP.Color, tenke bile boky"
+  "version": "model-58",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-58/tasks.json",
+  "sha256": "9373e9d92342c2d1b09bd9f68bef5280df12f53bf7efec670eb4a64800aa9206",
+  "notes": "v56 Qwen chrom fresnel, sklo 0.45, poklice 80%, tangenty"
 }
