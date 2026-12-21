@@ -1,6 +1,6 @@
 {
-  "version": "model-53",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-53/tasks.json",
-  "sha256": "01512c63ad6eb1832c2a73fcbe3a422ef4f43a1c6e294c878db5d608cb86938d",
-  "notes": "v51 UV+JPEG textura 1000 MB (Qwenuv postup)"
+  "version": "model-54",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-54/tasks.json",
+  "sha256": "72115503fe3569b5e360e24b174b36d83d7e0b0a34e18f1d6374722b92875baf",
+  "notes": "v52 decimace se seams delimit SEAM, UV nese decimace (Qwenuv postup)"
 }
