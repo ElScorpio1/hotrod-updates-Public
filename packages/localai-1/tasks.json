@@ -1,0 +1,1 @@
+{"tasks": [{"id": "localai-1", "type": "local_ai", "args": {"prompt": "Unreal 5 C++ garáž: auto se má otáčet tažením myši, kolečko zoom. Teď se otáčí samo a tažením nejde. Kde je chyba a jak to opravit v C++? Konkrétně.", "timeout_seconds": 600}}]}

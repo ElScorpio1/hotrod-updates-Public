@@ -1,6 +1,6 @@
 {
-  "version": "model-61",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-61/tasks.json",
-  "sha256": "b7019b8c9371fc941fc445f0b09f55463ed1f4356e376fc544b0e108fb5bd4d4",
-  "notes": "v59 komplet detaily vcetne narazniku, snap raycast"
+  "version": "localai-1",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-1/tasks.json",
+  "sha256": "194e612348d5e12df34f17294c859380b0f9b6eeb8180ad3f90ca33275f713ea",
+  "notes": "local_ai dotaz na Januv Qwen 14B: otaceni auta v garazi"
 }
