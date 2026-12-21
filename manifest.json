@@ -1,6 +1,6 @@
 {
-  "version": "compute-ping-1",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/compute-ping-1/tasks.json",
-  "sha256": "c0a35911f9106b97e8e19c8655dab6474ffbc288cd72b0575fb2d7f0a40c10e4",
-  "notes": "ping_compute test vypocetniho agenta"
+  "version": "compute-install-1",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/compute-install-1/tasks.json",
+  "sha256": "a8f18665be96f97b5a1bdbc927930321b7df8aa939064a5e07c043bb2f79fd25",
+  "notes": "install_compute Blender ffmpeg schvaleno Janem"
 }
