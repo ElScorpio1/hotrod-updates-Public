@@ -1,6 +1,6 @@
 {
-  "version": "compute-install-2",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/compute-install-2/tasks.json",
-  "sha256": "6662b074dd2712b6d793a6a47c9351a8f3424453b9030784b931073416aad628",
-  "notes": "install_compute Blender ffmpeg opravene zrcadlo schvaleno Janem"
+  "version": "compute-meshy-render-1",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/compute-meshy-render-1/tasks.json",
+  "sha256": "1135f432a97142ecb0635af62e70bafd5fbacef956c6a7d46510a7a5b951bf9b",
+  "notes": "Meshy model render Blender RTX"
 }
