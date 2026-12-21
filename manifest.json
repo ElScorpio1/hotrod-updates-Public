@@ -1,6 +1,6 @@
 {
-  "version": "localai-1",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-1/tasks.json",
-  "sha256": "194e612348d5e12df34f17294c859380b0f9b6eeb8180ad3f90ca33275f713ea",
-  "notes": "local_ai dotaz na Januv Qwen 14B: otaceni auta v garazi"
+  "version": "model-62",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-62/tasks.json",
+  "sha256": "ce9138869e59f57909326afc0765972e71c70bc91c922e40d81205dae01d0df1",
+  "notes": "v60 garaz: zadna autorotace, otaceni jen tazenim mysi, kolecko zoom"
 }
