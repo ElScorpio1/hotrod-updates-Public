@@ -1,0 +1,21 @@
+{
+  "id": "oprava2-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T01:09:48+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 9868,
+        "sha256": "3cb972138ac4f551"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 9090,
+        "sha256": "2f39ee49744b13ab"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T01:09:48+00:00"
+}
