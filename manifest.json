@@ -1,6 +1,6 @@
 {
-  "version": "model-49",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-49/tasks.json",
-  "sha256": "154773a39baccbf0876cb62b5b98747cb853b402d05bba665fe78c001fe07b8a",
-  "notes": "v48 stamp + MB render images"
+  "version": "model-50",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-50/tasks.json",
+  "sha256": "f75afcb3fd5136ab3ec0bb82024c5857d4c0c994e09a99b2f081df574086ba23",
+  "notes": "opraveny mesh imageto3d"
 }
