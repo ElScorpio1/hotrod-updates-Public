@@ -1,0 +1,61 @@
+{
+  "id": "model14-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T09:31:21+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodTextureData1.h",
+        "bytes": 873001,
+        "sha256": "b5e7c2ab47ad47c9"
+      },
+      {
+        "path": "Source/HotRod/PribramVrstva2Data.h",
+        "bytes": 684403,
+        "sha256": "e1ed5ba8677e0805"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 99995,
+        "sha256": "6c0c7729b3ae9754"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 97379,
+        "sha256": "dcb2a20ce3716076"
+      },
+      {
+        "path": "README-model.md",
+        "bytes": 7540,
+        "sha256": "e18fb366eeffd169"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.h",
+        "bytes": 4742,
+        "sha256": "7ad49e791f5a0b91"
+      },
+      {
+        "path": "README-zvuk.md",
+        "bytes": 2810,
+        "sha256": "1def3ba16fe69408"
+      },
+      {
+        "path": "Source/HotRod/HotRodSaveGame.h",
+        "bytes": 1560,
+        "sha256": "1cc423ebedd8e1d2"
+      },
+      {
+        "path": "HotRod.uproject",
+        "bytes": 653,
+        "sha256": "b7ca058f3dbb0873"
+      },
+      {
+        "path": "Source/HotRod/HotRod.cpp",
+        "bytes": 129,
+        "sha256": "572ff53fadcc00ea"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T09:31:21+00:00"
+}
