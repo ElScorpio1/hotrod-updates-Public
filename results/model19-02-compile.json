@@ -1,0 +1,12 @@
+{
+  "id": "model19-02-compile",
+  "type": "unreal_compile",
+  "started_at": "2026-12-21T10:57:26+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "Log file: C:\\Users\\ERION BUILDZ\\AppData\\Local\\UnrealBuildTool\\Log_1.txt\nDetermining max actions to execute in parallel (24 physical cores, 32 logical cores)\n  Executing up to 24 processes, one per physical core\n  Requested 1.5 GB memory per action, 31.76 GB available: limiting max parallel actions to 21\nUbaServer - Listening on 0.0.0.0:1345\nAvailable x64 toolchains (1):\n * C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.52.37025\n    (Family=14.52.37025, FamilyRank=2, Version=14.52.37032, HostArchitecture=x64, ReleaseChannel=Latest, Architecture=x64)\nVisual Studio compiler version 14.52.37032 is newer than latest preferred version 14.50.35717. Please use caution as this compiler has not been heavily tested\nWarning: Plugin 'Fab' does not list plugin 'ToolsetRegistry' as a dependency, but module 'FabToolset' depends on module 'ToolsetRegistry'.\nTarget is up to date\nUsing Unreal Build Accelerator local executor to run 0 action(s)\nTotal time in Unreal Build Accelerator local executor: 0.13 seconds\nOutput binary: C:\\Users\\ERION BUILDZ\\Epic Games\\UE_5.9\\Engine\\Binaries\\Win64\\UnrealEditor.exe\n\nResult: Succeeded\nTrace written to file C:\\Users\\ERION BUILDZ\\AppData\\Local\\UnrealBuildTool\\Trace.uba with size 6.4kb\n",
+    "stderr": ""
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T10:57:42+00:00"
+}
