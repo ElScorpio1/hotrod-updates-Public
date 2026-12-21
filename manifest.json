@@ -1,6 +1,6 @@
 {
-  "version": "model-47",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-47/tasks.json",
-  "sha256": "fd179241b00016d90417246695a5b5ae7a0a9e9a852c9f04f8fd45e374532b92",
-  "notes": "imageto3d Skoda 1000 MB"
+  "version": "model-48",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-48/tasks.json",
+  "sha256": "7bafb655cccd5ccc6c45049c386c7ce74040e94fe5da7ad5086b482987c6bdfe",
+  "notes": "fix float literals"
 }
