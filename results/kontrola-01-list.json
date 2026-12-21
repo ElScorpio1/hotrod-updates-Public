@@ -1,0 +1,524 @@
+{
+  "id": "kontrola-01-list",
+  "type": "list_files",
+  "started_at": "2026-12-21T01:01:53+00:00",
+  "output": {
+    "files": [
+      {
+        "path": "AHOJ_JANE.txt",
+        "bytes": 153
+      },
+      {
+        "path": "Config/DefaultEngine.ini",
+        "bytes": 724
+      },
+      {
+        "path": "Config/DefaultGame.ini",
+        "bytes": 279
+      },
+      {
+        "path": "Config/DefaultInput.ini",
+        "bytes": 654
+      },
+      {
+        "path": "Content/Maps/README.txt",
+        "bytes": 210
+      },
+      {
+        "path": "HotRod.uproject",
+        "bytes": 346
+      },
+      {
+        "path": "Intermediate/Build/BuildRules/HotRodModuleRules.dll",
+        "bytes": 3072
+      },
+      {
+        "path": "Intermediate/Build/BuildRules/HotRodModuleRules.pdb",
+        "bytes": 3164
+      },
+      {
+        "path": "Intermediate/Build/BuildRules/HotRodModuleRulesManifest.json",
+        "bytes": 301
+      },
+      {
+        "path": "Intermediate/Build/SourceFileCache.bin",
+        "bytes": 6182240
+      },
+      {
+        "path": "Intermediate/Build/Win64/ActionHistory.bin",
+        "bytes": 564
+      },
+      {
+        "path": "Intermediate/Build/Win64/HotRodEditor/HotRodEditor.deps",
+        "bytes": 0
+      },
+      {
+        "path": "Intermediate/Build/Win64/HotRodEditor/HotRodEditor.uhtmanifest",
+        "bytes": 3113692
+      },
+      {
+        "path": "Intermediate/Build/Win64/HotRodEditor/HotRodEditor.uhtpath",
+        "bytes": 96
+      },
+      {
+        "path": "Intermediate/Build/Win64/HotRodEditor/HotRodEditor.uhtsettings",
+        "bytes": 25
+      },
+      {
+        "path": "Intermediate/Build/Win64/HotRodEditor/HotRodEditor.uhttimestamps",
+        "bytes": 28894
+      },
+      {
+        "path": "Intermediate/Build/Win64/UnrealEditor/Inc/HotRod/UHT/HotRod.classes.json",
+        "bytes": 145
+      },
+      {
+        "path": "Intermediate/Build/Win64/UnrealEditor/Inc/HotRod/UHT/HotRod.init.gen.cpp",
+        "bytes": 1538
+      },
+      {
+        "path": "Intermediate/Build/Win64/UnrealEditor/Inc/HotRod/UHT/HotRodCarPawn.gen.cpp",
+        "bytes": 11144
+      },
+      {
+        "path": "Intermediate/Build/Win64/UnrealEditor/Inc/HotRod/UHT/HotRodCarPawn.generated.h",
+        "bytes": 2724
+      },
+      {
+        "path": "Intermediate/Build/Win64/UnrealEditor/Inc/HotRod/UHT/HotRodClasses.h",
+        "bytes": 353
+      },
+      {
+        "path": "Intermediate/Build/Win64/UnrealEditor/Inc/HotRod/UHT/HotRodGameMode.gen.cpp",
+        "bytes": 6401
+      },
+      {
+        "path": "Intermediate/Build/Win64/UnrealEditor/Inc/HotRod/UHT/HotRodGameMode.generated.h",
+        "bytes": 2778
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/ActionHistory.bin",
+        "bytes": 787
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Core/SharedDefinitions.Core.Cpp20.h",
+        "bytes": 4109
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Core/SharedDefinitions.Core.RTTI.Cpp20.h",
+        "bytes": 4114
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Core/SharedPCH.Core.Cpp20.cpp",
+        "bytes": 114
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Core/SharedPCH.Core.Cpp20.h",
+        "bytes": 333
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Core/SharedPCH.Core.Cpp20.h.obj.rsp",
+        "bytes": 1966
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Core/SharedPCH.Core.RTTI.Cpp20.cpp",
+        "bytes": 119
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Core/SharedPCH.Core.RTTI.Cpp20.h",
+        "bytes": 338
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Core/SharedPCH.Core.RTTI.Cpp20.h.obj.rsp",
+        "bytes": 1995
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/CoreUObject/SharedDefinitions.CoreUObject.Cpp20.h",
+        "bytes": 4425
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/CoreUObject/SharedDefinitions.CoreUObject.RTTI.Cpp20.h",
+        "bytes": 4430
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/CoreUObject/SharedPCH.CoreUObject.Cpp20.cpp",
+        "bytes": 121
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/CoreUObject/SharedPCH.CoreUObject.Cpp20.h",
+        "bytes": 354
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/CoreUObject/SharedPCH.CoreUObject.Cpp20.h.obj.rsp",
+        "bytes": 2397
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/CoreUObject/SharedPCH.CoreUObject.RTTI.Cpp20.cpp",
+        "bytes": 126
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/CoreUObject/SharedPCH.CoreUObject.RTTI.Cpp20.h",
+        "bytes": 359
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/CoreUObject/SharedPCH.CoreUObject.RTTI.Cpp20.h.obj.rsp",
+        "bytes": 2426
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/DependencyCache.bin",
+        "bytes": 95844
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Engine/SharedDefinitions.Engine.Cpp20.h",
+        "bytes": 20827
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Engine/SharedDefinitions.Engine.Project.ValApi.ValExpApi.Cpp20.h",
+        "bytes": 20944
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Engine/SharedPCH.Engine.Cpp20.cpp",
+        "bytes": 116
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Engine/SharedPCH.Engine.Cpp20.h",
+        "bytes": 339
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Engine/SharedPCH.Engine.Cpp20.h.obj.rsp",
+        "bytes": 17875
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Engine/SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.cpp",
+        "bytes": 141
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Engine/SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.h",
+        "bytes": 364
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Engine/SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.h.obj.rsp",
+        "bytes": 18025
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/FileHashCache.bin",
+        "bytes": 1789
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Makefile.bin",
+        "bytes": 6533340
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Slate/SharedDefinitions.Slate.Cpp20.h",
+        "bytes": 5367
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Slate/SharedPCH.Slate.Cpp20.cpp",
+        "bytes": 115
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Slate/SharedPCH.Slate.Cpp20.h",
+        "bytes": 336
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/Slate/SharedPCH.Slate.Cpp20.h.obj.rsp",
+        "bytes": 3172
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/TargetMetadata.json",
+        "bytes": 614123
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedDefinitions.UnrealEd.Cpp20.h",
+        "bytes": 20829
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedDefinitions.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h",
+        "bytes": 20946
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedDefinitions.UnrealEd.RTTI.Cpp20.h",
+        "bytes": 20834
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedPCH.UnrealEd.Cpp20.cpp",
+        "bytes": 118
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedPCH.UnrealEd.Cpp20.h",
+        "bytes": 345
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedPCH.UnrealEd.Cpp20.h.obj.rsp",
+        "bytes": 17897
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.cpp",
+        "bytes": 143
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h",
+        "bytes": 370
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.dep.json",
+        "bytes": 319242
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.obj",
+        "bytes": 74504445
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.obj.rsp",
+        "bytes": 18047
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.pch",
+        "bytes": 2492465152
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.sarif",
+        "bytes": 572
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedPCH.UnrealEd.RTTI.Cpp20.cpp",
+        "bytes": 123
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedPCH.UnrealEd.RTTI.Cpp20.h",
+        "bytes": 350
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/HotRodEditor/Development/UnrealEd/SharedPCH.UnrealEd.RTTI.Cpp20.h.obj.rsp",
+        "bytes": 17926
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/ActionHistory.bin",
+        "bytes": 3210
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/DependencyCache.bin",
+        "bytes": 2200
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/FileHashCache.bin",
+        "bytes": 729
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/Default.rc2.res",
+        "bytes": 24960
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/Default.rc2.res.rsp",
+        "bytes": 3238
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/Definitions.HotRod.h",
+        "bytes": 981
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRod.cpp.dep.json",
+        "bytes": 709
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRod.cpp.obj",
+        "bytes": 481711
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRod.cpp.obj.rsp",
+        "bytes": 1277
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRod.cpp.sarif",
+        "bytes": 572
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRod.Shared.rsp",
+        "bytes": 16477
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRodCarPawn.cpp.dep.json",
+        "bytes": 1457
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRodCarPawn.cpp.obj",
+        "bytes": 918097
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRodCarPawn.cpp.obj.rsp",
+        "bytes": 1305
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRodCarPawn.cpp.sarif",
+        "bytes": 572
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRodEnvironment.cpp.obj.rsp",
+        "bytes": 1321
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRodEnvironment.cpp.sarif",
+        "bytes": 1826
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRodGameMode.cpp.dep.json",
+        "bytes": 1801
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRodGameMode.cpp.obj",
+        "bytes": 743595
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRodGameMode.cpp.obj.rsp",
+        "bytes": 1309
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/HotRodGameMode.cpp.sarif",
+        "bytes": 572
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/LiveCodingInfo.json",
+        "bytes": 170
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/Module.HotRod.gen.cpp",
+        "bytes": 500
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/Module.HotRod.gen.cpp.dep.json",
+        "bytes": 2191
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/Module.HotRod.gen.cpp.obj",
+        "bytes": 705260
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/Module.HotRod.gen.cpp.obj.rsp",
+        "bytes": 1368
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/Module.HotRod.gen.cpp.sarif",
+        "bytes": 572
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/PerModuleInline.gen.cpp",
+        "bytes": 301
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/PerModuleInline.gen.cpp.dep.json",
+        "bytes": 811
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/PerModuleInline.gen.cpp.obj",
+        "bytes": 524047
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/PerModuleInline.gen.cpp.obj.rsp",
+        "bytes": 1376
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/PerModuleInline.gen.cpp.sarif",
+        "bytes": 572
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/UnrealEditor-HotRod.dll.rsp",
+        "bytes": 3027
+      },
+      {
+        "path": "Intermediate/Build/Win64/x64/UnrealEditor/Development/HotRod/UnrealEditor-HotRod.lib.rsp",
+        "bytes": 1242
+      },
+      {
+        "path": "Intermediate/Build/XmlConfigCache.bin",
+        "bytes": 302
+      },
+      {
+        "path": "Intermediate/TargetInfo.json",
+        "bytes": 228
+      },
+      {
+        "path": "Saved/Config/CrashReportClient/UECC-Windows-2C3AD9D34F7A2AC22CFF96A25298D77A/CrashReportClient.ini",
+        "bytes": 239
+      },
+      {
+        "path": "Saved/Config/CrashReportClient/UECC-Windows-A4561600434489EBB4CA55A154953C72/CrashReportClient.ini",
+        "bytes": 239
+      },
+      {
+        "path": "Saved/Logs/AutoSDKInfo-backup-2026.12.21-00.57.23.json",
+        "bytes": 17686
+      },
+      {
+        "path": "Saved/Logs/AutoSDKInfo-backup-2026.12.21-00.57.23.txt",
+        "bytes": 4850
+      },
+      {
+        "path": "Saved/Logs/AutoSDKInfo.json",
+        "bytes": 17686
+      },
+      {
+        "path": "Saved/Logs/AutoSDKInfo.txt",
+        "bytes": 4850
+      },
+      {
+        "path": "Saved/Logs/HotRod-backup-2026.12.21-00.59.23.log",
+        "bytes": 35948
+      },
+      {
+        "path": "Saved/Logs/HotRod.log",
+        "bytes": 35093
+      },
+      {
+        "path": "Saved/UnrealBuildTool/BuildConfiguration.xml",
+        "bytes": 132
+      },
+      {
+        "path": "Source/HotRod/HotRod.Build.cs",
+        "bytes": 366
+      },
+      {
+        "path": "Source/HotRod/HotRod.cpp",
+        "bytes": 129
+      },
+      {
+        "path": "Source/HotRod/HotRod.h",
+        "bytes": 39
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 9088
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.h",
+        "bytes": 1745
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 9119
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.h",
+        "bytes": 478
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 1559
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.h",
+        "bytes": 665
+      },
+      {
+        "path": "Source/HotRod.Target.cs",
+        "bytes": 368
+      },
+      {
+        "path": "Source/HotRodEditor.Target.cs",
+        "bytes": 382
+      }
+    ],
+    "count": 128
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T01:01:53+00:00"
+}
