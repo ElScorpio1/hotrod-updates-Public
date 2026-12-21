@@ -1,0 +1,31 @@
+{
+  "id": "model39-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T13:15:15+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 273367,
+        "sha256": "c038ae144a47d350"
+      },
+      {
+        "path": "Source/HotRod/HotRodMaterials.cpp",
+        "bytes": 22374,
+        "sha256": "9e89bcd529fdbc47"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 103297,
+        "sha256": "14f10effb6b129ad"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 130887,
+        "sha256": "70954650b02e85e5"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T13:15:15+00:00"
+}
