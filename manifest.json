@@ -1,6 +1,6 @@
 {
-  "version": "model-63",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-63/tasks.json",
-  "sha256": "b813d0bb7dabe9d131ad298d9529a47c0d04a4d67c43684c7084d97fec7a4527",
-  "notes": "v61 auto podle fotky, garaz uprostred, noviny MOTOR"
+  "version": "localai-2",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-2/tasks.json",
+  "sha256": "7609ffe884a56f8e2e93a455a09fd5ee1e0ca08147e8daa9f9759569ef8aea40",
+  "notes": "local_ai dotaz garaz+noviny podle navrhu"
 }
