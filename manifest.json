@@ -1,6 +1,6 @@
 {
-  "version": "model-58",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-58/tasks.json",
-  "sha256": "9373e9d92342c2d1b09bd9f68bef5280df12f53bf7efec670eb4a64800aa9206",
-  "notes": "v56 Qwen chrom fresnel, sklo 0.45, poklice 80%, tangenty"
+  "version": "model-59",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-59/tasks.json",
+  "sha256": "b3cd460de4ef61e5ed942a66219928e793e943fc26b33914c618abedecc707d8",
+  "notes": "v57 sklo Unlit tmave viditelne, chrom fresnel, poklice"
 }
