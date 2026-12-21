@@ -1,7 +1,7 @@
 {
   "id": "model14-01c-zapis",
   "type": "write_files",
-  "started_at": "2026-12-21T09:26:17+00:00",
+  "started_at": "2026-12-21T09:26:21+00:00",
   "output": {
     "written": [
       {
@@ -47,5 +47,5 @@
     ]
   },
   "status": "ok",
-  "finished_at": "2026-12-21T09:26:17+00:00"
+  "finished_at": "2026-12-21T09:26:21+00:00"
 }
