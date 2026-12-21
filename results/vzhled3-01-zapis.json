@@ -1,0 +1,31 @@
+{
+  "id": "vzhled3-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T01:53:32+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 73396,
+        "sha256": "4a2f328820eef68c"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.h",
+        "bytes": 6343,
+        "sha256": "c4e93b73e975f4bc"
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 49875,
+        "sha256": "3b8aec3c1d3f9cda"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 39501,
+        "sha256": "7ab39ee09974720a"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T01:53:32+00:00"
+}
