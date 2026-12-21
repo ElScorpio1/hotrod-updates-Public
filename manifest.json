@@ -1,6 +1,6 @@
 {
-  "version": "model-23",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-23/tasks.json",
-  "sha256": "4095315790730f5ede472591d24e797f0ce04da004876e61c747eacced864e66",
-  "notes": "model-23 PBR2 emissive param"
+  "version": "model-24",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-24/tasks.json",
+  "sha256": "28a23c9328968a1d6538c9e9b643c4c2f7fb27df090f4d693ffc5de94e79efce",
+  "notes": "model-24 winding flip"
 }
