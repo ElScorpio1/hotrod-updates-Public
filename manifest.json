@@ -1,6 +1,6 @@
 {
-  "version": "model-50",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-50/tasks.json",
-  "sha256": "f75afcb3fd5136ab3ec0bb82024c5857d4c0c994e09a99b2f081df574086ba23",
-  "notes": "opraveny mesh imageto3d"
+  "version": "model-51",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-51/tasks.json",
+  "sha256": "28da69efbd19a85d2f42a0e9500498a46eca2e2d8f718346a5fd2b908efcc53e",
+  "notes": "v50 exterier 1000MB: winding, two-sided lak, sytost barev, fresnel"
 }
