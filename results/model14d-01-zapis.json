@@ -1,0 +1,21 @@
+{
+  "id": "model14d-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T09:57:59+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodPlayerController.cpp",
+        "bytes": 4929,
+        "sha256": "1b7ffcfd580e34d8"
+      },
+      {
+        "path": "Source/HotRod/PribramVrstva2Data.h",
+        "bytes": 683843,
+        "sha256": "0fea2c5432ade4cc"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T09:57:59+00:00"
+}
