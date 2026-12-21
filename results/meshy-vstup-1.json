@@ -1,0 +1,12 @@
+{
+  "id": "meshy-vstup-1",
+  "type": "write_compute_input",
+  "started_at": "2026-12-21T20:02:48+00:00",
+  "output": {
+    "written": "compute/inbox/meshy-model.glb",
+    "bytes": 2350876,
+    "sha256": "f022229cd7d5d207e2450dfe847ea2c10fe3bd38d03a6decf1bf687fe9a7b697"
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T20:02:48+00:00"
+}
