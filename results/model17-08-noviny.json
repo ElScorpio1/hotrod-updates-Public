@@ -1,0 +1,16 @@
+{
+  "id": "model17-08-noviny",
+  "type": "unreal_run",
+  "started_at": "2026-12-21T10:44:45+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "artifacts": [
+      "results/artifacts/model-17-noviny.png"
+    ],
+    "screenshot_exists": true
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T10:45:29+00:00"
+}
