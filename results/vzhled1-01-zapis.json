@@ -1,0 +1,61 @@
+{
+  "id": "vzhled1-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T01:39:35+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "HotRod.uproject",
+        "bytes": 524,
+        "sha256": "d20aa9f721c7caac"
+      },
+      {
+        "path": "Source/HotRod/HotRod.Build.cs",
+        "bytes": 405,
+        "sha256": "8f0481547b04bab0"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 71496,
+        "sha256": "0b16e4bded5dffec"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.h",
+        "bytes": 6259,
+        "sha256": "070f164af7dcfa44"
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 49542,
+        "sha256": "70c4de1217781222"
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.h",
+        "bytes": 924,
+        "sha256": "fa6d054008087e56"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 39501,
+        "sha256": "fdb02056b65f29b8"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.h",
+        "bytes": 3894,
+        "sha256": "d218baee9c403406"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 31922,
+        "sha256": "863d1d53764f2589"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.h",
+        "bytes": 3156,
+        "sha256": "cc4a7c474eaa1cac"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T01:39:35+00:00"
+}
