@@ -1,0 +1,16 @@
+{
+  "id": "model43-03-kokpit",
+  "type": "unreal_run",
+  "started_at": "2026-12-21T13:42:27+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "artifacts": [
+      "results/artifacts/model-43-kokpit.png"
+    ],
+    "screenshot_exists": true
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T13:43:25+00:00"
+}
