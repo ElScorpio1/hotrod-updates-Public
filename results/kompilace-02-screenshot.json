@@ -1,0 +1,16 @@
+{
+  "id": "kompilace-02-screenshot",
+  "type": "unreal_run",
+  "started_at": "2026-12-21T01:43:07+00:00",
+  "output": {
+    "exit_code": 3,
+    "stdout": "LogStreaming: Display: AsyncLoading2 - Created: Async Loading Thread: false, Async Post Load: false, Multithreaded: false\nLogWindowsTouchpad: Display: CacheForceMaxTouchpadSensitivityMode SetMaxTouchpadSensitivity\nLogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' with subface index 0 in Game thread.\nLogSlate: Display: Took 0.000181 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K) on Game thread.\nLogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface 0 in Game thread.\nLogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface index 0 successfully added to font face map in Game thread.\nLogLiveCodingServer: Display: Registered process C:\\Users\\ERION BUILDZ\\Epic Games\\UE_5.9\\Engine\\Binaries\\Win64\\UnrealEditor.exe (PID: 34656)\n",
+    "stderr": "",
+    "artifacts": [
+      "results/artifacts/vzhled-1-garaz.png"
+    ],
+    "screenshot_exists": false
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T01:44:21+00:00"
+}
