@@ -1,6 +1,6 @@
 {
-  "version": "model-24",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-24/tasks.json",
-  "sha256": "28a23c9328968a1d6538c9e9b643c4c2f7fb27df090f4d693ffc5de94e79efce",
-  "notes": "model-24 winding flip"
+  "version": "model-25",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-25/tasks.json",
+  "sha256": "e3f8264a2ce678bda0eb7413eb41c60fa7e11f8928cd5eefa68263bf6627e3c0",
+  "notes": "model-25 PBR graf zpet na v14"
 }
