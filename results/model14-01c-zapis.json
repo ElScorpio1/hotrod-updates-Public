@@ -1,0 +1,51 @@
+{
+  "id": "model14-01c-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T09:26:17+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodTextureData2.h",
+        "bytes": 881811,
+        "sha256": "94b0a0f3d0b66103"
+      },
+      {
+        "path": "Source/HotRod/DinerMotelMeshData.h",
+        "bytes": 329316,
+        "sha256": "83f81b4cb3cd44df"
+      },
+      {
+        "path": "Source/HotRod/GasStationMeshData.h",
+        "bytes": 318587,
+        "sha256": "45f0c484f9e06d52"
+      },
+      {
+        "path": "Source/HotRod/Skoda120MeshData.h",
+        "bytes": 239360,
+        "sha256": "df81d4910cd273d7"
+      },
+      {
+        "path": "Source/HotRod/HotRodPlayerController.h",
+        "bytes": 882,
+        "sha256": "03e3a2e7a4fee739"
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvMeshData.h",
+        "bytes": 730,
+        "sha256": "a4f4977b322e1b14"
+      },
+      {
+        "path": "Source/HotRodEditor.Target.cs",
+        "bytes": 382,
+        "sha256": "aba80ba681f1c606"
+      },
+      {
+        "path": "Source/HotRod/HotRod.h",
+        "bytes": 39,
+        "sha256": "021d1e841155967a"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T09:26:17+00:00"
+}
