@@ -1,6 +1,6 @@
 {
-  "version": "model-17",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-17/tasks.json",
-  "sha256": "6e148b0c25b4bfff547a1fe1b4a9b730e44882f976b6f6906fc23a9ad4456d04",
-  "notes": "model-17: oprava kompilace model-16"
+  "version": "model-18",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-18/tasks.json",
+  "sha256": "76dca122e1f1238521c6aaee7459705da88ca0fce10b8162983fa2380bd39aaa",
+  "notes": "model-18: bez normal mapy, zem, garaz"
 }
