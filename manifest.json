@@ -1,6 +1,6 @@
 {
-  "version": "model-62",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-62/tasks.json",
-  "sha256": "ce9138869e59f57909326afc0765972e71c70bc91c922e40d81205dae01d0df1",
-  "notes": "v60 garaz: zadna autorotace, otaceni jen tazenim mysi, kolecko zoom"
+  "version": "model-63",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-63/tasks.json",
+  "sha256": "b813d0bb7dabe9d131ad298d9529a47c0d04a4d67c43684c7084d97fec7a4527",
+  "notes": "v61 auto podle fotky, garaz uprostred, noviny MOTOR"
 }
