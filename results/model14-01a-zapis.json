@@ -1,0 +1,61 @@
+{
+  "id": "model14-01a-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-21T09:16:08+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/PribramMestoData.h",
+        "bytes": 1550666,
+        "sha256": "89df663fa94857a9"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 130808,
+        "sha256": "4262e325c6801dce"
+      },
+      {
+        "path": "Source/HotRod/PribramOsmData.h",
+        "bytes": 57738,
+        "sha256": "4e052cd52b5e8972"
+      },
+      {
+        "path": "Source/HotRod/HotRodSound.cpp",
+        "bytes": 12588,
+        "sha256": "734827a5d58c6810"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.h",
+        "bytes": 10289,
+        "sha256": "56dcaa584b0691b9"
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.h",
+        "bytes": 3643,
+        "sha256": "8f2643c08a3459a9"
+      },
+      {
+        "path": "Source/HotRod/HotRodTypes.h",
+        "bytes": 2843,
+        "sha256": "a64dde5a046aa2d8"
+      },
+      {
+        "path": "Source/HotRod/HotRodMaterials.h",
+        "bytes": 1669,
+        "sha256": "a2d940dcfd754c97"
+      },
+      {
+        "path": "Config/DefaultEngine.ini",
+        "bytes": 724,
+        "sha256": "a11c6d1ac2f60036"
+      },
+      {
+        "path": "Config/DefaultGame.ini",
+        "bytes": 279,
+        "sha256": "c2405ee48e030dfb"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-21T09:16:08+00:00"
+}
