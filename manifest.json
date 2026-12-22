@@ -1,6 +1,7 @@
 {
-  "version": "model-74",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-74/tasks.json",
-  "sha256": "e5219238580425ccdf859723619747a5c9135557a955817a841065aee89c9723",
-  "notes": "v71 zasterky a bila SPZ pryc, tmavy chrom, noviny jedna fotka MOTOR neviditelne zony, Pribram OSM"
+ "version": "model-75",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-75/tasks.json",
+ "sha256": "aad2d4df0ba0a090c1f73bf0f2c2e46a1242a766b1f10b7c7221bb4a65448472",
+ "notes": "v72 noviny klikaci zony vzdy aktivni presne na inzeraty, viditelne Zpet do garaze, AUTA/DILY",
+ "package": "packages/model-75/tasks.json"
 }
