@@ -1,6 +1,6 @@
 {
- "version": "auto-mbx-oprava1",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-mbx-oprava1/tasks.json",
- "sha256": "acf3017ab4f7bf7137519c3602740e3585ec0c0ea1141649d5c5db1cd0a3633b",
- "notes": "blender_car_repair mbx bez zavislosti"
+ "version": "auto-1000mb-decimace1",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-decimace1/tasks.json",
+ "sha256": "9865d9cf92d218e2701f0ce24a13d36e8586038cfde407983accfbdb9138bf47",
+ "notes": "decimace 1000mb orig UV"
 }
