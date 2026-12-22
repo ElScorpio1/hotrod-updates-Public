@@ -1,0 +1,8 @@
+{
+  "id": "localai-6",
+  "type": "local_ai",
+  "started_at": "2026-12-22T01:27:00+00:00",
+  "status": "blocked_or_failed",
+  "error": "Ollama generate selhalo (HTTP Error 400: Bad Request).",
+  "finished_at": "2026-12-22T01:27:26+00:00"
+}
