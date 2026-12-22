@@ -1,6 +1,6 @@
 {
-  "version": "model-73",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-73/tasks.json",
-  "sha256": "6b80907ab4543c980f579b35ef190b72d62a27185055945663f4ffd5c35cf82b",
-  "notes": "v70 zuby pryc, souvisly naraznik, kola dovnitr, garaz tepla, noviny fotka MOTOR"
+  "version": "model-74",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-74/tasks.json",
+  "sha256": "e5219238580425ccdf859723619747a5c9135557a955817a841065aee89c9723",
+  "notes": "v71 zasterky a bila SPZ pryc, tmavy chrom, noviny jedna fotka MOTOR neviditelne zony, Pribram OSM"
 }
