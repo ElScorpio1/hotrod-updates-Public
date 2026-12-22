@@ -1,8 +1,8 @@
 {
   "id": "1000mb-oprava-v5-2",
   "type": "blender_car_repair",
-  "started_at": "2026-12-22T13:26:31+00:00",
+  "started_at": "2026-12-22T13:26:34+00:00",
   "status": "blocked_or_failed",
-  "error": "Otisk skriptu compute/blender_car_repair.py nesedi s otiskem v agentovi (65794a09fa38c07332b554cd6e66bffb1c26105e90ba977b710371ff99a8c290). Skript se NESPousti.",
-  "finished_at": "2026-12-22T13:26:31+00:00"
+  "error": "Blender oprava auta selhala (exit 0, GLB chybi, renderu 0/3). Konec logu:\n14:26:35 | INFO: Data are loaded, start creating Blender stuff\n14:26:35 | INFO: Blender create Mesh node skoda-1000mb-orig\n14:26:36 | INFO: glTF import finished in 1.33s\nBlender 4.2.8 LTS (hash 7685fdbb99ae built 2025-03-18 01:34:37)\nLAK VZOREK Z TEXTURY [0.2352941334247589, 0.38431376218795776, 0.4901961088180542] 2113227\nBODY skoda-1000mb-orig 1492988\nDIMS BEFORE [1.0, 0.4671333432197571, 0.39959999918937683]\nDIMS AFTER [4.170000076293945, 1.6200000047683716, 1.3899999856948853]\nSEAMS_FROM_ISLANDS OK\nDECIMATE delimit {'SEAM', 'UV'} ratio 0.15000000596046448\nPOLYS 1492988 -> 223948\nCORRECTIVE_SMOOTH OK\nZONY {'zaluzie': 2641, 'zadni_svetla': 1272, 'blinkry': 1080, 'skvrna': 2204, 'dvere': 8596}\nPUVODNI KOLA+OKNA SMAZANO PLOCH 58141 z toho okna 12050\nVYHLAZENI NORMAL FAIL 'BMLayerAccessEdge' object has no attribute 'bool'\n\nBlender quit\nTBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize\nTraceback (most recent call last):\n  File \"C:\\AI unreal a pokusy\\HotRodBridge\\compute\\blender_car_repair.py\", line 406, in <module>\n    lathe_multi(f'wheel-{wx}-{sgn}', wx, y, 0.318, profile, sgn)\n  File \"C:\\AI unreal a pokusy\\HotRodBridge\\compute\\blender_car_repair.py\", line 370, in lathe_multi\n    _sharp = _bm2.edges.layers.bool.get('sharp_edge') or \\\n             ^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'BMLayerAccessEdge' object has no attribute 'bool'\n",
+  "finished_at": "2026-12-22T13:26:55+00:00"
 }
