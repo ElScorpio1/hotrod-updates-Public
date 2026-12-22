@@ -1,1 +1,6 @@
-{"notes":"oprava auta agent v13 decimace2 duplicity pryc textura 4K ostra","package_url":"https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v13/tasks.json","sha256":"e619f482ef7ff12b9d978fa716096261dcbd5a93cbdbed1eebca4b54412cefe1","version":"auto-1000mb-oprava-v13"}
+{
+ "version": "localai-12",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-12/tasks.json",
+ "sha256": "908371b5ad38dfe8944c9b397a76cbc7bcf2ffd89d9feabe5bd3339454102f33",
+ "notes": "local_ai qwen auto + noviny cele zadani"
+}
