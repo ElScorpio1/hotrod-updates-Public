@@ -1,1 +1,1 @@
-{"notes":"oprava auta agent v5 pokus 2 timeout mimo args","package_url":"https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v5b/tasks.json","sha256":"b6e3af96ab77ea2b174aaf8994c1c763ef85fc68a068b5237927a999c40c40d0","version":"auto-1000mb-oprava-v5b"}
+{"version": "model-91", "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-91/tasks.json", "sha256": "146d831c1ed7c1e95786f877b12793a1dbbe74993432d4acff19347a20d95911", "notes": "HOT ROD v80 oprava padu AddToRoot -> FGCObject"}
