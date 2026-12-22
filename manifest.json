@@ -1,6 +1,6 @@
 {
-  "version": "model-66",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-66/tasks.json",
-  "sha256": "ecef52b6a5efa07c6bd9cab5d46889cb488197c7f46db37d956eaed2cad7b439",
-  "notes": "v64 oprava v63 cele + VSM vypnuto"
+  "version": "model-67",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-67/tasks.json",
+  "sha256": "0db8c3cb228d8f1c1a87fa35ca6fd7f14f94c9426940341f57f7d2bd8a648439",
+  "notes": "v64 znovu nahrano, compile opakovat"
 }
