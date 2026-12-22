@@ -1,6 +1,6 @@
 {
- "version": "model-86",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-86/tasks.json",
- "sha256": "785118cf92fed860492796d3f20e5768557f85a24779ab0149eb54ce9000a76c",
- "notes": "v77 Pribram Prazska detaily: vikyře, dlazebni kostky, lucerny, stity, kose, svody, hvezda"
+ "version": "ping-repair-1",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/ping-repair-1/tasks.json",
+ "sha256": "68e4bb8f546a1a5e12da01558ab85f68434938fb88b7ba962a0fce44f019bd8d",
+ "notes": "ping blender_car_repair"
 }
