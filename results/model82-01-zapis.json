@@ -1,0 +1,31 @@
+{
+  "id": "model82-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-22T03:03:41+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 110165,
+        "sha256": "0e3d78faa2ab1a50"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 101497,
+        "sha256": "0382d2850adb06fd"
+      },
+      {
+        "path": "Source/HotRod/HotRodNewspaperMBData.h",
+        "bytes": 372066,
+        "sha256": "b0a0abe49bede32d"
+      },
+      {
+        "path": "Source/HotRod/HotRodNewspaper120Data.h",
+        "bytes": 395756,
+        "sha256": "475e27d8881ee3c9"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-22T03:03:42+00:00"
+}
