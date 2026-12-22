@@ -1,6 +1,6 @@
 {
- "version": "model-79",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-79/tasks.json",
- "sha256": "4bba6173566784149ef069ebe17b55fd0d4a11399d8bd1f9d891ebd945afe0c6",
- "notes": "v73 noviny MOTOR lezi na ponku v garazi, klik je otevre, bublina, vse z garaze"
+ "version": "model-80",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-80/tasks.json",
+ "sha256": "8f7073238ec6fcabbbd14b9b1991d79a82cf4434e3aec50c1ee46c703c51183b",
+ "notes": "v73 opakovana kompilace po zavreni editoru (Live Coding exit 6)"
 }
