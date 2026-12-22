@@ -1,31 +1,8 @@
 {
   "id": "model92-01-zapis",
   "type": "write_files",
-  "started_at": "2026-12-22T13:36:36+00:00",
-  "output": {
-    "written": [
-      {
-        "path": "Source/HotRod/HotRodMaterials.cpp",
-        "bytes": 29963,
-        "sha256": "ffdac96c4c21a63e"
-      },
-      {
-        "path": "Source/HotRod/HotRodHUD.cpp",
-        "bytes": 110780,
-        "sha256": "4d9746abeb5ded23"
-      },
-      {
-        "path": "Source/HotRod/HotRodEnvironment.cpp",
-        "bytes": 286575,
-        "sha256": "bbdaabcf7a9ff8d5"
-      },
-      {
-        "path": "Source/HotRod/HotRodSound.cpp",
-        "bytes": 12938,
-        "sha256": "bbcd06d236c5bc50"
-      }
-    ]
-  },
-  "status": "ok",
-  "finished_at": "2026-12-22T13:36:36+00:00"
+  "started_at": "2026-12-22T13:36:40+00:00",
+  "status": "error",
+  "error": "PermissionError: [WinError 5] Přístup byl odepřen: 'C:\\\\AI unreal a pokusy\\\\HotRodBridge\\\\project\\\\Source\\\\HotRod\\\\HotRodEnvironment.cpp.tmp' -> 'C:\\\\AI unreal a pokusy\\\\HotRodBridge\\\\project\\\\Source\\\\HotRod\\\\HotRodEnvironment.cpp'",
+  "finished_at": "2026-12-22T13:36:40+00:00"
 }
