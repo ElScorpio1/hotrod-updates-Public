@@ -1,6 +1,6 @@
 {
-  "version": "model-67",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-67/tasks.json",
-  "sha256": "0db8c3cb228d8f1c1a87fa35ca6fd7f14f94c9426940341f57f7d2bd8a648439",
-  "notes": "v64 znovu nahrano, compile opakovat"
+  "version": "model-68",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-68/tasks.json",
+  "sha256": "74ff9a7f2c138f4a5221ff062a5463c640f5f8bcb5ef0c8fdf89d8718dd98b6a",
+  "notes": "v65 obnoveny imageto3d model, kamera garaze, noviny"
 }
