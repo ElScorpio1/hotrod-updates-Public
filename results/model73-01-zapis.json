@@ -1,0 +1,26 @@
+{
+  "id": "model73-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-22T02:17:24+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData.h",
+        "bytes": 1284180,
+        "sha256": "3a79f683afad9a17"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 102867,
+        "sha256": "9f57e29e39bbdf65"
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 273581,
+        "sha256": "f2de281ca03a6514"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-22T02:17:24+00:00"
+}
