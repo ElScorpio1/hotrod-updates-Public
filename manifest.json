@@ -1,6 +1,6 @@
 {
-  "version": "localai-6",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-6/tasks.json",
-  "sha256": "36eff512109d9df08882b38b73c24ea509e482a65ca5ddc575d5dd37442f1260",
-  "notes": "local_ai dotaz: kod opravy garaze novin narazniku se zdrojovymi vynatky"
+  "version": "localai-7",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-7/tasks.json",
+  "sha256": "1dce9c0dda1dea303a399d3895045d89d32dd68fbd922563d9bd62a89bd54b53",
+  "notes": "local_ai dotaz: kod opravy, kratsi prompt po HTTP400 localai-6"
 }
