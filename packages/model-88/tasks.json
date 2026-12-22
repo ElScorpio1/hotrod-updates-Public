@@ -1,0 +1,18 @@
+{
+ "tasks": [
+  {
+   "id": "model88-01-log",
+   "type": "read_file",
+   "args": {
+    "path": "Saved/Logs/HotRod.log"
+   }
+  },
+  {
+   "id": "model88-02-crashes",
+   "type": "list_files",
+   "args": {
+    "path": "Saved/Crashes"
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
-  "version": "model-87",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-87/tasks.json",
-  "sha256": "d7142428f66b6626bdcb96d3099b337d7c6cbde652609dabda0e15a1066f6b06",
-  "notes": "HOT ROD v78 oprava padu pri hrani"
+ "version": "model-88",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-88/tasks.json",
+ "sha256": "085aac4aac4cce9deee27ecfc287dab04c89663e0f234915b537ffe88a7c457c",
+ "notes": "HOT ROD v78 cteni crash logu"
 }
