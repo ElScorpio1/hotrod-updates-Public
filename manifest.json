@@ -1,6 +1,6 @@
 {
-  "version": "localai-7",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-7/tasks.json",
-  "sha256": "1dce9c0dda1dea303a399d3895045d89d32dd68fbd922563d9bd62a89bd54b53",
-  "notes": "local_ai dotaz: kod opravy, kratsi prompt po HTTP400 localai-6"
+  "version": "localai-8",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-8/tasks.json",
+  "sha256": "b635dc785a287029a0a6c433d9bb7ee5bd432956d79a77d6c4b42bceea1a6ebb",
+  "notes": "local_ai dotaz: kod opravy, maly prompt po HTTP400 localai-6/7"
 }
