@@ -1,6 +1,6 @@
 {
- "version": "model-85",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-85/tasks.json",
- "sha256": "c462afeb8404f3fc458a4a77e4e3f40c99b663b1745d71fd038791cf54281b6b",
- "notes": "v76 Pribram opakovana kompilace po zavreni editoru (Live Coding exit 6)"
+ "version": "model-86",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-86/tasks.json",
+ "sha256": "785118cf92fed860492796d3f20e5768557f85a24779ab0149eb54ce9000a76c",
+ "notes": "v77 Pribram Prazska detaily: vikyře, dlazebni kostky, lucerny, stity, kose, svody, hvezda"
 }
