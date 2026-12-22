@@ -1,6 +1,6 @@
 {
- "version": "auto-1000mb-orig20-cast10-11",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-orig20-cast10-11/tasks.json",
- "sha256": "43ffe4d4a71cebd91d5f88f5df3d8f6901f8956494e9efc1679a3bce32601c05",
- "notes": "puvodni mesh casti (10, 11)"
+ "version": "localai-11",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-11/tasks.json",
+ "sha256": "9cdb14c2f6ea90448ed2a7e312325ba8babb0a5bcf617280e5b8823b2104d196",
+ "notes": "local_ai qwen noviny + pad hry"
 }
