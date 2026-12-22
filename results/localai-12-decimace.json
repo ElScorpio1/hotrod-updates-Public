@@ -1,0 +1,13 @@
+{
+  "id": "localai-12-decimace",
+  "type": "local_ai",
+  "started_at": "2026-12-22T12:10:04+00:00",
+  "output": {
+    "model": "qwen3-coder:30b",
+    "response": "**Největší rizika postupu:**\n\n1. **Přílišná dekumace** – poměr 0.15 může způsobit viditelné artefakty, zejména na hladkých plochách (např. skla, kola).\n2. **Špatné rozdělení UV** – při použití `seams_from_islands` a `delimit SEAM+UV` může dojít k nesprávnému rozložení textur, pokud nejsou ručně upraveny.\n3. **Ztráta detailu na kola** – pokud jsou kola soustružena zvlášť a pak přidána do mesh, může dojít ke špatnému spojení s hlavním modelem.\n4. **Nesprávné triangulace** – při triangulaci mohou vzniknout nepřirozené hrany nebo zvýšené artefakty.\n5. **Neefektivní použití SEAMs** – pokud nejsou správně nastaveny, může dojít k nesprávnému rozložení UV na renderu.\n\n---\n\n**Co zkontrolovat na renderech:**\n\n- **Textury a UV mapy** – bez šedých nebo překrývajících se oblastí.\n- **Díry a špatné spojení** – hlavně mezi koly a tělem.\n- **Zaoblení a hladkost** – zda se neprojevují „šedé“ nebo příliš ostré hrany.\n- **Světelné artefakty** – např. nepravidelné stíny na skle nebo kola.\n- **Normal mapy (ORM)** – zda jsou správně připojeny a nezpůsobují „šedé“ plochy.\n- **Rozlišení textur** – 2048x2048 musí být dostatečné, aby se nesnížilo na renderu.\n\n---\n\n**Tip:** Před finalizací renderu zkontroluj výsledek v **Cycles** i **Eevee**, protože chování může být jiné.",
+    "eval_count": 580,
+    "total_duration_ns": 21408725400
+  },
+  "status": "ok",
+  "finished_at": "2026-12-22T12:10:25+00:00"
+}
