@@ -1,0 +1,1 @@
+{"tasks": [{"id": "1000mb-oprava4", "type": "blender_car_repair", "args": {"input": "1000mb.glb", "kind": "1000mb", "timeout_seconds": 1800}}]}

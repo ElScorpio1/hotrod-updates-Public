@@ -1,6 +1,6 @@
 {
- "version": "auto-1000mb-oprava3",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava3/tasks.json",
- "sha256": "5177b774a7facdc11b830bc965723a24f95069f8911795c2f9ee43df066cb23c",
- "notes": "blender_car_repair 1000mb na Janove PC"
+ "version": "auto-1000mb-oprava4",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava4/tasks.json",
+ "sha256": "40a7863e7e1a868ae61e0726f532e3f2151c3653a5b18377c9cc1ec4b25a837a",
+ "notes": "blender_car_repair 1000mb bez zavislosti, vstup uz v inbox"
 }
