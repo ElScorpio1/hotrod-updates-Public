@@ -1,0 +1,21 @@
+{
+  "id": "model74-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-22T02:32:39+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 134137,
+        "sha256": "c6ad9cde78bdbba3"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 105564,
+        "sha256": "683663e5cb982260"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-22T02:32:39+00:00"
+}
