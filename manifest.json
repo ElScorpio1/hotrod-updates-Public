@@ -1,6 +1,6 @@
 {
- "version": "model-82",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-82/tasks.json",
- "sha256": "7104fc672376acd664dfe170e70483147430cfa895524c8adfa5b156b85a3ffc",
- "notes": "v74 noviny: MB v pozadi jako puvodni, okna na inzeratech, inzeraty jen 1000 MB a 120L"
+ "version": "model-83",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-83/tasks.json",
+ "sha256": "4aaa69abe2e788440a015afc129779479087967f3b1b3dc7fa2af5bd4b9062ad",
+ "notes": "v75 noviny: fotky 1000 MB a 120L, okna presne, auto vzadu podle garaze"
 }
