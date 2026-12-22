@@ -1,1 +1,1 @@
-{"version": "model-91", "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-91/tasks.json", "sha256": "146d831c1ed7c1e95786f877b12793a1dbbe74993432d4acff19347a20d95911", "notes": "HOT ROD v80 oprava padu AddToRoot -> FGCObject"}
+{"version": "model-92", "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-92/tasks.json", "sha256": "267dc17dc37a19ba6840b262d4e1a61a3246ea8f32abe12805f4c6fe0081e556", "notes": "HOT ROD v80 oprava padu AddToRoot, vynucena rekompilace"}
