@@ -1,6 +1,6 @@
 {
- "version": "auto-1000mb-decimace2",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-decimace2/tasks.json",
- "sha256": "de2cdfd1b456975dfbef3e461f910840252f1b6adbe38189b78b2031642cd5e0",
- "notes": "cast 20 znovu + konsultace Qwen + decimace 1000mb orig UV"
+  "version": "model-87",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-87/tasks.json",
+  "sha256": "d7142428f66b6626bdcb96d3099b337d7c6cbde652609dabda0e15a1066f6b06",
+  "notes": "HOT ROD v78 oprava padu pri hrani"
 }
