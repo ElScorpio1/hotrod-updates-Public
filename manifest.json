@@ -1,6 +1,6 @@
 {
- "version": "model-88",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-88/tasks.json",
- "sha256": "085aac4aac4cce9deee27ecfc287dab04c89663e0f234915b537ffe88a7c457c",
- "notes": "HOT ROD v78 cteni crash logu"
+ "version": "model-89",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-89/tasks.json",
+ "sha256": "d299a428a9f1598a549eed1ac89053349941448ad7dfb7978cab6393f4f5a91b",
+ "notes": "HOT ROD v79 decimace2 auto do hry"
 }
