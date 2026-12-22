@@ -1,0 +1,12 @@
+{
+  "id": "1100mb-vstup1",
+  "type": "write_compute_input",
+  "started_at": "2026-12-22T03:49:46+00:00",
+  "output": {
+    "written": "compute/inbox/1100mb.glb",
+    "bytes": 1769200,
+    "sha256": "028959cff0567be4858d5073cc9f7bfe59ec689b6c1f1caa95d30fe48da5085e"
+  },
+  "status": "ok",
+  "finished_at": "2026-12-22T03:49:46+00:00"
+}
