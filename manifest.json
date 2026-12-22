@@ -1,6 +1,6 @@
 {
- "version": "model-89",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-89/tasks.json",
- "sha256": "d299a428a9f1598a549eed1ac89053349941448ad7dfb7978cab6393f4f5a91b",
- "notes": "HOT ROD v79 decimace2 auto do hry"
+ "version": "model-90",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-90/tasks.json",
+ "sha256": "5305bf6650b0bd85257b2384e0565c38c826b27d056fa197ed70aafbd8d7870b",
+ "notes": "HOT ROD v79 decimace2 auto do hry, blob ve 3 casti"
 }
