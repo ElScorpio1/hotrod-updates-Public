@@ -1,6 +1,6 @@
 {
-  "version": "localai-5",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-5/tasks.json",
-  "sha256": "aea96dcae31082192ef0d7872e672ab86c11ea8327f74f812585957a614f008e",
-  "notes": "local_ai dotaz: kod opravy garaze novin narazniku v69"
+  "version": "localai-6",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-6/tasks.json",
+  "sha256": "36eff512109d9df08882b38b73c24ea509e482a65ca5ddc575d5dd37442f1260",
+  "notes": "local_ai dotaz: kod opravy garaze novin narazniku se zdrojovymi vynatky"
 }
