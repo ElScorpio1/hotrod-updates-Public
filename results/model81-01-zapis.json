@@ -1,0 +1,21 @@
+{
+  "id": "model81-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-22T02:58:37+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 109747,
+        "sha256": "87851257f76df09f"
+      },
+      {
+        "path": "Source/HotRod/HotRodNewspaperMBData.h",
+        "bytes": 395268,
+        "sha256": "72329af78f8aee4e"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-22T02:58:37+00:00"
+}
