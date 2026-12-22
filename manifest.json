@@ -1,6 +1,1 @@
-{
- "version": "localai-12",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-12/tasks.json",
- "sha256": "908371b5ad38dfe8944c9b397a76cbc7bcf2ffd89d9feabe5bd3339454102f33",
- "notes": "local_ai qwen auto + noviny cele zadani"
-}
+{"notes": "oprava auta agent v15/v14 decimace2 skla neměnit jen devět bodů textura 4K ostrá", "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v15/tasks.json", "sha256": "7ad6f802538113e71d34d6cef5307f59ebc93a472d475fa4af7c91fd93a78da1", "version": "auto-1000mb-oprava-v15"}
