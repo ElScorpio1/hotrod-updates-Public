@@ -1,0 +1,13 @@
+{
+  "id": "localai-10",
+  "type": "local_ai",
+  "started_at": "2026-12-22T02:02:22+00:00",
+  "output": {
+    "model": "qwen3-coder:30b",
+    "response": "```cpp\nvoid AMyActor::CreateChromedGrille(const UMaterialInterface* ChromMaterial)\n{\n    if (!RootComponent) return;\n\n    UStaticMeshComponent* GrilleComponent = NewObject<UStaticMeshComponent>(this);\n    GrilleComponent->SetupAttachment(RootComponent);\n    GrilleComponent->SetRelativeLocation(FVector(0.0f, 0.0f, 0.0f));\n    GrilleComponent->SetRelativeRotation(FRotator(0.0f, 0.0f, 0.0f));\n    GrilleComponent->SetRelativeScale3D(FVector(1.0f, 1.0f, 1.0f));\n\n    // Vytvoření jednoduchého zakřiveného profilu (např. kruhový průřez)\n    TArray<FVector> Vertices;\n    const int32 NumVertices = 32;\n    const float Radius = 50.0f;\n\n    for (int32 i = 0; i < NumVertices; ++i)\n    {\n        const float Angle = (float)i / (float)NumVertices * PI * 2.0f;\n        Vertices.Add(FVector(Radius * FMath::Cos(Angle), Radius * FMath::Sin(Angle), 0.0f));\n    }\n\n    // Vytvoření statického meshu z profilu\n    UStaticMesh* NewMesh = NewObject<UStaticMesh>(this);\n    NewMesh->InitMeshDescription(Vertices.Num());\n\n    TArray<FVector> VertexPositions;\n    for (const FVector& V : Vertices)\n    {\n        VertexPositions.Add(V);\n    }\n\n    // Vytvoření jednoduchého meshu (pouze základní geometrie bez segmentů)\n    FStaticMeshBuildSettings BuildSettings;\n    BuildSettings.bRecomputeNormals = false;\n    BuildSettings.bComputeTangents = false;\n\n    // Nastavení materiálu\n    if (ChromMaterial)\n    {\n        NewMesh->SetMaterial(0, ChromMaterial);\n    }\n\n    GrilleComponent->SetStaticMesh(NewMesh);\n}\n```",
+    "eval_count": 470,
+    "total_duration_ns": 28768048300
+  },
+  "status": "ok",
+  "finished_at": "2026-12-22T02:02:51+00:00"
+}
