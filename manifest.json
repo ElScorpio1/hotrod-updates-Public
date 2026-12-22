@@ -1,6 +1,6 @@
 {
-  "version": "localai-10",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-10/tasks.json",
-  "sha256": "2c84de2640f19ca13ebf625310e3d1c0f568121b6f38e7d063208f375139957a",
-  "notes": "local_ai test qwen3-coder:30b chrom naraznik"
+  "version": "model-73",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-73/tasks.json",
+  "sha256": "6b80907ab4543c980f579b35ef190b72d62a27185055945663f4ffd5c35cf82b",
+  "notes": "v70 zuby pryc, souvisly naraznik, kola dovnitr, garaz tepla, noviny fotka MOTOR"
 }
