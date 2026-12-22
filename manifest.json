@@ -1,6 +1,6 @@
 {
- "version": "model-76",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-76/tasks.json",
- "sha256": "d8f92defd2b120a8d7eaf03de618f5c4b39bc96d7316bcb357e33e15a3e79be3",
- "notes": "v72 noviny klikaci, zpet do garaze, v pozadi auto z garaze"
+ "version": "model-77",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-77/tasks.json",
+ "sha256": "57e1f9173d050ec259902b5ee0c5ea1028e6484b785218deafe8a5ea69893890",
+ "notes": "v72 funkce z garaze, noviny na stole klik, auto v pozadi podle garaze"
 }
