@@ -1,0 +1,8 @@
+{
+  "id": "model89-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-22T12:26:13+00:00",
+  "status": "blocked_or_failed",
+  "error": "Soubor je prilis velky (max 2 MB): Source/HotRod/Skoda1000MBMeshData.h",
+  "finished_at": "2026-12-22T12:26:13+00:00"
+}
