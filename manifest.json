@@ -1,6 +1,6 @@
 {
- "version": "auto-1000mb-orig20-cast1",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-orig20-cast1/tasks.json",
- "sha256": "187350dc861043c57695c4b7b7668c5155c405b9b6af0042c9ca7d09ffd5901c",
- "notes": "puvodni mesh 1000mb cast 1/20 pro decimaci v4"
+ "version": "auto-1000mb-orig20-cast2-3",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-orig20-cast2-3/tasks.json",
+ "sha256": "ac66acecc94c2da899d7822fb2b490512bdb37de89c416591b463670d1acc9e5",
+ "notes": "puvodni mesh casti (2, 3)"
 }
