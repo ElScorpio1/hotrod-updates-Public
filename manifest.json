@@ -1,6 +1,6 @@
 {
- "version": "ping-repair-1",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/ping-repair-1/tasks.json",
- "sha256": "68e4bb8f546a1a5e12da01558ab85f68434938fb88b7ba962a0fce44f019bd8d",
- "notes": "ping blender_car_repair"
+ "version": "auto-1000mb-oprava3",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava3/tasks.json",
+ "sha256": "5177b774a7facdc11b830bc965723a24f95069f8911795c2f9ee43df066cb23c",
+ "notes": "blender_car_repair 1000mb na Janove PC"
 }
