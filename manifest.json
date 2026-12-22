@@ -1,6 +1,6 @@
 {
- "version": "model-83",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-83/tasks.json",
- "sha256": "4aaa69abe2e788440a015afc129779479087967f3b1b3dc7fa2af5bd4b9062ad",
- "notes": "v75 noviny: fotky 1000 MB a 120L, okna presne, auto vzadu podle garaze"
+ "version": "model-84",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-84/tasks.json",
+ "sha256": "23522af137298bceca617e7a3f687d238f12076b992126c5d78e6cd0ca3254fc",
+ "notes": "v76 Pribram: policie po silnicni siti okruhu, Kral finale 3 kola"
 }
