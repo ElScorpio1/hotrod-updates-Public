@@ -1,6 +1,6 @@
 {
- "version": "auto-1100mb-oprava1",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1100mb-oprava1/tasks.json",
- "sha256": "94f24eeaa9e9ebef685891edd4f0685b6754f1cd6becf6d4ef524a980ee60a5a",
- "notes": "blender_car_repair 1100mb bez zavislosti"
+ "version": "auto-mbx-oprava1",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-mbx-oprava1/tasks.json",
+ "sha256": "acf3017ab4f7bf7137519c3602740e3585ec0c0ea1141649d5c5db1cd0a3633b",
+ "notes": "blender_car_repair mbx bez zavislosti"
 }
