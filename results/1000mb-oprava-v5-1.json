@@ -1,8 +1,8 @@
 {
   "id": "1000mb-oprava-v5-1",
   "type": "blender_car_repair",
-  "started_at": "2026-12-22T13:21:29+00:00",
+  "started_at": "2026-12-22T13:21:32+00:00",
   "status": "blocked_or_failed",
   "error": "blender_car_repair bere jen args.input, args.kind a timeout.",
-  "finished_at": "2026-12-22T13:21:29+00:00"
+  "finished_at": "2026-12-22T13:21:32+00:00"
 }
