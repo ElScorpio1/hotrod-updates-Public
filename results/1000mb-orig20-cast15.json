@@ -1,0 +1,12 @@
+{
+  "id": "1000mb-orig20-cast15",
+  "type": "write_compute_input",
+  "started_at": "2026-12-22T11:49:51+00:00",
+  "output": {
+    "written": "compute/inbox/1000mb-orig-15.glb",
+    "bytes": 1451322,
+    "sha256": "0371a53cdf2ea255e3bdbce336e69c1f2590a08d6d032cd6e8c88a56427684a4"
+  },
+  "status": "ok",
+  "finished_at": "2026-12-22T11:49:51+00:00"
+}
