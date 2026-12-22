@@ -1,6 +1,6 @@
 {
- "version": "model-77",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-77/tasks.json",
- "sha256": "57e1f9173d050ec259902b5ee0c5ea1028e6484b785218deafe8a5ea69893890",
- "notes": "v72 funkce z garaze, noviny na stole klik, auto v pozadi podle garaze"
+ "version": "model-78",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-78/tasks.json",
+ "sha256": "cb09d6025a3a473808c85db2cc7f6258137925eb67b8cd085a86916bfcf9838e",
+ "notes": "v72 bublina pri najeti kurzorem, funkce z garaze, noviny na stole"
 }
