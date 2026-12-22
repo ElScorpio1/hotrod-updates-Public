@@ -1,6 +1,6 @@
 {
- "version": "auto-1000mb-orig20-cast20",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-orig20-cast20/tasks.json",
- "sha256": "baef741037fd302d21fe475b982cd545782ab613073db3b58cc3ae3b258c2894",
- "notes": "puvodni mesh cast 20/20"
+ "version": "auto-1000mb-decimace2",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-decimace2/tasks.json",
+ "sha256": "de2cdfd1b456975dfbef3e461f910840252f1b6adbe38189b78b2031642cd5e0",
+ "notes": "cast 20 znovu + konsultace Qwen + decimace 1000mb orig UV"
 }
