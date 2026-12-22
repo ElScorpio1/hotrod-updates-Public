@@ -1,6 +1,6 @@
 {
- "version": "model-81",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-81/tasks.json",
- "sha256": "64e112a7f40f4731f7c7bdb3e3d20956e34a18c89eaa2492463c6d84c06904fa",
- "notes": "v74 noviny: MB v pozadi jako puvodni auto, okna presne na inzeratech"
+ "version": "model-82",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-82/tasks.json",
+ "sha256": "7104fc672376acd664dfe170e70483147430cfa895524c8adfa5b156b85a3ffc",
+ "notes": "v74 noviny: MB v pozadi jako puvodni, okna na inzeratech, inzeraty jen 1000 MB a 120L"
 }
