@@ -1,6 +1,6 @@
 {
- "version": "auto-1000mb-orig20-cast6-7",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-orig20-cast6-7/tasks.json",
- "sha256": "eb763596326fd72df7425545119d45aa9bc58a5fe5044393e59e97a36c265614",
- "notes": "puvodni mesh casti (6, 7)"
+ "version": "auto-1000mb-orig20-cast8-9",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-orig20-cast8-9/tasks.json",
+ "sha256": "3a352f9535be04e5b1f91164ebe4410b2950b29d7b4b7aca77a6f22c126c3055",
+ "notes": "puvodni mesh casti (8, 9)"
 }
