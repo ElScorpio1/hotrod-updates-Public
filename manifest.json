@@ -1,6 +1,1 @@
-{
- "version": "model-90",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-90/tasks.json",
- "sha256": "5305bf6650b0bd85257b2384e0565c38c826b27d056fa197ed70aafbd8d7870b",
- "notes": "HOT ROD v79 decimace2 auto do hry, blob ve 3 casti"
-}
+{"notes":"oprava auta agent v5 blender_car_repair 1000mb-orig.glb","package_url":"https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v5/tasks.json","sha256":"2219d86ddd7409d4ccebc897e9d3388090b20a850a746ba1b6cc25f872a6a55a","version":"auto-1000mb-oprava-v5"}
