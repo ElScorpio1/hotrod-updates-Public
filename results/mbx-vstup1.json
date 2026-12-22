@@ -1,0 +1,12 @@
+{
+  "id": "mbx-vstup1",
+  "type": "write_compute_input",
+  "started_at": "2026-12-22T03:54:48+00:00",
+  "output": {
+    "written": "compute/inbox/mbx.glb",
+    "bytes": 1866744,
+    "sha256": "bcf50949a4d5c9352f81963ba9716a05c6d8193ead73fb5eefd9a65f1a71d262"
+  },
+  "status": "ok",
+  "finished_at": "2026-12-22T03:54:48+00:00"
+}
