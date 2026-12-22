@@ -1,0 +1,8 @@
+{
+  "id": "model74-03-garaz",
+  "type": "unreal_run",
+  "started_at": "2026-12-22T02:32:47+00:00",
+  "status": "blocked_or_failed",
+  "error": "Screenshot musi byt .png v results/artifacts.",
+  "finished_at": "2026-12-22T02:32:47+00:00"
+}
