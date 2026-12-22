@@ -1,0 +1,8 @@
+{
+  "id": "1000mb-oprava-v13-1",
+  "type": "blender_car_repair",
+  "started_at": "2026-12-22T15:12:36+00:00",
+  "status": "blocked_or_failed",
+  "error": "Otisk skriptu compute/blender_car_repair.py nesedi s otiskem v agentovi (0b51f104e274d6be351d64a254371eb9516f24e4fe740a566f6629df5522b561). Skript se NESPousti.",
+  "finished_at": "2026-12-22T15:12:36+00:00"
+}
