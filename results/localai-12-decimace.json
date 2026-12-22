@@ -1,13 +1,13 @@
 {
   "id": "localai-12-decimace",
   "type": "local_ai",
-  "started_at": "2026-12-22T12:10:04+00:00",
+  "started_at": "2026-12-22T12:10:03+00:00",
   "output": {
     "model": "qwen3-coder:30b",
-    "response": "**Největší rizika postupu:**\n\n1. **Přílišná dekumace** – poměr 0.15 může způsobit viditelné artefakty, zejména na hladkých plochách (např. skla, kola).\n2. **Špatné rozdělení UV** – při použití `seams_from_islands` a `delimit SEAM+UV` může dojít k nesprávnému rozložení textur, pokud nejsou ručně upraveny.\n3. **Ztráta detailu na kola** – pokud jsou kola soustružena zvlášť a pak přidána do mesh, může dojít ke špatnému spojení s hlavním modelem.\n4. **Nesprávné triangulace** – při triangulaci mohou vzniknout nepřirozené hrany nebo zvýšené artefakty.\n5. **Neefektivní použití SEAMs** – pokud nejsou správně nastaveny, může dojít k nesprávnému rozložení UV na renderu.\n\n---\n\n**Co zkontrolovat na renderech:**\n\n- **Textury a UV mapy** – bez šedých nebo překrývajících se oblastí.\n- **Díry a špatné spojení** – hlavně mezi koly a tělem.\n- **Zaoblení a hladkost** – zda se neprojevují „šedé“ nebo příliš ostré hrany.\n- **Světelné artefakty** – např. nepravidelné stíny na skle nebo kola.\n- **Normal mapy (ORM)** – zda jsou správně připojeny a nezpůsobují „šedé“ plochy.\n- **Rozlišení textur** – 2048x2048 musí být dostatečné, aby se nesnížilo na renderu.\n\n---\n\n**Tip:** Před finalizací renderu zkontroluj výsledek v **Cycles** i **Eevee**, protože chování může být jiné.",
-    "eval_count": 580,
-    "total_duration_ns": 21408725400
+    "response": "**Největší rizika postupu:**\n\n1. **Přílišná redukce geometrie** – poměr 0.15 může způsobit ztrátu detailů, zejména na rovinných plochách a hranách.\n2. **Špatné rozložení UV** – pokud jsou UV mapy špatně rozložené, může dojít k deformacím nebo překrývání při decimaci.\n3. **Ztráta kvality na kola** – pokud jsou kola soustružena zvlášť a nesedí perfektně s ostatní geometrií, může dojít k \"přechodům\" nebo špatnému spojení.\n4. **Neefektivní nastavení seams_from_islands** – pokud nejsou správně nastaveny seamy, může dojít k narušení UV mapy při decimaci.\n5. **Nepřesné triangulace** – pokud není triangulace správně nastavena, může vzniknout chybná topologie.\n\n---\n\n**Co zkontrolovat na renderech:**\n\n- **Bezdiré plochy** – žádné díry ani špatné spojení mezi částmi.\n- **Plynulost hran a povrchů** – žádné \"škrábance\" nebo zvlnění.\n- **Kvalita textur** – žádné nesedící UV, překrývání, roztrhané sklo.\n- **Přechody mezi koly a tělem** – nesmí být vidět \"švy\" nebo \"přechodové artefakty\".\n- **Stínování a normály** – bez \"šedivých\" nebo zvláštních stínů, normály musí být správně spočítány.\n\n---\n\n**Tip:** Při decimaci použij nastavení „Delimit: SEAM + UV“, ale zkontroluj, že všechny seamy odpovídají skutečným hranám a nejsou umístěny náhodně.",
+    "eval_count": 564,
+    "total_duration_ns": 29097624500
   },
   "status": "ok",
-  "finished_at": "2026-12-22T12:10:25+00:00"
+  "finished_at": "2026-12-22T12:10:32+00:00"
 }
