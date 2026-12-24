@@ -1,0 +1,18 @@
+{
+  "tasks": [
+    {
+      "id": "ping-v46-1",
+      "type": "ping",
+      "args": {}
+    },
+    {
+      "id": "1000mb-oprava-v46-1",
+      "type": "blender_car_repair",
+      "args": {
+        "input": "1000mb-orig.glb",
+        "kind": "1000mb"
+      },
+      "timeout": 3600
+    }
+  ]
+}
