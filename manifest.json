@@ -1,13 +1,13 @@
 {
- "version": "model-162-jina-ai-orig-komplet",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-162/tasks.json",
- "package_sha256": "616d0f65e00a66b4fb6c9e1485554eeaa00a9282b7bdfb3783092707f3739cc2",
- "sha256": "616d0f65e00a66b4fb6c9e1485554eeaa00a9282b7bdfb3783092707f3739cc2",
+ "version": "model-163-jina-ai-kola-skla-interier",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-163/tasks.json",
+ "package_sha256": "5b3731c321bc8e38814efca11ee7f51c19efe8b960abf0700f74cc99d0262840",
+ "sha256": "5b3731c321bc8e38814efca11ee7f51c19efe8b960abf0700f74cc99d0262840",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
   "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
   "version": "v103-lnk1104-retry",
   "version_number": 103
  },
- "notes": "Jan tohle tam chci ne neco jineho: modry orig model komplet, oprava preskoceneho balicku 159."
+ "notes": "Jan nahraj tam to co chci: modry orig model, kola ne bila, skla cira, interier videt. Solar konzultace HTTP422 selhala, zaznam."
 }
