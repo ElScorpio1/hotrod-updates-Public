@@ -1,19 +1,19 @@
 {
-  "version": "model-103-pribram-v85-auto-v61-paralelni",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-103/tasks.json",
-  "package_sha256": "22a18f2bd7cbf358a840e7ea1dfd7afb0fefae571ab431d4f2bc1908e19cfd82",
-  "sha256": "22a18f2bd7cbf358a840e7ea1dfd7afb0fefae571ab431d4f2bc1908e19cfd82",
+  "version": "model-104-pribram-v85-auto-v62-paralelni",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-104/tasks.json",
+  "package_sha256": "c1fb83be2f60a1e57b5fe1e63bea4d5b0660ebc1f5420a7d093a21b4ec65970a",
+  "sha256": "c1fb83be2f60a1e57b5fe1e63bea4d5b0660ebc1f5420a7d093a21b4ec65970a",
   "agent_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-103/agent.py",
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-104/agent.py",
     "sha256": "3342fecbac4a6ac2452b553d097062b10094aa4ca4ac370e4cf82240db274d53",
     "version": "v101-cache-buster",
     "version_number": 101
   },
   "car_repair_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v61/blender_car_repair.py",
-    "sha256": "c2134fe88245c250360cce652c5561daa3aeca9e429213d54826ad0ceac0b560",
-    "version": "v61",
-    "version_number": 61
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v62/blender_car_repair.py",
+    "sha256": "5ae7544e5a44ae8596a199d4a1c501e7e792b106245800f39d52b647a17a9576",
+    "version": "v62",
+    "version_number": 62
   },
-  "notes": "Pribram v85 + auto v61 poklice/zasterka bez puntiku, predek v28, agent v97 cache-buster"
+  "notes": "Pribram v85 + auto v62 oprava padu v61, predek v28, agent v97 cache-buster"
 }
