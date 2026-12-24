@@ -1,0 +1,8 @@
+{
+  "id": "combined-pribram-skoda-compile2-20261224",
+  "type": "unreal_compile",
+  "started_at": "2026-12-24T18:15:28+00:00",
+  "status": "blocked_or_failed",
+  "error": "Kompilace SELHALA (exit 3762504530). Dalsi ukoly se nespousti, zadny screenshot ze stareho buildu. Konec logu:\n\nUnhandled exception. System.IO.FileNotFoundException: Could not find file 'C:\\Users\\ERION BUILDZ\\AppData\\Local\\UnrealBuildTool\\Trace.uba'.\nFile name: 'C:\\Users\\ERION BUILDZ\\AppData\\Local\\UnrealBuildTool\\Trace.uba'\n   at System.IO.File.Move(String sourceFileName, String destFileName, Boolean overwrite)\n   at EpicGames.Core.FileReference.Move(FileReference sourceLocation, FileReference targetLocation)\n   at EpicGames.Core.Log.BackupLogFile(FileReference outputFile)\n   at UnrealBuildTool.UnrealBuildTool.Main(String[] ArgumentsArray)\n",
+  "finished_at": "2026-12-24T18:15:32+00:00"
+}
