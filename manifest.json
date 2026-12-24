@@ -1,19 +1,19 @@
 {
- "version": "model-116-pribram-v85-auto-v74-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-116/tasks.json",
- "package_sha256": "d02e85108d4812eda9630eb8d57ad96426ad56d206050984c3b5d6892faf5eb5",
- "sha256": "d02e85108d4812eda9630eb8d57ad96426ad56d206050984c3b5d6892faf5eb5",
+ "version": "model-117-pribram-v85-auto-v75-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-117/tasks.json",
+ "package_sha256": "014826bcffa1040ebddd7db718d4958bed5c9f3da7d2e8cf0cc890bab17b6a24",
+ "sha256": "014826bcffa1040ebddd7db718d4958bed5c9f3da7d2e8cf0cc890bab17b6a24",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-116/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-117/agent.py",
   "sha256": "3342fecbac4a6ac2452b553d097062b10094aa4ca4ac370e4cf82240db274d53",
   "version": "v101-cache-buster",
   "version_number": 101
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v74/blender_car_repair.py",
-  "sha256": "b5a8864585146d2973d73036e1a97402d3c78718378a150560901cc3c7e0ef00",
-  "version": "v74",
-  "version_number": 74
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v75/blender_car_repair.py",
+  "sha256": "b899722af4fbc233879c1c8eecdf22c7152b11adf90c43e13f854670ac03ee7b",
+  "version": "v75",
+  "version_number": 75
  },
- "notes": "Pribram v85 + auto v74 interier materialy Solar, razitko v92, predek v28, paralelne"
+ "notes": "Pribram v85 + auto v75 poklice/naraznik stineni kopule, razitko v93, predek v28, paralelne"
 }
