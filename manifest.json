@@ -1,13 +1,13 @@
 {
- "version": "model-164-jina-ai-posledni-model",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-164/tasks.json",
- "package_sha256": "7a11d1256c0c9df6ebd60c8d9903bf8efbb4e41ffb63467a1627fcb53692b838",
- "sha256": "7a11d1256c0c9df6ebd60c8d9903bf8efbb4e41ffb63467a1627fcb53692b838",
+ "version": "model-165-jina-ai-poklice",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-165/tasks.json",
+ "package_sha256": "1ae4ae62bd916ae998f1eaacfd257efb699d6e6804a0a256cc3b54823bc79763",
+ "sha256": "1ae4ae62bd916ae998f1eaacfd257efb699d6e6804a0a256cc3b54823bc79763",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
   "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
   "version": "v103-lnk1104-retry",
   "version_number": 103
  },
- "notes": "Jan proc nenahrajes rovnou posledni model: posledni GLB orig-opravene komplet ve hre, poklice tmavy chrom."
+ "notes": "Jan: presne model z 1000mb-orig-zepredu.png nahraj, nic jineho. Poklice chromova kopule+odraz+znak, zbytek orig GLB beze zmeny."
 }
