@@ -1,13 +1,13 @@
 {
   "car_repair_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v39/blender_car_repair.py",
-    "sha256": "00e14a11d2841bf41fee66591922131d224a394fbfca099db899e064ab613fe8",
-    "version": "v39",
-    "version_number": 39
+    "sha256": "cad42c624bee3177cc60e2812e6bd4e55a3b24c284fd140fbc6ff0cf59b0264b",
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v40/blender_car_repair.py",
+    "version": "v40",
+    "version_number": 40
   },
-  "notes": "oprava auta v39 auto-update chrom odrazove plochy lak hrubsi sloupky schranka",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v39/tasks.json",
-  "sha256": "20693ac6b5d6d67684a167439175ad0f4f48a1ad46529bb0a1c837d7f0145597",
-  "version": "auto-1000mb-oprava-v39",
-  "package_sha256": "20693ac6b5d6d67684a167439175ad0f4f48a1ad46529bb0a1c837d7f0145597"
+  "notes": "v40 zmena zakladu cisty lak normaly kontura skel chrom pruh profil interier checklist originalu ploutev zadniho vika",
+  "package_sha256": "296f2c1b5f954c35168813567c51fbe78c109df7a5bab67cfa0b4830729155e1",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v40/tasks.json",
+  "sha256": "296f2c1b5f954c35168813567c51fbe78c109df7a5bab67cfa0b4830729155e1",
+  "version": "auto-1000mb-oprava-v40"
 }
