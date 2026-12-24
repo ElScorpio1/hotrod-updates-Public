@@ -1,13 +1,13 @@
 {
- "version": "model-166-jina-ai-poklice",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-166/tasks.json",
- "package_sha256": "2711e6e1814c935338a2efea39f54124958c3c0aecbf79b8001df5b490fdcd55",
- "sha256": "2711e6e1814c935338a2efea39f54124958c3c0aecbf79b8001df5b490fdcd55",
+ "version": "model-167-jina-ai-poklice",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-167/tasks.json",
+ "package_sha256": "e6be5de6ce6448464527bd56536a0fce22770056cd962f1eee360f83b509fced",
+ "sha256": "e6be5de6ce6448464527bd56536a0fce22770056cd962f1eee360f83b509fced",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
   "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
   "version": "v103-lnk1104-retry",
   "version_number": 103
  },
- "notes": "Jan neprestavej dokud tam nebude tak jak ma byt. Stejny kod jako model-165 (compile exit0), opraven jen screenshot argument na jina-ai-garaz-166.png."
+ "notes": "Jan neprestavej dokud tam nebude tak jak ma byt. Poklice jasny chrom, svetla kremova misa, mensi sedy znak jako orig obrazek."
 }
