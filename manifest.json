@@ -1,7 +1,13 @@
 {
-  "version": "localai-v45",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-v45/tasks.json",
-  "package_sha256": "c4d193fa853aab17a55a9dc8fd17511c3489c08912d4f252a62c8afdae032feb",
-  "sha256": "c4d193fa853aab17a55a9dc8fd17511c3489c08912d4f252a62c8afdae032feb",
-  "notes": "konzultace Qwen v45 cele zadani"
+  "version": "auto-1000mb-oprava-v45",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v45/tasks.json",
+  "package_sha256": "53b503451cbb8eb3dc768edf37ed3e65b5d60a60e0ee7577e521eeac8fe57348",
+  "sha256": "53b503451cbb8eb3dc768edf37ed3e65b5d60a60e0ee7577e521eeac8fe57348",
+  "car_repair_script": {
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v45/blender_car_repair.py",
+    "sha256": "3b1d7fceda8000344416bb6cf7c5aebfdfc8d91eaa4488b2f7f1f99378040941",
+    "version": "v45",
+    "version_number": 45
+  },
+  "notes": "v45 jen nesedici lak ploutev tesneni zadni svetla zasterka rohy + mereni zateze PC"
 }
