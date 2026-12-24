@@ -1,13 +1,6 @@
 {
-  "car_repair_script": {
-    "sha256": "7e7ec5754a495e77319e7f17d645eab95ebb83b8467ef5a50fbc603a633c2657",
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v43/blender_car_repair.py",
-    "version": "v43",
-    "version_number": 43
-  },
-  "notes": "v43 navrat k v39+v28 predek chrom svetla jen nesedici ploutev naraznik skla sloupky",
-  "package_sha256": "229c8a1e899b598d10b431e147f47b6f538406527e7795c91248e1134ea770cc",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v43/tasks.json",
-  "sha256": "229c8a1e899b598d10b431e147f47b6f538406527e7795c91248e1134ea770cc",
-  "version": "auto-1000mb-oprava-v43"
+ "version": "localai-v44",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-v44/tasks.json",
+ "sha256": "bad757814dfb9822d913eddc23515799a3021b8fb93ec01b81d8742dc9a482d5",
+ "notes": "local_ai qwen cele zadani v44 jen nesedici"
 }
