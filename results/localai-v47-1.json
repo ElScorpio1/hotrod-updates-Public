@@ -1,0 +1,8 @@
+{
+  "id": "localai-v47-1",
+  "type": "local_ai",
+  "started_at": "2026-12-24T05:47:49+00:00",
+  "status": "blocked_or_failed",
+  "error": "Ollama na localhost:11434 neodpovida (<urlopen error [WinError 10061] Nemohlo být vytvořeno žádné připojení, protože cílový počítač je aktivně odmítl>). Je Ollama spustena?",
+  "finished_at": "2026-12-24T05:47:51+00:00"
+}
