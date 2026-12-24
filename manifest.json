@@ -1,19 +1,19 @@
 {
- "version": "model-128-pribram-v92-auto-v86-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-128/tasks.json",
- "package_sha256": "64a1fecb771f36857a715d13a36e00b9e10d6344798234c60d15295d6cfdb71f",
- "sha256": "64a1fecb771f36857a715d13a36e00b9e10d6344798234c60d15295d6cfdb71f",
+ "version": "model-129-pribram-v93-auto-v87-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-129/tasks.json",
+ "package_sha256": "4efa1dc80125c8fc2f9726803f0157f2b44e6967c4b8fae52faef64d5643da78",
+ "sha256": "4efa1dc80125c8fc2f9726803f0157f2b44e6967c4b8fae52faef64d5643da78",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-128/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-129/agent.py",
   "sha256": "e7fd3018b5e882e6f40f61edbcdcbb9e3716f464e7372de4340d7018127d8959",
   "version": "v102-livecoding-retry",
   "version_number": 102
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v86/blender_car_repair.py",
-  "sha256": "cb114c8c95ea06c7422025658622834d97444dac285a5d066d0700db9bdaf3e7",
-  "version": "v86",
-  "version_number": 86
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v87/blender_car_repair.py",
+  "sha256": "e0219384b539d333a5fda43b609c7c5b92fc328d13b5294fc2cf9b06b96cc30a",
+  "version": "v87",
+  "version_number": 87
  },
- "notes": "Pribram v92 jako v91, razitko HOT ROD v104 + auto v86 jen ploutev viditelna (amplituda 0,010 profil 0,035, duvod.json), compile ceka na auto, screenshot pribram-jizda-v104.png, predok v28, paralelne + agent v102"
+ "notes": "Pribram v93 jako v92, razitko HOT ROD v105 + auto v87 Material poklice CHROME_POKLICE (0,40;0,43;0,46) rough 0,20 metal 0,35 na (0,45; (duvod.json), compile ceka na auto, screenshot pribram-jizda-v105.png, predok v28, paralelne + agent v102"
 }
