@@ -1,13 +1,13 @@
 {
-  "version": "auto-1000mb-oprava-v51",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v51/tasks.json",
-  "package_sha256": "a828c099b5d40893010e2effb5891c36920d37d19ee4f58b541d49070ef317d4",
-  "sha256": "a828c099b5d40893010e2effb5891c36920d37d19ee4f58b541d49070ef317d4",
+  "version": "auto-1000mb-oprava-v52",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v52/tasks.json",
+  "package_sha256": "5dfdf749786a681faaf0796c45c8c5331389bc41c1f60cd3ad54bc7657a54a56",
+  "sha256": "5dfdf749786a681faaf0796c45c8c5331389bc41c1f60cd3ad54bc7657a54a56",
   "car_repair_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v51/blender_car_repair.py",
-    "sha256": "c8f8dbed777170f06d780309bec7c0b1e3837003e505cdc225d03e221eba32cd",
-    "version": "v51",
-    "version_number": 51
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v52/blender_car_repair.py",
+    "sha256": "c60cc8f4d029cc7a8620e4cacc109953ea24cb1af9d73b21c1c091cc54d4793f",
+    "version": "v52",
+    "version_number": 52
   },
-  "notes": "v51 pouzdro zadnich svetel nizsi, cocky na sebe, jen Solar"
+  "notes": "v52 pouzdro zadnich svetel pas podle raycast profilu, jen Solar"
 }
