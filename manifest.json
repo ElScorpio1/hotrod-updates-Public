@@ -1,13 +1,13 @@
 {
- "version": "model-157-jina-ai-read-meshdata",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-157/tasks.json",
- "package_sha256": "81534afdeac6c3ff3908a41b48d4d10d59405eeed78193dca0e7529dee96c01e",
- "sha256": "81534afdeac6c3ff3908a41b48d4d10d59405eeed78193dca0e7529dee96c01e",
+ "version": "model-158-jina-ai-orig-komplet",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-158/tasks.json",
+ "package_sha256": "a1707bf315a540c38b8e1559c1563d97c3e6dc258538e4c7004bcdbf926f33c3",
+ "sha256": "a1707bf315a540c38b8e1559c1563d97c3e6dc258538e4c7004bcdbf926f33c3",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
   "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
   "version": "v103-lnk1104-retry",
   "version_number": 103
  },
- "notes": "READ-ONLY hlavicka Skoda1000MBMeshData.h pro kompletni prenos orig GLB materialu. Jan nahraj to tam komplet."
+ "notes": "Jan nahraj komplet orig GLB, cast zapisu mesh dat."
 }
