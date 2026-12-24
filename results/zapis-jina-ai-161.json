@@ -1,0 +1,21 @@
+{
+  "id": "zapis-jina-ai-161",
+  "type": "write_files",
+  "started_at": "2026-12-24T20:23:48+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData3.h",
+        "bytes": 1853037,
+        "sha256": "3f2644f3878b447b"
+      },
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData4.h",
+        "bytes": 1610064,
+        "sha256": "5fb085c14f8c60ab"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-24T20:23:48+00:00"
+}
