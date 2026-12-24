@@ -1,19 +1,19 @@
 {
- "version": "model-127-pribram-v91-auto-v85-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-127/tasks.json",
- "package_sha256": "b60c30a068a4f61a2e78f6905796f594da692e47d772d9e6650cd2b01127f880",
- "sha256": "b60c30a068a4f61a2e78f6905796f594da692e47d772d9e6650cd2b01127f880",
+ "version": "model-128-pribram-v92-auto-v86-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-128/tasks.json",
+ "package_sha256": "64a1fecb771f36857a715d13a36e00b9e10d6344798234c60d15295d6cfdb71f",
+ "sha256": "64a1fecb771f36857a715d13a36e00b9e10d6344798234c60d15295d6cfdb71f",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-127/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-128/agent.py",
   "sha256": "e7fd3018b5e882e6f40f61edbcdcbb9e3716f464e7372de4340d7018127d8959",
   "version": "v102-livecoding-retry",
   "version_number": 102
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v85/blender_car_repair.py",
-  "sha256": "15786c56ce21a01ebaab6b889f545bc34d3a0d46c893c601a22d162c55a5ba0d",
-  "version": "v85",
-  "version_number": 85
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v86/blender_car_repair.py",
+  "sha256": "cb114c8c95ea06c7422025658622834d97444dac285a5d066d0700db9bdaf3e7",
+  "version": "v86",
+  "version_number": 86
  },
- "notes": "Pribram v91 jako v90 (streaming dlazdic tickerem), razitko HOT ROD v103 + auto v85 jen sklo zrcatka MIRRORGLASS, compile ceka na auto (aktualni data do hry), screenshot pribram-jizda-v103.png, predok v28, paralelne + agent v102"
+ "notes": "Pribram v92 jako v91, razitko HOT ROD v104 + auto v86 jen ploutev viditelna (amplituda 0,010 profil 0,035, duvod.json), compile ceka na auto, screenshot pribram-jizda-v104.png, predok v28, paralelne + agent v102"
 }
