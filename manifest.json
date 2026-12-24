@@ -1,13 +1,13 @@
 {
   "car_repair_script": {
-    "sha256": "243addd1fa4ea45bc88f83e0a9b7528fc45d4e4fa3a54624b7e6f872b2930b7e",
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v38/blender_car_repair.py",
-    "version": "v38",
-    "version_number": 38
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v39/blender_car_repair.py",
+    "sha256": "00e14a11d2841bf41fee66591922131d224a394fbfca099db899e064ab613fe8",
+    "version": "v39",
+    "version_number": 39
   },
-  "notes": "oprava auta v38 auto-update azurova chrom plossi poklice uzsi prstenec blinkr tesneni svetla zasterka interier",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v38/tasks.json",
-  "sha256": "3ec61d93b51038411d5b754417afb5cca684ff8536e4d35ce2ed2a0a4f4a9e22",
-  "version": "auto-1000mb-oprava-v38",
-  "package_sha256": "3ec61d93b51038411d5b754417afb5cca684ff8536e4d35ce2ed2a0a4f4a9e22"
+  "notes": "oprava auta v39 auto-update chrom odrazove plochy lak hrubsi sloupky schranka",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v39/tasks.json",
+  "sha256": "20693ac6b5d6d67684a167439175ad0f4f48a1ad46529bb0a1c837d7f0145597",
+  "version": "auto-1000mb-oprava-v39",
+  "package_sha256": "20693ac6b5d6d67684a167439175ad0f4f48a1ad46529bb0a1c837d7f0145597"
 }
