@@ -1,13 +1,13 @@
 {
-  "version": "auto-1000mb-oprava-v47",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v47/tasks.json",
-  "package_sha256": "f1b616ef5ff75aa3c4bf89c1789418b85e05b79c07dda151a080852cea4f8696",
-  "sha256": "f1b616ef5ff75aa3c4bf89c1789418b85e05b79c07dda151a080852cea4f8696",
+  "version": "auto-1000mb-oprava-v48",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v48/tasks.json",
+  "package_sha256": "04b40f71125a6bbd9ee7b4d3c899e812cdbe3ebbe167448cd34744f0643a170f",
+  "sha256": "04b40f71125a6bbd9ee7b4d3c899e812cdbe3ebbe167448cd34744f0643a170f",
   "car_repair_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v47/blender_car_repair.py",
-    "sha256": "7885c4584b6da9e81b505c83edf110b9233cb168a5d90e3be156a249a1bff3cd",
-    "version": "v47",
-    "version_number": 47
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v48/blender_car_repair.py",
+    "sha256": "6d28b21cd9e01f0489f7a141e7f86e709baaad0357ae06d48cd4e9d868a7149f",
+    "version": "v48",
+    "version_number": 48
   },
-  "notes": "v47 ploutev hreben4mm/lak/tesneni/zasterka, jen Solar"
+  "notes": "v48 ploutev geometrii/normalami, lem zapustit, jen Solar"
 }
