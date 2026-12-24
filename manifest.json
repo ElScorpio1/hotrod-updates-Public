@@ -1,13 +1,13 @@
 {
- "version": "model-167-jina-ai-poklice",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-167/tasks.json",
- "package_sha256": "e6be5de6ce6448464527bd56536a0fce22770056cd962f1eee360f83b509fced",
- "sha256": "e6be5de6ce6448464527bd56536a0fce22770056cd962f1eee360f83b509fced",
+ "version": "model-168-orig-final",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-168/tasks.json",
+ "package_sha256": "8c75abc063551b7268e907dc5c2fdc688240c998b75bfdcf16c464058ab14aca",
+ "sha256": "8c75abc063551b7268e907dc5c2fdc688240c998b75bfdcf16c464058ab14aca",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
   "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
   "version": "v103-lnk1104-retry",
   "version_number": 103
  },
- "notes": "Jan neprestavej dokud tam nebude tak jak ma byt. Poklice jasny chrom, svetla kremova misa, mensi sedy znak jako orig obrazek."
+ "notes": "Jan 24.12.2026 22:46: dohledej ktera je ta verze z obrazku a nahraj ji. Jeden finalni: 1000mb-orig-opravene.glb bez cisla verze, presne GLB materialy, bez pridaneho znaku, blinkry z GLB. Nahrazuje model-167, ktery agent jeste nevzal."
 }
