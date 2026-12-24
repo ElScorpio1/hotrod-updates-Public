@@ -1,19 +1,19 @@
 {
- "version": "model-123-pribram-v87-auto-v81-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-123/tasks.json",
- "package_sha256": "97be11da6a52cd420961835a648b1726deac308252e0ff05efcce11c4ae62027",
- "sha256": "97be11da6a52cd420961835a648b1726deac308252e0ff05efcce11c4ae62027",
+ "version": "model-124-pribram-v88-auto-v82-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-124/tasks.json",
+ "package_sha256": "7cdd1e97a9d89cb39e428ed00d3f6fa1453ab3332afdaf3762ebaa20d72eabae",
+ "sha256": "7cdd1e97a9d89cb39e428ed00d3f6fa1453ab3332afdaf3762ebaa20d72eabae",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-123/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-124/agent.py",
   "sha256": "e7fd3018b5e882e6f40f61edbcdcbb9e3716f464e7372de4340d7018127d8959",
   "version": "v102-livecoding-retry",
   "version_number": 102
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v81/blender_car_repair.py",
-  "sha256": "25407fb50978637bdb9b9f9bda45055fadcb8229219c3d3dd30c8018385c2258",
-  "version": "v81",
-  "version_number": 81
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v82/blender_car_repair.py",
+  "sha256": "7d06f83f15d41fc50950778338004d93a3ed66132a9739239715635d4752f0b4",
+  "version": "v82",
+  "version_number": 82
  },
- "notes": "Pribram v87 cela prujezdna: streaming dlazdic podle hrace primo z prostredi (ticker+guard), zaklad v86 fasady Panoramax CC BY-SA 4.0 + auto v81 jen text SPZ tmavy, compile ceka na auto (aktualni data do hry), razitko/screenshot v99, predok v28, paralelne + agent v102 compile ceka na Live Coding (oprava selhani model-122)"
+ "notes": "Pribram v88 jako v87 (streaming dlazdic tickerem, compile v87 ok), razitko HOT ROD v100 + auto v82 jen vnejsi zrcatko CHROME_ZRCATKO, compile ceka na auto (aktualni data do hry), screenshot pribram-jizda-v100.png, predok v28, paralelne + agent v102"
 }
