@@ -1,7 +1,13 @@
 {
-  "version": "localai-v47",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-v47/tasks.json",
-  "package_sha256": "dfa739eef736b2701be9ade9c2d03fb58f471aeb2ec99c0bde34359bbca66a51",
-  "sha256": "dfa739eef736b2701be9ade9c2d03fb58f471aeb2ec99c0bde34359bbca66a51",
-  "notes": "konzultace Qwen v47"
+  "version": "auto-1000mb-oprava-v47",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v47/tasks.json",
+  "package_sha256": "f1b616ef5ff75aa3c4bf89c1789418b85e05b79c07dda151a080852cea4f8696",
+  "sha256": "f1b616ef5ff75aa3c4bf89c1789418b85e05b79c07dda151a080852cea4f8696",
+  "car_repair_script": {
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v47/blender_car_repair.py",
+    "sha256": "7885c4584b6da9e81b505c83edf110b9233cb168a5d90e3be156a249a1bff3cd",
+    "version": "v47",
+    "version_number": 47
+  },
+  "notes": "v47 ploutev hreben4mm/lak/tesneni/zasterka, jen Solar"
 }
