@@ -1,13 +1,7 @@
 {
-  "version": "auto-1000mb-oprava-v44",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v44/tasks.json",
-  "package_sha256": "a31680d9d65f250afe4a7c7154ba76df59be2b07ff6657e197ddd609601b4809",
-  "sha256": "a31680d9d65f250afe4a7c7154ba76df59be2b07ff6657e197ddd609601b4809",
-  "car_repair_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v44/blender_car_repair.py",
-    "sha256": "973e50d86e1e023cf9e1100776122736ed70f157abad85a30de7d695d00db494",
-    "version": "v44",
-    "version_number": 44
-  },
-  "notes": "v44 zastavit zhorsovani navrat nejlepsi zaklad jen nesedici"
+  "version": "localai-v45",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-v45/tasks.json",
+  "package_sha256": "c4d193fa853aab17a55a9dc8fd17511c3489c08912d4f252a62c8afdae032feb",
+  "sha256": "c4d193fa853aab17a55a9dc8fd17511c3489c08912d4f252a62c8afdae032feb",
+  "notes": "konzultace Qwen v45 cele zadani"
 }
