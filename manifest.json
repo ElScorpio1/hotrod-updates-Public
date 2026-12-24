@@ -1,13 +1,13 @@
 {
-  "version": "auto-1000mb-oprava-v53",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v53/tasks.json",
-  "package_sha256": "d9684b28d73a535d428d4f4e3f320cfa27dfada5bc224568d86f489ede801441",
-  "sha256": "d9684b28d73a535d428d4f4e3f320cfa27dfada5bc224568d86f489ede801441",
+  "version": "auto-1000mb-oprava-v54",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v54/tasks.json",
+  "package_sha256": "e8a230e8c7f235c92f948dc48582b0a62fee1df8f3f3baa10a80b21c46bdb29e",
+  "sha256": "e8a230e8c7f235c92f948dc48582b0a62fee1df8f3f3baa10a80b21c46bdb29e",
   "car_repair_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v53/blender_car_repair.py",
-    "sha256": "96f73911cdbd1aee5fb87cb98ebf97c98239bc9d0164f63e38949740c35285f0",
-    "version": "v53",
-    "version_number": 53
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v54/blender_car_repair.py",
+    "sha256": "cadb6d424c671ef97a9a85f178676386a36868bd51334d6e44463ca7bd70b652",
+    "version": "v54",
+    "version_number": 54
   },
-  "notes": "v53 zadni svetla svisle pasy obtekajici roh, jen Solar"
+  "notes": "v54 zadni svetla uzsi loft pres z, predek v28 beze zmeny, jen Solar"
 }
