@@ -1,19 +1,19 @@
 {
- "version": "model-121-pribram-v85-auto-v79-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-121/tasks.json",
- "package_sha256": "3a8f15a14cac1385db289af8e59434b7da1b63e5cc00cdc27a2782024d842a8f",
- "sha256": "3a8f15a14cac1385db289af8e59434b7da1b63e5cc00cdc27a2782024d842a8f",
+ "version": "model-122-pribram-v86-auto-v80-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-122/tasks.json",
+ "package_sha256": "8f2977dbabe81c44860c6da4170eb78e22bba77b5311219ba64e3a00db759098",
+ "sha256": "8f2977dbabe81c44860c6da4170eb78e22bba77b5311219ba64e3a00db759098",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-121/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-122/agent.py",
   "sha256": "3342fecbac4a6ac2452b553d097062b10094aa4ca4ac370e4cf82240db274d53",
   "version": "v101-cache-buster",
   "version_number": 101
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v79/blender_car_repair.py",
-  "sha256": "5b1fb5746d65a4adfc2a53f5b5dc167e172d79eedf366667b7ffc273a71b3577",
-  "version": "v79",
-  "version_number": 79
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v80/blender_car_repair.py",
+  "sha256": "b558f96f3bf0aac595ef9466aa52e572f0013b643fb64189b814c3816a763d3a",
+  "version": "v80",
+  "version_number": 80
  },
- "notes": "Pribram v85 + auto v79 jen materialy zadnich svetel, razitko/screenshot v97, compile ceka na auto (aktualni data do hry), predek v28, paralelne"
+ "notes": "Pribram v86 barvy fasad z Panoramax fotek CC BY-SA 4.0 (wegavision) + auto v80 jen SPZ bila, razitko/screenshot v98, predek v28, paralelne"
 }
