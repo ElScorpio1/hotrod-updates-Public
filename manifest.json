@@ -1,19 +1,19 @@
 {
-  "version": "model-111-pribram-v85-auto-v69-paralelni",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-111/tasks.json",
-  "package_sha256": "8141f4c6c5038ea9e2a532f7dd20754740f69255922844cdfb198c6aaa0fafb6",
-  "sha256": "8141f4c6c5038ea9e2a532f7dd20754740f69255922844cdfb198c6aaa0fafb6",
-  "agent_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-111/agent.py",
-    "sha256": "3342fecbac4a6ac2452b553d097062b10094aa4ca4ac370e4cf82240db274d53",
-    "version": "v101-cache-buster",
-    "version_number": 101
-  },
-  "car_repair_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v69/blender_car_repair.py",
-    "sha256": "0740b759ff73d01f1bf22359910077ff7db9988b8afa8dce7d88ebdfd07bde74",
-    "version": "v69",
-    "version_number": 69
-  },
-  "notes": "Pribram v85 + auto v69 do hry UV flip, razitko v87, predek v28"
+ "version": "model-112-pribram-v85-auto-v70-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-112/tasks.json",
+ "package_sha256": "9ce5aa13795b21afe0c96c678e32f660ce800ea2209a6bae0b1828f4f7d335cf",
+ "sha256": "9ce5aa13795b21afe0c96c678e32f660ce800ea2209a6bae0b1828f4f7d335cf",
+ "agent_script": {
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-112/agent.py",
+  "sha256": "3342fecbac4a6ac2452b553d097062b10094aa4ca4ac370e4cf82240db274d53",
+  "version": "v101-cache-buster",
+  "version_number": 101
+ },
+ "car_repair_script": {
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v70/blender_car_repair.py",
+  "sha256": "d0728d1df98a41f475d9c8042937a2f336bdb92f79cb965ca32cf6e1c68bd3be",
+  "version": "v70",
+  "version_number": 70
+ },
+ "notes": "Pribram v85 + auto v70 poklice chrom bez puntiku, razitko v88, predek v28"
 }
