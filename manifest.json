@@ -1,19 +1,19 @@
 {
- "version": "model-135-pribram-v99-auto-v93-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-135/tasks.json",
- "package_sha256": "c4e7e98d8026f8fa210f0a4c9308fd66c692754a62244cf49ca70f98fe747ae1",
- "sha256": "c4e7e98d8026f8fa210f0a4c9308fd66c692754a62244cf49ca70f98fe747ae1",
+ "version": "model-136-pribram-v100-auto-v94-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-136/tasks.json",
+ "package_sha256": "4e3288c53a07ee4716a19b630b4731d66b74a8cd656972210ca40ec6b37b6f95",
+ "sha256": "4e3288c53a07ee4716a19b630b4731d66b74a8cd656972210ca40ec6b37b6f95",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-135/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-136/agent.py",
   "sha256": "e7fd3018b5e882e6f40f61edbcdcbb9e3716f464e7372de4340d7018127d8959",
   "version": "v102-livecoding-retry",
   "version_number": 102
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v93/blender_car_repair.py",
-  "sha256": "ec059a7bc656c7616c61453d3d71c0eea7c9dbcc5de11d7872f4fb75cc32718c",
-  "version": "v93",
-  "version_number": 93
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v94/blender_car_repair.py",
+  "sha256": "5046181d7ced227d932cb7a5ba954f6ecb16c2fd0aa951018be5e87ec1d5ac57",
+  "version": "v94",
+  "version_number": 94
  },
- "notes": "Pribram v99 OBSAHOVE 11 detailu (Jan 15:47 zadny detail nesedi s obrazkem, 15:49 PC hladovi): strechy/vikyre/hvezda/markyzy-cedule/kos/ramy-dvere/kominy/balkony/lampy/znaceni/znacky podle fotky Prazske a Panoramax CC BY-SA 4.0 wegavision (reference, ne textury, hash fallback neni realita); razitko HOT ROD v111, screenshot pribram-jizda-v111.png + auto v93 17 zmen podle vazebne fotky, checklist 69 v duvod.json zadny bod sedi, compile ceka na auto, predok v28, paralelne + agent v102"
+ "notes": "Pribram v100 OBSAHOVE 11 detailu (Jan 15:53/15:54 zadny detail nesedi s obrazkem, hlavni vada materialove drobnosti misto predelani detailu a Pribram razitko misto obsahu): kostky/chodnik/obrubnik/stromy/kmeny/okna/rimsy/sokl/cedule/zelen/dlazba podle fotky Prazske a Panoramax CC BY-SA 4.0 wegavision (reference, ne textury, hash fallback 228/10149 neni realita); razitko HOT ROD v112, screenshot pribram-jizda-v112.png + auto v94 14 zmen vcetne novych samostatnych dilu podle obrazku, checklist 69 v duvod.json zadny bod sedi, predok v28 nedotcen, paralelne + agent v102"
 }
