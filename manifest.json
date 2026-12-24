@@ -1,13 +1,13 @@
 {
-  "version": "auto-1000mb-oprava-v54",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v54/tasks.json",
-  "package_sha256": "e8a230e8c7f235c92f948dc48582b0a62fee1df8f3f3baa10a80b21c46bdb29e",
-  "sha256": "e8a230e8c7f235c92f948dc48582b0a62fee1df8f3f3baa10a80b21c46bdb29e",
-  "car_repair_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v54/blender_car_repair.py",
-    "sha256": "cadb6d424c671ef97a9a85f178676386a36868bd51334d6e44463ca7bd70b652",
-    "version": "v54",
-    "version_number": 54
+  "version": "model-95-pribram-v83",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-95/tasks.json",
+  "package_sha256": "ad1d771ee8311a5fed2c847417e82b624f558a31c43c2cd1eb49510150937f83",
+  "sha256": "ad1d771ee8311a5fed2c847417e82b624f558a31c43c2cd1eb49510150937f83",
+  "agent_script": {
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-95/agent.py",
+    "sha256": "d6a0c9c5e953e80a6a059f6b36615d259de89f9739de3d748cc30d9ea2949c8c",
+    "version": "v83-artefakty",
+    "version_number": 95
   },
-  "notes": "v54 zadni svetla uzsi loft pres z, predek v28 beze zmeny, jen Solar"
+  "notes": "Pribram v83 ze skutecnych dat: vysky DMP1G-DMR5G, barvy strech z ortofota CUZK, agent nahrava screenshoty. Po aute v54."
 }
