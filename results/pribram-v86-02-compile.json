@@ -1,0 +1,8 @@
+{
+  "id": "pribram-v86-02-compile",
+  "type": "unreal_compile",
+  "started_at": "2026-12-24T13:40:31+00:00",
+  "status": "blocked_or_failed",
+  "error": "Kompilace SELHALA (exit 6). Dalsi ukoly se nespousti, zadny screenshot ze stareho buildu. Konec logu:\nLog file: C:\\Users\\ERION BUILDZ\\AppData\\Local\\UnrealBuildTool\\Log.txt\nDetermining max actions to execute in parallel (24 physical cores, 32 logical cores)\n  Executing up to 24 processes, one per physical core\n  Requested 1.5 GB memory per action, 31.76 GB available: limiting max parallel actions to 21\nUbaServer - Listening on 0.0.0.0:1345\nAvailable x64 toolchains (1):\n * C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.52.37025\n    (Family=14.52.37025, FamilyRank=2, Version=14.52.37032, HostArchitecture=x64, ReleaseChannel=Latest, Architecture=x64)\nVisual Studio compiler version 14.52.37032 is newer than latest preferred version 14.50.35717. Please use caution as this compiler has not been heavily tested\nWarning: Plugin 'Fab' does not list plugin 'ToolsetRegistry' as a dependency, but module 'FabToolset' depends on module 'ToolsetRegistry'.\nUnable to build while Live Coding is active. Exit the editor and game, or press Ctrl+Alt+F11 if iterating on code in the editor or game\n\nResult: Failed (OtherCompilationError)\nTrace written to file C:\\Users\\ERION BUILDZ\\AppData\\Local\\UnrealBuildTool\\Trace.uba with size 4.8kb\n",
+  "finished_at": "2026-12-24T13:40:32+00:00"
+}
