@@ -1,0 +1,24 @@
+{
+  "id": "list-content-jina-ai-154",
+  "type": "list_files",
+  "started_at": "2026-12-24T19:52:39+00:00",
+  "output": {
+    "files": [
+      {
+        "path": "Content/Maps/NewMap.umap",
+        "bytes": 48901
+      },
+      {
+        "path": "Content/Maps/README.txt",
+        "bytes": 210
+      },
+      {
+        "path": "Content/Maps/route66.umap",
+        "bytes": 48923
+      }
+    ],
+    "count": 3
+  },
+  "status": "ok",
+  "finished_at": "2026-12-24T19:52:39+00:00"
+}
