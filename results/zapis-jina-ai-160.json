@@ -1,0 +1,31 @@
+{
+  "id": "zapis-jina-ai-160",
+  "type": "write_files",
+  "started_at": "2026-12-24T20:18:35+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData.h",
+        "bytes": 1097518,
+        "sha256": "336ff8bb88fb3637"
+      },
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData5.h",
+        "bytes": 46,
+        "sha256": "bd40dceb75230c80"
+      },
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData6.h",
+        "bytes": 46,
+        "sha256": "ab467cab30b9b7c3"
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 133252,
+        "sha256": "1e6531bd962e02b8"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-24T20:18:35+00:00"
+}
