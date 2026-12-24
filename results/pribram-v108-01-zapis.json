@@ -1,0 +1,31 @@
+{
+  "id": "pribram-v108-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-24T15:49:25+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 301949,
+        "sha256": "7157584a08af3b43"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 110781,
+        "sha256": "e2ee25c06bdbe0d8"
+      },
+      {
+        "path": "Source/HotRod/PribramStreetSurface.h",
+        "bytes": 3164,
+        "sha256": "c71a8188eb16fa1a"
+      },
+      {
+        "path": "Source/HotRod/PribramFasadyData.h",
+        "bytes": 44717,
+        "sha256": "57c84995061f3418"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-24T15:49:25+00:00"
+}
