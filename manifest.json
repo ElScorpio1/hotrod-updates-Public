@@ -1,19 +1,19 @@
 {
- "version": "model-130-pribram-v94-auto-v88-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-130/tasks.json",
- "package_sha256": "4a8049c66aeb526ccd2fed8af20f49bd90343809f600e54d5578eb189df66dfd",
- "sha256": "4a8049c66aeb526ccd2fed8af20f49bd90343809f600e54d5578eb189df66dfd",
+ "version": "model-131-pribram-v95-auto-v89-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-131/tasks.json",
+ "package_sha256": "772815756e6f60803a2e9dd708212943a236402ed2c766498c2e9df44797b770",
+ "sha256": "772815756e6f60803a2e9dd708212943a236402ed2c766498c2e9df44797b770",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-130/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-131/agent.py",
   "sha256": "e7fd3018b5e882e6f40f61edbcdcbb9e3716f464e7372de4340d7018127d8959",
   "version": "v102-livecoding-retry",
   "version_number": 102
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v88/blender_car_repair.py",
-  "sha256": "1d8c6b2c5f647ee1871298ffa952ed2b46bb796dda938daae93a2f42ca7cc246",
-  "version": "v88",
-  "version_number": 88
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v89/blender_car_repair.py",
+  "sha256": "ddec65d37fc55d6caad970ea5a4d58bd1fbde3abd0592b3e14b8c3262284b119",
+  "version": "v89",
+  "version_number": 89
  },
- "notes": "Pribram v94 jako v93, razitko HOT ROD v106 + auto v88 Material pneu RUBBER (0,012;0,012;0,012) rough 0,92 na (0,035;0,035;0,035) rough (duvod.json), compile ceka na auto, screenshot pribram-jizda-v106.png, predok v28, paralelne + agent v102"
+ "notes": "Pribram v95 jako v94, razitko HOT ROD v107 + auto v89 jen tesneni SEAL (duvod.json), compile ceka na auto, screenshot pribram-jizda-v107.png, predok v28, paralelne + agent v102"
 }
