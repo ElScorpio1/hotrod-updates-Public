@@ -1,0 +1,8 @@
+{
+  "id": "1000mb-oprava-v26-1",
+  "type": "blender_car_repair",
+  "started_at": "2026-12-24T00:35:43+00:00",
+  "status": "blocked_or_failed",
+  "error": "Blender oprava auta selhala (exit None, GLB chybi, renderu 0/3). Konec logu:\n01:35:45 | INFO: Data are loaded, start creating Blender stuff\n01:35:45 | INFO: Blender create Mesh node skoda-1000mb-orig\n01:35:46 | INFO: glTF import finished in 1.43s\nPrekrocen timeout 1800s, proces byl ukoncen.",
+  "finished_at": "2026-12-24T01:05:44+00:00"
+}
