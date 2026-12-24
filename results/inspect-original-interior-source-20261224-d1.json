@@ -1,0 +1,17 @@
+{
+  "id": "inspect-original-interior-source-20261224-d1",
+  "type": "blender_render",
+  "started_at": "2026-12-24T19:24:32+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "20:24:32 | INFO: Data are loaded, start creating Blender stuff\n20:24:32 | INFO: Blender create Mesh node skoda-1000mb-orig\n20:24:33 | INFO: glTF import finished in 1.26s\nBlender 4.2.8 LTS (hash 7685fdbb99ae built 2025-03-18 01:34:37)\nFra:1 Mem:405.31M (Peak 524.79M) | Time:00:00.89 | Rendering 1 / 64 samples\nFra:1 Mem:405.31M (Peak 524.79M) | Time:00:00.93 | Rendering 25 / 64 samples\nFra:1 Mem:405.31M (Peak 524.79M) | Time:00:00.96 | Rendering 50 / 64 samples\nFra:1 Mem:405.31M (Peak 524.79M) | Time:00:00.98 | Rendering 64 / 64 samples\nSaved: 'C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results\\1000mb-orig-zepredu.png'\nTime: 00:01.17 (Saving: 00:00.16)\n\nFra:1 Mem:405.31M (Peak 524.87M) | Time:00:00.11 | Rendering 1 / 64 samples\nFra:1 Mem:405.31M (Peak 524.87M) | Time:00:00.14 | Rendering 25 / 64 samples\nFra:1 Mem:405.31M (Peak 524.87M) | Time:00:00.17 | Rendering 50 / 64 samples\nFra:1 Mem:405.31M (Peak 524.87M) | Time:00:00.19 | Rendering 64 / 64 samples\nSaved: 'C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results\\1000mb-orig-zboku.png'\nTime: 00:00.29 (Saving: 00:00.08)\n\nFra:1 Mem:405.31M (Peak 524.87M) | Time:00:00.10 | Rendering 1 / 64 samples\nFra:1 Mem:405.31M (Peak 524.87M) | Time:00:00.13 | Rendering 25 / 64 samples\nFra:1 Mem:405.31M (Peak 524.87M) | Time:00:00.16 | Rendering 50 / 64 samples\nFra:1 Mem:405.31M (Peak 524.87M) | Time:00:00.18 | Rendering 64 / 64 samples\nSaved: 'C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results\\1000mb-orig-zezadu.png'\nTime: 00:00.27 (Saving: 00:00.07)\n\nRENDER_OK zepredu C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results\\1000mb-orig-zepredu.png\nRENDER_OK zboku C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results\\1000mb-orig-zboku.png\nRENDER_OK zezadu C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results\\1000mb-orig-zezadu.png\nBLENDER_RENDER_OK\n\nBlender quit\n",
+    "stderr": "TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize\n",
+    "renders": [
+      "compute/results/1000mb-orig-zepredu.png",
+      "compute/results/1000mb-orig-zboku.png",
+      "compute/results/1000mb-orig-zezadu.png"
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-24T19:24:35+00:00"
+}
