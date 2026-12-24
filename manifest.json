@@ -1,1 +1,13 @@
-{"car_repair_script": {"sha256": "dd279acbf2964ac2bede9d5187345e4f9c0cfce682d3a5ff933283c529d5e4af", "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v37/blender_car_repair.py", "version": "v37", "version_number": 37}, "notes": "oprava auta v37 auto-update syta azurova chrom mensi znak uzsi prstenec blinkr tesneni svetla zasterka interier", "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v37/tasks.json", "sha256": "1891b2c8d96858b67ab641dcf69f586ed5d1654e3e69fffc0ce39182e3cf0704", "version": "auto-1000mb-oprava-v37"}
+{
+  "car_repair_script": {
+    "sha256": "243addd1fa4ea45bc88f83e0a9b7528fc45d4e4fa3a54624b7e6f872b2930b7e",
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v38/blender_car_repair.py",
+    "version": "v38",
+    "version_number": 38
+  },
+  "notes": "oprava auta v38 auto-update azurova chrom plossi poklice uzsi prstenec blinkr tesneni svetla zasterka interier",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v38/tasks.json",
+  "sha256": "3ec61d93b51038411d5b754417afb5cca684ff8536e4d35ce2ed2a0a4f4a9e22",
+  "version": "auto-1000mb-oprava-v38",
+  "package_sha256": "3ec61d93b51038411d5b754417afb5cca684ff8536e4d35ce2ed2a0a4f4a9e22"
+}
