@@ -1,19 +1,19 @@
 {
- "version": "model-145-pribram-v109-auto-v103-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-145/tasks.json",
- "package_sha256": "c117eb1072a8789fac903b9935127383d7c937a50396a78267bb4d2ab0ac302f",
- "sha256": "c117eb1072a8789fac903b9935127383d7c937a50396a78267bb4d2ab0ac302f",
+ "version": "model-150-pribram-v114-auto-v105-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-150/tasks.json",
+ "package_sha256": "92c151d5e10574cdbc421d84f4169cc68ebe798b959bb3c13640ed68245e37e5",
+ "sha256": "92c151d5e10574cdbc421d84f4169cc68ebe798b959bb3c13640ed68245e37e5",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-145/agent.py",
-  "sha256": "e7fd3018b5e882e6f40f61edbcdcbb9e3716f464e7372de4340d7018127d8959",
-  "version": "v102-livecoding-retry",
-  "version_number": 102
- },
- "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v103/blender_car_repair.py",
-  "sha256": "fb4d5ee37c278f7ebb2ec2184ca57e91576b460ec626227137c581a65e094021",
-  "version": "v103",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-150/agent.py",
+  "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
+  "version": "v103-lnk1104-retry",
   "version_number": 103
  },
- "notes": "Auto v103 14 VIDITELNYCH geometrickych zmen (zadne materialy) + Pribram v109 10 geometrickych detailu podle fotky Prazske a Panoramax CC BY-SA 4.0 wegavision reference ne textury; Jan 16:06 v93 zadna zmena; razitko HOT ROD v121, screenshot pribram-jizda-v121.png, checklist 69 zadny bod sedi, poklice Ø0,270 HUBCAP_R 0,135, predek v28 nedotcen, sken zadny radek s argumenty za //, paralelne + agent v102"
+ "car_repair_script": {
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v105/blender_car_repair.py",
+  "sha256": "40339ad813e3dfe1fcb05849fac1de2b6342bdc53b8458b6acbb45c3750a41b7",
+  "version": "v105",
+  "version_number": 105
+ },
+ "notes": "Auto v105 dalsich 14 VIDITELNYCH geometrickych zmen + Pribram v114 krok 2 noveho zacatku podle mustru (Jan 2026-12-24 16:25): vikyr do spicky PribramNovyVikyrSpicka, clenene okno vikyre PribramNovyVikyrOkno, mansarda PribramNovyMansarda, zapustena vyloha PribramNovyVylohaZapustena, figuriny PribramNovyVylohaFiguriny, odraz ve skle PribramNovyVylohaOdraz; razitko HOT ROD v124, screenshot pribram-jizda-v124.png, checklist 69 zadny bod sedi, predek v28 nedotcen, paralelne + agent v103 LNK1104 retry"
 }
