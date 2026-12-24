@@ -1,0 +1,8 @@
+{
+  "id": "garaz-jina-ai-165",
+  "type": "unreal_run",
+  "started_at": "2026-12-24T20:44:47+00:00",
+  "status": "blocked_or_failed",
+  "error": "Screenshot musi byt .png v results/artifacts.",
+  "finished_at": "2026-12-24T20:44:47+00:00"
+}
