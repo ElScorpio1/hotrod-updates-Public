@@ -1,19 +1,19 @@
 {
- "version": "model-119-pribram-v85-auto-v77-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-119/tasks.json",
- "package_sha256": "e25cd72467c097a90780124a67d4dd4a7e03c52829caa6e05db17d17b61c729b",
- "sha256": "e25cd72467c097a90780124a67d4dd4a7e03c52829caa6e05db17d17b61c729b",
+ "version": "model-120-pribram-v85-auto-v78-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-120/tasks.json",
+ "package_sha256": "c7cd1a26b99db10beb488392695529702e663856de03f909a8b8d040ee43cef2",
+ "sha256": "c7cd1a26b99db10beb488392695529702e663856de03f909a8b8d040ee43cef2",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-119/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-120/agent.py",
   "sha256": "3342fecbac4a6ac2452b553d097062b10094aa4ca4ac370e4cf82240db274d53",
   "version": "v101-cache-buster",
   "version_number": 101
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v77/blender_car_repair.py",
-  "sha256": "a7327b6a154873dc66fbfee8c5eb1b88468a3b420b8eded16ba63f153057258e",
-  "version": "v77",
-  "version_number": 77
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v78/blender_car_repair.py",
+  "sha256": "3004b89490bb240460ae0801414b648bf56d2bcf26e4925dc42f313c6715a975",
+  "version": "v78",
+  "version_number": 78
  },
- "notes": "Pribram v85 + auto v77 jen material bocniho skla alpha 0,25, razitko v95, predek v28, paralelne"
+ "notes": "Pribram v85 + auto v78 jen material zadniho narazniku, razitko v96, predek v28, paralelne"
 }
