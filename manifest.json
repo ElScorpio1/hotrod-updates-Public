@@ -1,13 +1,13 @@
 {
- "version": "model-163-jina-ai-kola-skla-interier",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-163/tasks.json",
- "package_sha256": "5b3731c321bc8e38814efca11ee7f51c19efe8b960abf0700f74cc99d0262840",
- "sha256": "5b3731c321bc8e38814efca11ee7f51c19efe8b960abf0700f74cc99d0262840",
+ "version": "model-164-jina-ai-posledni-model",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-164/tasks.json",
+ "package_sha256": "7a11d1256c0c9df6ebd60c8d9903bf8efbb4e41ffb63467a1627fcb53692b838",
+ "sha256": "7a11d1256c0c9df6ebd60c8d9903bf8efbb4e41ffb63467a1627fcb53692b838",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
   "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
   "version": "v103-lnk1104-retry",
   "version_number": 103
  },
- "notes": "Jan nahraj tam to co chci: modry orig model, kola ne bila, skla cira, interier videt. Solar konzultace HTTP422 selhala, zaznam."
+ "notes": "Jan proc nenahrajes rovnou posledni model: posledni GLB orig-opravene komplet ve hre, poklice tmavy chrom."
 }
