@@ -1,13 +1,13 @@
 {
- "version": "model-156-jina-ai-poklice",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-156/tasks.json",
- "package_sha256": "42762eb4cbd3fff42b86cf98802b77d46695bdad432704eaced5ea27c0bf1e60",
- "sha256": "42762eb4cbd3fff42b86cf98802b77d46695bdad432704eaced5ea27c0bf1e60",
+ "version": "model-157-jina-ai-read-meshdata",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-157/tasks.json",
+ "package_sha256": "81534afdeac6c3ff3908a41b48d4d10d59405eeed78193dca0e7529dee96c01e",
+ "sha256": "81534afdeac6c3ff3908a41b48d4d10d59405eeed78193dca0e7529dee96c01e",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
   "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
   "version": "v103-lnk1104-retry",
   "version_number": 103
  },
- "notes": "Jan 2026-12-24 20:59 tohle tam chci (orig render). Jen HotRodCarPawn.cpp cat10 poklice chrom stribrna fresnel/lesk/kov; geometrie MeshData nemennena. Zadny stary balicek. Auto ani Pribram nejsou hotove."
+ "notes": "READ-ONLY hlavicka Skoda1000MBMeshData.h pro kompletni prenos orig GLB materialu. Jan nahraj to tam komplet."
 }
