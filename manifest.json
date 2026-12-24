@@ -1,19 +1,19 @@
 {
-  "version": "model-108-pribram-v85-auto-v66-paralelni",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-108/tasks.json",
-  "package_sha256": "c10ccf9eaf34d724e16ebafa21421b08ebed25b5a2cd312040d007329bb4aae2",
-  "sha256": "c10ccf9eaf34d724e16ebafa21421b08ebed25b5a2cd312040d007329bb4aae2",
+  "version": "model-109-pribram-v85-auto-v67-paralelni",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-109/tasks.json",
+  "package_sha256": "4222890032479f96b5d1c8c392eca4a6fdfe8cfb7798aa6418f3d03133bbab43",
+  "sha256": "4222890032479f96b5d1c8c392eca4a6fdfe8cfb7798aa6418f3d03133bbab43",
   "agent_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-108/agent.py",
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-109/agent.py",
     "sha256": "3342fecbac4a6ac2452b553d097062b10094aa4ca4ac370e4cf82240db274d53",
     "version": "v101-cache-buster",
     "version_number": 101
   },
   "car_repair_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v66/blender_car_repair.py",
-    "sha256": "ad62c163f361d0d2c3bc9302d3b671957afb652627cae82bee12872328679189",
-    "version": "v66",
-    "version_number": 66
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v67/blender_car_repair.py",
+    "sha256": "d3a77667b5814aef00082000b1d67a76a7b6cbc428b16ad738af60579bb1fa6b",
+    "version": "v67",
+    "version_number": 67
   },
-  "notes": "Pribram v85 + auto v66 zadni naraznik chrom, predek v28"
+  "notes": "Pribram v85 + auto v67 kola oprava misy/prouzku, predek v28"
 }
