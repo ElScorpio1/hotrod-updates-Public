@@ -1,19 +1,19 @@
 {
- "version": "model-140-pribram-v104-auto-v98-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-140/tasks.json",
- "package_sha256": "96fdeb7f10ee874c377113306b3758965aa2e4460b3ba192e3a2a817d89c2f5b",
- "sha256": "96fdeb7f10ee874c377113306b3758965aa2e4460b3ba192e3a2a817d89c2f5b",
+ "version": "model-141-pribram-v105-auto-v99-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-141/tasks.json",
+ "package_sha256": "173cbf6cb5fb0dff5cdd0255bccec5ffcfe8a3ef15d13171cf3e70f05dedd7a0",
+ "sha256": "173cbf6cb5fb0dff5cdd0255bccec5ffcfe8a3ef15d13171cf3e70f05dedd7a0",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-140/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-141/agent.py",
   "sha256": "e7fd3018b5e882e6f40f61edbcdcbb9e3716f464e7372de4340d7018127d8959",
   "version": "v102-livecoding-retry",
   "version_number": 102
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v98/blender_car_repair.py",
-  "sha256": "8be53f51bd70e8c835726fb791d176214126623cee8ab533b53961eabf4653aa",
-  "version": "v98",
-  "version_number": 98
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v99/blender_car_repair.py",
+  "sha256": "328a0ca284e1baabc1b623a76d7ce1ccf090506f6a90902fce4a2619896105f3",
+  "version": "v99",
+  "version_number": 99
  },
- "notes": "Auto v98 14 zmen jinymi aspekty nez v97 + Pribram v104 OBSAHOVE 10 detailu chodnik-obrubnik/kostky/dlazba/okna/rimsy/sokl/cedule/zelen/stromy-kmeny/kominy podle fotky Prazske a Panoramax CC BY-SA 4.0 wegavision; razitko HOT ROD v116, screenshot pribram-jizda-v116.png, checklist 69 zadny bod sedi, predok v28 nedotcen, sken zadny radek s argumenty za //, paralelne + agent v102"
+ "notes": "Auto v99 12 VIDITELNYCH geometrickych zmen (zadne materialy) + Pribram v105 10 geometrickych detailu podle fotky Prazske a Panoramax CC BY-SA 4.0 wegavision reference ne textury; Jan 16:06 v93 zadna zmena; razitko HOT ROD v117, screenshot pribram-jizda-v117.png, checklist 69 zadny bod sedi, poklice Ø0,270 HUBCAP_R 0,135, predek v28 nedotcen, sken zadny radek s argumenty za //, paralelne + agent v102"
 }
