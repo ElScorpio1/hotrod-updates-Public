@@ -1,19 +1,19 @@
 {
- "version": "model-131-pribram-v95-auto-v89-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-131/tasks.json",
- "package_sha256": "772815756e6f60803a2e9dd708212943a236402ed2c766498c2e9df44797b770",
- "sha256": "772815756e6f60803a2e9dd708212943a236402ed2c766498c2e9df44797b770",
+ "version": "model-135-pribram-v99-auto-v93-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-135/tasks.json",
+ "package_sha256": "c4e7e98d8026f8fa210f0a4c9308fd66c692754a62244cf49ca70f98fe747ae1",
+ "sha256": "c4e7e98d8026f8fa210f0a4c9308fd66c692754a62244cf49ca70f98fe747ae1",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-131/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-135/agent.py",
   "sha256": "e7fd3018b5e882e6f40f61edbcdcbb9e3716f464e7372de4340d7018127d8959",
   "version": "v102-livecoding-retry",
   "version_number": 102
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v89/blender_car_repair.py",
-  "sha256": "ddec65d37fc55d6caad970ea5a4d58bd1fbde3abd0592b3e14b8c3262284b119",
-  "version": "v89",
-  "version_number": 89
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v93/blender_car_repair.py",
+  "sha256": "ec059a7bc656c7616c61453d3d71c0eea7c9dbcc5de11d7872f4fb75cc32718c",
+  "version": "v93",
+  "version_number": 93
  },
- "notes": "Pribram v95 jako v94, razitko HOT ROD v107 + auto v89 jen tesneni SEAL (duvod.json), compile ceka na auto, screenshot pribram-jizda-v107.png, predok v28, paralelne + agent v102"
+ "notes": "Pribram v99 OBSAHOVE 11 detailu (Jan 15:47 zadny detail nesedi s obrazkem, 15:49 PC hladovi): strechy/vikyre/hvezda/markyzy-cedule/kos/ramy-dvere/kominy/balkony/lampy/znaceni/znacky podle fotky Prazske a Panoramax CC BY-SA 4.0 wegavision (reference, ne textury, hash fallback neni realita); razitko HOT ROD v111, screenshot pribram-jizda-v111.png + auto v93 17 zmen podle vazebne fotky, checklist 69 v duvod.json zadny bod sedi, compile ceka na auto, predok v28, paralelne + agent v102"
 }
