@@ -1,19 +1,19 @@
 {
- "version": "model-122-pribram-v86-auto-v80-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-122/tasks.json",
- "package_sha256": "8f2977dbabe81c44860c6da4170eb78e22bba77b5311219ba64e3a00db759098",
- "sha256": "8f2977dbabe81c44860c6da4170eb78e22bba77b5311219ba64e3a00db759098",
+ "version": "model-123-pribram-v87-auto-v81-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-123/tasks.json",
+ "package_sha256": "97be11da6a52cd420961835a648b1726deac308252e0ff05efcce11c4ae62027",
+ "sha256": "97be11da6a52cd420961835a648b1726deac308252e0ff05efcce11c4ae62027",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-122/agent.py",
-  "sha256": "3342fecbac4a6ac2452b553d097062b10094aa4ca4ac370e4cf82240db274d53",
-  "version": "v101-cache-buster",
-  "version_number": 101
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-123/agent.py",
+  "sha256": "e7fd3018b5e882e6f40f61edbcdcbb9e3716f464e7372de4340d7018127d8959",
+  "version": "v102-livecoding-retry",
+  "version_number": 102
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v80/blender_car_repair.py",
-  "sha256": "b558f96f3bf0aac595ef9466aa52e572f0013b643fb64189b814c3816a763d3a",
-  "version": "v80",
-  "version_number": 80
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v81/blender_car_repair.py",
+  "sha256": "25407fb50978637bdb9b9f9bda45055fadcb8229219c3d3dd30c8018385c2258",
+  "version": "v81",
+  "version_number": 81
  },
- "notes": "Pribram v86 barvy fasad z Panoramax fotek CC BY-SA 4.0 (wegavision) + auto v80 jen SPZ bila, razitko/screenshot v98, predek v28, paralelne"
+ "notes": "Pribram v87 cela prujezdna: streaming dlazdic podle hrace primo z prostredi (ticker+guard), zaklad v86 fasady Panoramax CC BY-SA 4.0 + auto v81 jen text SPZ tmavy, compile ceka na auto (aktualni data do hry), razitko/screenshot v99, predok v28, paralelne + agent v102 compile ceka na Live Coding (oprava selhani model-122)"
 }
