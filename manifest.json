@@ -1,13 +1,13 @@
 {
   "car_repair_script": {
-    "sha256": "cad42c624bee3177cc60e2812e6bd4e55a3b24c284fd140fbc6ff0cf59b0264b",
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v40/blender_car_repair.py",
-    "version": "v40",
-    "version_number": 40
+    "sha256": "5324720e74f1f5a3207895ef06f6c8b6cf67ebc382c4969fb7356b61b6272ed8",
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v41/blender_car_repair.py",
+    "version": "v41",
+    "version_number": 41
   },
-  "notes": "v40 zmena zakladu cisty lak normaly kontura skel chrom pruh profil interier checklist originalu ploutev zadniho vika",
-  "package_sha256": "296f2c1b5f954c35168813567c51fbe78c109df7a5bab67cfa0b4830729155e1",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v40/tasks.json",
-  "sha256": "296f2c1b5f954c35168813567c51fbe78c109df7a5bab67cfa0b4830729155e1",
-  "version": "auto-1000mb-oprava-v40"
+  "notes": "v41 predok chrom svetla v28 zachovat jen rozliseni 2560",
+  "package_sha256": "fb31a931b5ce411d82e0bc65a22ccf6eec601a7bd04a60ae305fd2d7727c0258",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v41/tasks.json",
+  "sha256": "fb31a931b5ce411d82e0bc65a22ccf6eec601a7bd04a60ae305fd2d7727c0258",
+  "version": "auto-1000mb-oprava-v41"
 }
