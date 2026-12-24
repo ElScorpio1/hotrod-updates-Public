@@ -1,0 +1,200 @@
+{
+  "id": "list-source-jina-ai-154",
+  "type": "list_files",
+  "started_at": "2026-12-24T19:52:39+00:00",
+  "output": {
+    "files": [
+      {
+        "path": "Source/HotRod/DinerMotelMeshData.h",
+        "bytes": 329316
+      },
+      {
+        "path": "Source/HotRod/GasStationMeshData.h",
+        "bytes": 318587
+      },
+      {
+        "path": "Source/HotRod/HotRod.Build.cs",
+        "bytes": 405
+      },
+      {
+        "path": "Source/HotRod/HotRod.cpp",
+        "bytes": 129
+      },
+      {
+        "path": "Source/HotRod/HotRod.h",
+        "bytes": 39
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 135858
+      },
+      {
+        "path": "Source/HotRod/HotRodCarPawn.h",
+        "bytes": 10584
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 308590
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvironment.h",
+        "bytes": 3643
+      },
+      {
+        "path": "Source/HotRod/HotRodEnvMeshData.h",
+        "bytes": 730
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 104380
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.h",
+        "bytes": 10520
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 110781
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.h",
+        "bytes": 4742
+      },
+      {
+        "path": "Source/HotRod/HotRodMaterials.cpp",
+        "bytes": 30099
+      },
+      {
+        "path": "Source/HotRod/HotRodMaterials.h",
+        "bytes": 2005
+      },
+      {
+        "path": "Source/HotRod/HotRodMBRenderData.h",
+        "bytes": 100890
+      },
+      {
+        "path": "Source/HotRod/HotRodNewspaper120Data.h",
+        "bytes": 538902
+      },
+      {
+        "path": "Source/HotRod/HotRodNewspaperMBData.h",
+        "bytes": 546154
+      },
+      {
+        "path": "Source/HotRod/HotRodPhotoData.h",
+        "bytes": 1356244
+      },
+      {
+        "path": "Source/HotRod/HotRodPlayerController.cpp",
+        "bytes": 4976
+      },
+      {
+        "path": "Source/HotRod/HotRodPlayerController.h",
+        "bytes": 882
+      },
+      {
+        "path": "Source/HotRod/HotRodSaveGame.h",
+        "bytes": 1560
+      },
+      {
+        "path": "Source/HotRod/HotRodSound.cpp",
+        "bytes": 12938
+      },
+      {
+        "path": "Source/HotRod/HotRodSound.h",
+        "bytes": 1969
+      },
+      {
+        "path": "Source/HotRod/HotRodSoundData.h",
+        "bytes": 241587
+      },
+      {
+        "path": "Source/HotRod/HotRodTextureData1.h",
+        "bytes": 873001
+      },
+      {
+        "path": "Source/HotRod/HotRodTextureData2.h",
+        "bytes": 881811
+      },
+      {
+        "path": "Source/HotRod/HotRodTextureData3.h",
+        "bytes": 893508
+      },
+      {
+        "path": "Source/HotRod/HotRodTypes.h",
+        "bytes": 2843
+      },
+      {
+        "path": "Source/HotRod/PribramBuildingAnalysis.h",
+        "bytes": 290177
+      },
+      {
+        "path": "Source/HotRod/PribramCentrumAnalysis.h",
+        "bytes": 9316
+      },
+      {
+        "path": "Source/HotRod/PribramFasadyData.h",
+        "bytes": 44717
+      },
+      {
+        "path": "Source/HotRod/PribramMestoData.h",
+        "bytes": 1550666
+      },
+      {
+        "path": "Source/HotRod/PribramNovyZacatek.h",
+        "bytes": 3434
+      },
+      {
+        "path": "Source/HotRod/PribramOsmData.h",
+        "bytes": 57738
+      },
+      {
+        "path": "Source/HotRod/PribramRealData.h",
+        "bytes": 122527
+      },
+      {
+        "path": "Source/HotRod/PribramStreetSurface.h",
+        "bytes": 3164
+      },
+      {
+        "path": "Source/HotRod/PribramVrstva2Data.h",
+        "bytes": 683843
+      },
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData.h",
+        "bytes": 313417
+      },
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData1.h",
+        "bytes": 1802085
+      },
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData2.h",
+        "bytes": 1802085
+      },
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData3.h",
+        "bytes": 1802085
+      },
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData4.h",
+        "bytes": 1802085
+      },
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData5.h",
+        "bytes": 1802085
+      },
+      {
+        "path": "Source/HotRod/Skoda1000MBMeshData6.h",
+        "bytes": 66567
+      },
+      {
+        "path": "Source/HotRod/Skoda120MeshData.h",
+        "bytes": 239360
+      }
+    ],
+    "count": 47
+  },
+  "status": "ok",
+  "finished_at": "2026-12-24T19:52:39+00:00"
+}
