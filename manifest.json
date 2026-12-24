@@ -1,19 +1,19 @@
 {
-  "version": "model-101-pribram-v85-auto-v59-paralelni",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-101/tasks.json",
-  "package_sha256": "d469f94c69c99463c84f122500b82d0d8fee72b254b3b89d7256ce27f2a15a6b",
-  "sha256": "d469f94c69c99463c84f122500b82d0d8fee72b254b3b89d7256ce27f2a15a6b",
+  "version": "model-102-pribram-v85-auto-v60-paralelni",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-102/tasks.json",
+  "package_sha256": "f34770260aaa8591b6bf416a9c070786bf55c0e5a5d362cf8dae1777ccd25d18",
+  "sha256": "f34770260aaa8591b6bf416a9c070786bf55c0e5a5d362cf8dae1777ccd25d18",
   "agent_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-101/agent.py",
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-102/agent.py",
     "sha256": "af15ff00aa57385446fff588c05ba28eb662a8a0b65776eb9af3d4f4ecb0cb69",
     "version": "v100-paralelni",
     "version_number": 100
   },
   "car_repair_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v59/blender_car_repair.py",
-    "sha256": "3640db50fa38ad46b958cf5b4a4e741e202db9ef4f2131cb50f3638a3c47f4fd",
-    "version": "v59",
-    "version_number": 59
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v60/blender_car_repair.py",
+    "sha256": "c6625572b359e29bf9c5b90cd68f555a63dae04c5229938d60c412718acf2833",
+    "version": "v60",
+    "version_number": 60
   },
-  "notes": "Pribram v85 + auto v59 interier predek v28"
+  "notes": "Pribram v85 + auto v60 oprava v59 predek v28"
 }
