@@ -1,13 +1,7 @@
 {
-  "version": "auto-1000mb-oprava-v49",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v49/tasks.json",
-  "package_sha256": "ff78122dcd600804682261592181e4b9c820f6e6a288e758725ec8798a101bc2",
-  "sha256": "ff78122dcd600804682261592181e4b9c820f6e6a288e758725ec8798a101bc2",
-  "car_repair_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v49/blender_car_repair.py",
-    "sha256": "f6401ac803e6f0ffb6fb38c028f9668513d3f4dba0c1a182407590d1c3584fde",
-    "version": "v49",
-    "version_number": 49
-  },
-  "notes": "v49 ploutev deformaci karoserie, bez dilu ploutve/lemu, jen Solar"
+  "version": "model-94-pribram-v82",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-94/tasks.json",
+  "package_sha256": "726ddf098382189225ef3ce06eb50694d4064f72a81d315ff77a550c07eb19fc",
+  "sha256": "726ddf098382189225ef3ce06eb50694d4064f72a81d315ff77a550c07eb19fc",
+  "notes": "Pribram v82: sedlove strechy rect>=0.92, oprava zrcadlovych ceduli, screenshot Prazske. Bez car_repair_script, auto ma prednost."
 }
