@@ -1,19 +1,19 @@
 {
- "version": "model-150-pribram-v114-auto-v105-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-150/tasks.json",
- "package_sha256": "92c151d5e10574cdbc421d84f4169cc68ebe798b959bb3c13640ed68245e37e5",
- "sha256": "92c151d5e10574cdbc421d84f4169cc68ebe798b959bb3c13640ed68245e37e5",
+ "version": "model-149-pribram-v113-auto-v104-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/tasks.json",
+ "package_sha256": "a6ea30d866ade2f9017f4d81cdfa46e81f292b14be9a4a2276fb5da5d4f2856c",
+ "sha256": "a6ea30d866ade2f9017f4d81cdfa46e81f292b14be9a4a2276fb5da5d4f2856c",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-150/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
   "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
   "version": "v103-lnk1104-retry",
   "version_number": 103
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v105/blender_car_repair.py",
-  "sha256": "40339ad813e3dfe1fcb05849fac1de2b6342bdc53b8458b6acbb45c3750a41b7",
-  "version": "v105",
-  "version_number": 105
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v104/blender_car_repair.py",
+  "sha256": "79423c88e23bbca81209c285a119a3e34a2c09c1171e34d7c99385033b386eb2",
+  "version": "v104",
+  "version_number": 104
  },
- "notes": "Auto v105 dalsich 14 VIDITELNYCH geometrickych zmen + Pribram v114 krok 2 noveho zacatku podle mustru (Jan 2026-12-24 16:25): vikyr do spicky PribramNovyVikyrSpicka, clenene okno vikyre PribramNovyVikyrOkno, mansarda PribramNovyMansarda, zapustena vyloha PribramNovyVylohaZapustena, figuriny PribramNovyVylohaFiguriny, odraz ve skle PribramNovyVylohaOdraz; razitko HOT ROD v124, screenshot pribram-jizda-v124.png, checklist 69 zadny bod sedi, predek v28 nedotcen, paralelne + agent v103 LNK1104 retry"
+ "notes": "Auto v104 14 VIDITELNYCH geometrickych zmen + Pribram v113 NOVY ZACATEK podle mustru Prazske (Jan 2026-12-24 16:25 zahodit, genericke model-146/147/148 zamitnuty): vejir kostek geometrie PribramNovyVejirKostek, dlazdice chodniku PribramNovyDlazdiceChodniku, obrubnik z malych kostek PribramNovyObrubnikKostky, cedule jen 5 z fotky PribramNovyCeduleFotka, hash fasady pryc PribramNovyHashPryc, slunce/stin PribramNovySlunceStin, PribramNovyZacatek.h; razitko HOT ROD v123, screenshot pribram-jizda-v123.png, checklist 69 zadny bod sedi, predek v28 nedotcen, paralelne + agent v103 LNK1104 retry"
 }
