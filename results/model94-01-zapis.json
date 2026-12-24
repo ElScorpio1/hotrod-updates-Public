@@ -1,0 +1,31 @@
+{
+  "id": "model94-01-zapis",
+  "type": "write_files",
+  "started_at": "2026-12-24T06:09:16+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 290115,
+        "sha256": "a9c16fa7f528ba6e"
+      },
+      {
+        "path": "Source/HotRod/PribramBuildingAnalysis.h",
+        "bytes": 290177,
+        "sha256": "c0b32d534096b4d0"
+      },
+      {
+        "path": "Source/HotRod/PribramCentrumAnalysis.h",
+        "bytes": 9316,
+        "sha256": "240f98cf7f889f15"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 110780,
+        "sha256": "5c7ac9251239bd3d"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-24T06:09:16+00:00"
+}
