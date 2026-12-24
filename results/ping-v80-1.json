@@ -1,0 +1,15 @@
+{
+  "id": "ping-v80-1",
+  "type": "ping",
+  "started_at": "2026-12-24T13:38:50+00:00",
+  "output": {
+    "agent": "hotrod-bridge",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.15.2",
+    "project_dir": "C:\\AI unreal a pokusy\\HotRodBridge\\project",
+    "godot_configured": false,
+    "unreal_configured": true
+  },
+  "status": "ok",
+  "finished_at": "2026-12-24T13:38:50+00:00"
+}
