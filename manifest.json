@@ -1,19 +1,13 @@
 {
- "version": "model-151-pribram-v115-auto-v106-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-151/tasks.json",
- "package_sha256": "26885d141a23e0aee4f050aed85001cb393b8006384caecfb9bfc5c1b1c1a3f9",
- "sha256": "26885d141a23e0aee4f050aed85001cb393b8006384caecfb9bfc5c1b1c1a3f9",
+ "version": "model-154-jina-ai-read",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-154/tasks.json",
+ "package_sha256": "33ba209e37e8fcf6666c29eb9f0d31cd8301ba8695a39e7b8efb9cb733cd6829",
+ "sha256": "33ba209e37e8fcf6666c29eb9f0d31cd8301ba8695a39e7b8efb9cb733cd6829",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-151/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
   "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
   "version": "v103-lnk1104-retry",
   "version_number": 103
  },
- "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v106/blender_car_repair.py",
-  "sha256": "f7dc5a980c308a55b4b1f18770bb45c8993a5e370800d3a8e7911593094feed4",
-  "version": "v106",
-  "version_number": 106
- },
- "notes": "Auto v106 dalsich 14 VIDITELNYCH geometrickych zmen + Pribram v115 krok 3 noveho zacatku: kos na sloupku PribramNovyKosSloupku, lucerny PribramNovyLucerny, drat pres ulici PribramNovyDratUlice, zlata hvezda PribramNovyHvezda, osteni a konzoly PribramNovyOsteniKonzoly, sokl PribramNovySokl; razitko HOT ROD v125, screenshot pribram-jizda-v125.png, checklist 69 zadny bod sedi, paralelne + agent v103"
+ "notes": "READ-ONLY: zjistit co jina AI zmenila na PC (HotRodCarPawn.cpp/.h, seznam Source/Content, screenshot garaz+Pribram). Zadny write_files, zadny blender_car_repair, zadny car_repair_script - nic se neprepisuje. Jan 2026-12-24 20:47 nakopiruj praci jine AI do hry, 20:48 podivej se do githubu. Auto ani Pribram nejsou hotove, zadny z 69 detailu nesedi bez dukazu brany."
 }

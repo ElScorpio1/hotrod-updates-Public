@@ -1,0 +1,53 @@
+{
+ "tasks": [
+  {
+   "id": "ping-jina-ai-154",
+   "type": "ping",
+   "args": {}
+  },
+  {
+   "id": "list-source-jina-ai-154",
+   "type": "list_files",
+   "args": {
+    "path": "Source/HotRod"
+   }
+  },
+  {
+   "id": "list-content-jina-ai-154",
+   "type": "list_files",
+   "args": {
+    "path": "Content"
+   }
+  },
+  {
+   "id": "read-carpawn-cpp-154",
+   "type": "read_file",
+   "args": {
+    "path": "Source/HotRod/HotRodCarPawn.cpp"
+   }
+  },
+  {
+   "id": "read-carpawn-h-154",
+   "type": "read_file",
+   "args": {
+    "path": "Source/HotRod/HotRodCarPawn.h"
+   }
+  },
+  {
+   "id": "garaz-jina-ai-154",
+   "type": "unreal_run",
+   "args": {
+    "seconds": 40,
+    "screenshot": "jina-ai-garaz-154.png"
+   }
+  },
+  {
+   "id": "pribram-jina-ai-154",
+   "type": "unreal_run",
+   "args": {
+    "seconds": 40,
+    "screenshot": "pribram-jina-ai-154.png"
+   }
+  }
+ ]
+}
