@@ -1,0 +1,709 @@
+{
+ "verze": "v100",
+ "predchozi": "v99",
+ "sha256_skriptu": "067ed8a000fb587c9ffa2e10687356217d52c65e2e8a23a2c418fc33838e5318",
+ "sha256_predchoziho": "328a0ca284e1baabc1b623a76d7ce1ccf090506f6a90902fce4a2619896105f3",
+ "zmeny": [
+  {
+   "oblast": "auto",
+   "co": "Poklice prolisy druhy stupen a zakladna: vrcholy prolisu 0,058/0,050->0,064/0,056, lathe seg 96->160 a zakladna outer-0,030->outer-0,026, prumer 0,270 HUBCAP_R 0,135, bez puntiku",
+   "proc": "Render kolo v93 ukazuje poklici bez prolisu a kopule, v99 profil potrebuje jemnejsi lathe a zakladnu bliz k bocnici aby kopule byla videt; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v93/rendery/1000mb-v93-kolo.png",
+    "popis": "Zvetsene kolo v93: poklice plochy disk, prolisy a kopule chybi"
+   },
+   "klice": [
+    "HUBCAP_R",
+    "outer - side * 0.0"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, poklice musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "auto",
+   "co": "Bily prouzek a zebro bocnice: prouzek r0,218-0,253->0,214-0,258, zebro ring 0,232-0,238->0,228-0,242 a odsazeni 0,005->0,007, samostatne dily prouzku a zebra",
+   "proc": "Render kolo v93 ukazuje uzke ploche krouzky na bocnici, fotka ma siroky bily prouzek a zebro podle mustru kola; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v93/rendery/1000mb-v93-kolo.png",
+    "popis": "Zvetsene kolo v93: bily prouzek uzky plochy krouzek bez zebra"
+   },
+   "klice": [
+    "_ww = [(0.21",
+    "kolo-%s-zebro",
+    "outer + side * 0.00"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, kremovy-prstenec musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "auto",
+   "co": "Bocni lista v94_lista-bok teleso: box 0,46x0,011x0,020->0,48x0,015x0,026, odsazeni 0,007->0,009, bevel 0,005->0,006, ctyri segmenty na stranu",
+   "proc": "Render bok v93 ukazuje bocni listu jako tenkou caru v plechu, fotka ma vystouplou chromovou listu podel boku; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v93/rendery/1000mb-v93-bok.png",
+    "popis": "Zvetseny bok v93: bocni lista tenka cara bez telesa"
+   },
+   "klice": [
+    "v94_lista-bok-%s-%s"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, lista-blatniku musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "auto",
+   "co": "Okapova lista v94_okapova-lista: box 1,30x0,014x0,016->1,36x0,018x0,020, poloha z1,275->1,282 a y0,605->0,612, samostatny dil nad bocnimi skly, skla nedotcena",
+   "proc": "Render bok v93 ukazuje okapovou listu jako neviditelnou hranu strechy, fotka ma chromovou okapovou listu nad okny; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v93/rendery/1000mb-v93-bok.png",
+    "popis": "Zvetseny bok v93: okapova lista chybi, jen hrana strechy"
+   },
+   "klice": [
+    "v94_okapova-lista-%s"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, okapova-lista musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "auto",
+   "co": "Sip blatniku v94_sip-blatnik teleso: box 0,18x0,011x0,026->0,22x0,015x0,032, odsazeni 0,008->0,010 od raycast povrchu, bevel 0,005->0,007",
+   "proc": "Render bok v93 ukazuje sip na prednim blatniku jako plochy prouzek, fotka ma vystouple chromove kridelko sipu; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v93/rendery/1000mb-v93-bok.png",
+    "popis": "Zvetseny bok v93: sip blatniku plochy prouzek bez telesa"
+   },
+   "klice": [
+    "v94_sip-blatnik-%s"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, sip-blatnik musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "auto",
+   "co": "Spary dveri v94_spara-dveri teleso: box 0,008x0,006x0,50->0,010x0,009x0,54, odsazeni 0,003->0,004, tri spary na stranu jako samostatne dily, souvisly plech nedotcen",
+   "proc": "Render bok v93 ukazuje spary dveri jako necitelne cary a dvere splivaji, fotka ma jasne spary prednich a zadnich dveri; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v93/rendery/1000mb-v93-bok.png",
+    "popis": "Zvetseny bok v93: spary dveri necitelne, dvere splivaji v jeden plech"
+   },
+   "klice": [
+    "v94_spara-dveri-%s-%s"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, spary musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "auto",
+   "co": "SPZ ramecek a deska teleso: ramecek 0,008x0,36x0,12->0,010x0,40x0,13, deska 0,006x0,34x0,105->0,008x0,38x0,115, text a poloha bez zmeny, zadna duplicita",
+   "proc": "Render zadni v93 ukazuje SPZ jako malou plochou desku, original ma vetsi tabulku s chromovym rameckem pod vikem; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v93/rendery/1000mb-v93-zadni.png",
+    "popis": "Zvetseny zadek v93: SPZ mala plocha deska bez ramecku"
+   },
+   "klice": [
+    "v17_spz-ramecek",
+    "box(\"v17_spz\""
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, mrizka-spz musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "auto",
+   "co": "Napis 1000 MB teleso pismen: velikost 0,038->0,044, extrude 0,0012->0,0022, odsazeni od povrchu 0,012->0,014, samostatny textovy dil bez duplicity",
+   "proc": "Render zadni v93 ukazuje napis 1000 MB necitelny a plochy, fotka ma chromovy napis na zadnim viku; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v93/rendery/1000mb-v93-zadni.png",
+    "popis": "Zvetseny zadek v93: napis 1000 MB necitelny plochy text"
+   },
+   "klice": [
+    "v94_napis-1000mb\", \"1000 MB\""
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, napis-1000mb musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "auto",
+   "co": "Lista pod vikem teleso: box 0,008x0,88x0,018->0,010x0,94x0,024, odsazeni 0,008->0,010, bevel 0,003->0,005, samostatny dil pod zadnim vikem",
+   "proc": "Render zadni v93 ukazuje listu pod vikem jako tenkou caru, fotka ma chromovou listu pres cele zadni viko; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v93/rendery/1000mb-v93-zadni.png",
+    "popis": "Zvetseny zadek v93: lista pod vikem tenka cara bez telesa"
+   },
+   "klice": [
+    "v94_lista-pod-vikem\", (_x94l"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, lista-pod-vikem musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "auto",
+   "co": "Pedaly ramena a naslapne plochy: rameno polomer 0,008->0,010, plocha 0,015xsirka x0,09->0,018x(sirka+0,010)x0,11, spojka brzda plyn jako samostatne dily",
+   "proc": "Render interier v93 ukazuje pedaly jako neviditelne desky u podlahy, original ma tri pedaly s rameny a naslapnymi plochami; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v93/rendery/1000mb-v93-interier.png",
+    "popis": "Zvetseny interier v93: pedaly neviditelne, jen desky u podlahy"
+   },
+   "klice": [
+    "0.70, y, 0.38), 0.0",
+    "int_pedal-%s\""
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, dily-pojmenovane musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "auto",
+   "co": "Radici paka hlavice manzeta: paka polomer 0,005->0,007, hlavice polomer 0,019->0,024, manzeta radius1 0,055->0,065 depth 0,10->0,12, samostatne dily paky",
+   "proc": "Render interier v93 ukazuje radici paku jako tenkou tyc bez hlavice a manzety, original ma paku s kulovou hlavici na tunelu; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v93/rendery/1000mb-v93-interier.png",
+    "popis": "Zvetseny interier v93: paka tenka tyc, hlavice a manzeta chybi"
+   },
+   "klice": [
+    "\"v17_int_paka\"",
+    "ring_count=16, radius=0.0",
+    "primitive_cone_add(vertices=32, radius1=0.0",
+    "location=(0.20, 0, 0.45))"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, paka-pedaly-koberec musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "auto",
+   "co": "Tapecirunk operka zebra vnitrni klika: operka 0,34x0,045x0,045->0,38x0,055x0,055, zebro 0,56x0,008x0,018->0,58x0,012x0,024, klika polomer 0,009->0,012",
+   "proc": "Render interier v93 ukazuje tapecirunk jako plochou desku bez operky a zeber, original ma tvarovane oblozeni dveri s klikou; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v93/rendery/1000mb-v93-interier.png",
+    "popis": "Zvetseny interier v93: tapecirunk plocha deska bez operky a zeber"
+   },
+   "klice": [
+    "VINYL, interior=I, bevel=0.0",
+    "tapecirunek-%s-%s-zebro",
+    "sy * 0.586",
+    "VINYL_D, interior=I)",
+    "CHROME_INTERIER, interior=I)"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, tapecirunk musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "auto",
+   "co": "Slunecni clony telesa: box 0,008x0,24x0,035->0,010x0,28x0,045, bevel 0,006->0,008, obe clony jako samostatne dily, strop a skla nedotcene",
+   "proc": "Render interier v93 ukazuje clony jako neviditelne prouzky u stropu, original ma viditelne slunecni clony nad celnim sklem; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v93/rendery/1000mb-v93-interier.png",
+    "popis": "Zvetseny interier v93: slunecni clony neviditelne prouzky u stropu"
+   },
+   "klice": [
+    "v17_int_clona"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, strop-clony-zrcatko musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "pribram",
+   "co": "Vikyr ram a pricky okna: ram 128x136->112x144 cm, svisla pricka 7->10 cm, vodorovna pricka 7->10 cm",
+   "proc": "Screenshot v103 ukazuje vikyr okna jako bile obdelniky bez ramu a pricky, fotka Prazske ma vikyre s delenym oknem; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v85/rendery/pribram-jizda-v103.png",
+    "popis": "Screenshot v103: vikyr okna bile obdelniky bez ramu a pricky"
+   },
+   "klice": [
+    "PribramV106DormerFrame"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, vikyre-mansardy musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "pribram",
+   "co": "Okap a svody: okap Len-6 x20x15->Len-6 x26x19, svod 13x13->17x17 cm, patka svodu 15x26x52->19x32x60 cm",
+   "proc": "Screenshot v103 ukazuje domy bez okapu a svodu, fotka Prazske ma okap pod rimsou a svisle svody na krajich fasady; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v85/rendery/pribram-jizda-v103.png",
+    "popis": "Screenshot v103: okapy a svody na fasadach chybi"
+   },
+   "klice": [
+    "PribramV106Gutter"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, strechy musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "pribram",
+   "co": "Parapet a nadprazi oken: parapet WW+38x27x12->WW+46x34x16 cm, nadprazi WW+34x17->WW+42x22 cm, zaverak 17x27->21x32 cm",
+   "proc": "Screenshot v103 ukazuje okna jako tmave obdelniky bez parapetu, fotka Prazske ma vystouple parapety a nadprazi se zaverakem; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v85/rendery/pribram-jizda-v103.png",
+    "popis": "Screenshot v103: okna tmave obdelniky bez parapetu a nadprazi"
+   },
+   "klice": [
+    "PribramV106Sill"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, okna musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "pribram",
+   "co": "Dvere a schod: sirka dveri obchod 96->108 a dum 86->94 cm, vyska 218->228 cm, schod DW+52x48x18->DW+64x56x20 cm",
+   "proc": "Screenshot v103 ukazuje dvere jako male tmave obdelniky v soklu, fotka Prazske ma vysoke vstupni dvere se schodem; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v85/rendery/pribram-jizda-v103.png",
+    "popis": "Screenshot v103: dvere male tmave obdelniky, schod chybi"
+   },
+   "klice": [
+    "PribramV106Door"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, levy-dum musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "pribram",
+   "co": "Balkon panelaku deska zabradli bocnice: deska 205x136x16->225x150x18, zabradli 205x9x92->225x11x100, bocnice 11x132x96->13x146x104 cm",
+   "proc": "Screenshot v103 ukazuje panelaky a balkony jako ploche boxy, reference ma balkony s deskou zabradlim a bocnicemi; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v85/rendery/pribram-jizda-v103.png",
+    "popis": "Screenshot v103: balkony ploche boxy bez zabradli a bocnic"
+   },
+   "klice": [
+    "PribramV106Balcony"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, panelaky musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "pribram",
+   "co": "Kominy teleso: komin 58x58x190->68x68x220 cm na strechach domu, poloha a pocet bez zmeny",
+   "proc": "Screenshot v103 ukazuje strechy bez kominu a domy jako boxy, fotka Prazske ma kominy na sedlovych strechach; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v85/rendery/pribram-jizda-v103.png",
+    "popis": "Screenshot v103: strechy bez kominu, domy ploche boxy"
+   },
+   "klice": [
+    "PribramV106Chimney"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, pozadi-vez-spad musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "pribram",
+   "co": "Stromy dlazdic koruny a kmen: kmen 34x34x320S->42x42x340S, koruna R190->220 cm, prstence 5->7 a segmenty 10->14",
+   "proc": "Screenshot v103 ukazuje stromy jako mnohosteny s tenkym kmenem, reference ma plne koruny a silnejsi kmeny podel ulic; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v85/rendery/pribram-jizda-v103.png",
+    "popis": "Screenshot v103: stromy mnohosteny, koruny male a kmeny tenke"
+   },
+   "klice": [
+    "PribramV106TileTree"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, stromy-zelen musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "pribram",
+   "co": "Ulicni lampy sloup rameno svetlo: sloup 14x14x580->18x18x600, rameno 210x13x13->240x16x16, svetlo 52x34x26->64x42x32 cm",
+   "proc": "Screenshot v103 ukazuje lampy jako bile obdelniky bez sloupu a ramene, fotka Prazske ma lampy se sloupem ramenem a svitidlem; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v85/rendery/pribram-jizda-v103.png",
+    "popis": "Screenshot v103: lampy bile obdelniky bez sloupu a ramene"
+   },
+   "klice": [
+    "PribramV106StreetLamp"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, mobiliar musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "pribram",
+   "co": "Dopravni znacky telesa: modra znacka 10x104x104->12x120x120 cm, cervena 10x112x112->12x128x128 cm",
+   "proc": "Screenshot v103 ukazuje ulici bez citelnych znacek, fotka a reference maji dopravni znacky na sloupcich u chodniku; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v85/rendery/pribram-jizda-v103.png",
+    "popis": "Screenshot v103: dopravni znacky chybi nebo jsou necitelne"
+   },
+   "klice": [
+    "PribramV106RoadSign"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, znacky-semafory musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "pribram",
+   "co": "Chodnik obrubnik a znaceni geometrie: chodnik pulka +130->+150 cm, obrubnik +20/2,2->+28/3,4 cm, stredova cara 280x14x3->320x18x4 cm",
+   "proc": "Screenshot v103 ukazuje chodniky bile ploche a obrubniky splivaji s vozovkou, fotka Prazske ma vyvyseny chodnik a obrubnik; Jan 2026-12-24 16:06 o v93 zadna zmena, materialove drobnosti misto viditelne geometrie; zadny z 69 detailu nesedi",
+   "dukaz": {
+    "soubor": "oprava-v85/rendery/pribram-jizda-v103.png",
+    "popis": "Screenshot v103: chodniky bile ploche, obrubnik spliva s vozovkou"
+   },
+   "klice": [
+    "PribramV106Curb"
+   ],
+   "testy": [
+    "render/screenshot v118 zvetsene bod po bodu proti referenci, chodniky-obrubniky musi byt viditelna geometrie, ne deska, duplicita ani materialova drobnost"
+   ]
+  },
+  {
+   "oblast": "pribram",
+   "co": "Razitko HOT ROD v118 a screenshot pribram-jizda-v118.png identifikuji build s Pribrami v106 a autem v100",
+   "proc": "Bez razitka a screenshotu nelze poznat, ktery build Jan vidi, a stary screenshot uz byl vydavan za dukaz nove verze; razitko se do obsahovych zmen nepocita",
+   "dukaz": {
+    "soubor": "oprava-v85/rendery/pribram-jizda-v103.png",
+    "popis": "Screenshot v103 s razitkem HOT ROD v103, identifikace buildu z obrazku"
+   },
+   "klice": [
+    "v118"
+   ],
+   "testy": [
+    "screenshot pribram-jizda-v118.png musi nest razitko HOT ROD v118 a nove detaily Pribrami v106"
+   ]
+  }
+ ],
+ "checklist": {
+  "lak": {
+   "stav": "nereseno",
+   "duvod": "Bod lak v v100 zustava nereseno: lak v texture a remap vypnuty kvuli predku v28; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro lak.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod lak proti referenci a brana.py detail"
+  },
+  "blatniky-podbehy": {
+   "stav": "nereseno",
+   "duvod": "Bod blatniky-podbehy v v100 zustava nereseno: podbehy cekaji na render po v99; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro blatniky-podbehy.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod blatniky-podbehy proti referenci a brana.py detail"
+  },
+  "lista-blatniku": {
+   "stav": "resi",
+   "zmena": 2
+  },
+  "spary": {
+   "stav": "resi",
+   "zmena": 5
+  },
+  "kliky": {
+   "stav": "nereseno",
+   "duvod": "Bod kliky v v100 zustava nereseno: kliky resi v99, v100 jine dily; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro kliky.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod kliky proti referenci a brana.py detail"
+  },
+  "lamely": {
+   "stav": "nereseno",
+   "duvod": "Bod lamely v v100 zustava nereseno: lamely resi v99; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro lamely.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod lamely proti referenci a brana.py detail"
+  },
+  "okapova-lista": {
+   "stav": "resi",
+   "zmena": 3
+  },
+  "znak-c-sloupek": {
+   "stav": "nereseno",
+   "duvod": "Bod znak-c-sloupek v v100 zustava nereseno: bod znak-c-sloupek se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro znak-c-sloupek.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod znak-c-sloupek proti referenci a brana.py detail"
+  },
+  "souvisly-plech": {
+   "stav": "nereseno",
+   "duvod": "Bod souvisly-plech v v100 zustava nereseno: plech chraneny bez dukazu vady; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro souvisly-plech.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod souvisly-plech proti referenci a brana.py detail"
+  },
+  "svetlomety": {
+   "stav": "nereseno",
+   "duvod": "Bod svetlomety v v100 zustava nereseno: svetlomety soucast predku v28; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro svetlomety.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod svetlomety proti referenci a brana.py detail"
+  },
+  "napis-skoda": {
+   "stav": "nereseno",
+   "duvod": "Bod napis-skoda v v100 zustava nereseno: napis na cele soucast predku v28; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro napis-skoda.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod napis-skoda proti referenci a brana.py detail"
+  },
+  "ram-celniho-panelu": {
+   "stav": "nereseno",
+   "duvod": "Bod ram-celniho-panelu v v100 zustava nereseno: ram celniho panelu soucast predku v28; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro ram-celniho-panelu.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod ram-celniho-panelu proti referenci a brana.py detail"
+  },
+  "blinkr": {
+   "stav": "nereseno",
+   "duvod": "Bod blinkr v v100 zustava nereseno: blinkr v texture predku v28; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro blinkr.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod blinkr proti referenci a brana.py detail"
+  },
+  "sip-blatnik": {
+   "stav": "resi",
+   "zmena": 4
+  },
+  "naraznik-predni": {
+   "stav": "nereseno",
+   "duvod": "Bod naraznik-predni v v100 zustava nereseno: predni naraznik soucast predku v28; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro naraznik-predni.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod naraznik-predni proti referenci a brana.py detail"
+  },
+  "ploutev-kapota": {
+   "stav": "nereseno",
+   "duvod": "Bod ploutev-kapota v v100 zustava nereseno: ploutev kapoty chranena; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro ploutev-kapota.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod ploutev-kapota proti referenci a brana.py detail"
+  },
+  "sterace": {
+   "stav": "nereseno",
+   "duvod": "Bod sterace v v100 zustava nereseno: bod sterace se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro sterace.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod sterace proti referenci a brana.py detail"
+  },
+  "zrcatko-vnejsi": {
+   "stav": "nereseno",
+   "duvod": "Bod zrcatko-vnejsi v v100 zustava nereseno: bod zrcatko-vnejsi se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro zrcatko-vnejsi.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod zrcatko-vnejsi proti referenci a brana.py detail"
+  },
+  "predek-v28": {
+   "stav": "nereseno",
+   "duvod": "Bod predek-v28 v v100 zustava nereseno: predek v28 zavazny, jen rozliseni; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro predek-v28.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod predek-v28 proti referenci a brana.py detail"
+  },
+  "ploutev-zadni-viko": {
+   "stav": "nereseno",
+   "duvod": "Bod ploutev-zadni-viko v v100 zustava nereseno: ploutev vika chranena; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro ploutev-zadni-viko.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod ploutev-zadni-viko proti referenci a brana.py detail"
+  },
+  "spara-vika": {
+   "stav": "nereseno",
+   "duvod": "Bod spara-vika v v100 zustava nereseno: spara vika v texture karoserie; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro spara-vika.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod spara-vika proti referenci a brana.py detail"
+  },
+  "napis-1000mb": {
+   "stav": "resi",
+   "zmena": 7
+  },
+  "lista-pod-vikem": {
+   "stav": "resi",
+   "zmena": 8
+  },
+  "mrizka-spz": {
+   "stav": "resi",
+   "zmena": 6
+  },
+  "zadni-svetla": {
+   "stav": "nereseno",
+   "duvod": "Bod zadni-svetla v v100 zustava nereseno: bod zadni-svetla se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro zadni-svetla.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod zadni-svetla proti referenci a brana.py detail"
+  },
+  "naraznik-zadni": {
+   "stav": "nereseno",
+   "duvod": "Bod naraznik-zadni v v100 zustava nereseno: zadni naraznik ceka na render; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro naraznik-zadni.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod naraznik-zadni proti referenci a brana.py detail"
+  },
+  "vyfuk": {
+   "stav": "nereseno",
+   "duvod": "Bod vyfuk v v100 zustava nereseno: bod vyfuk se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro vyfuk.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod vyfuk proti referenci a brana.py detail"
+  },
+  "zasterky": {
+   "stav": "nereseno",
+   "duvod": "Bod zasterky v v100 zustava nereseno: bod zasterky se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro zasterky.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod zasterky proti referenci a brana.py detail"
+  },
+  "poklice": {
+   "stav": "resi",
+   "zmena": 0
+  },
+  "znak-poklice": {
+   "stav": "nereseno",
+   "duvod": "Bod znak-poklice v v100 zustava nereseno: znak poklice by byl puntik, zadani bez puntiku; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro znak-poklice.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod znak-poklice proti referenci a brana.py detail"
+  },
+  "kremovy-prstenec": {
+   "stav": "resi",
+   "zmena": 1
+  },
+  "pneu-dezen": {
+   "stav": "resi",
+   "zmena": 1
+  },
+  "kola-mustr": {
+   "stav": "resi",
+   "zmena": 0
+  },
+  "skla": {
+   "stav": "nereseno",
+   "duvod": "Bod skla v v100 zustava nereseno: skla v otvorech, bocni skla chranena; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro skla.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod skla proti referenci a brana.py detail"
+  },
+  "tesneni": {
+   "stav": "nereseno",
+   "duvod": "Bod tesneni v v100 zustava nereseno: tesneni ceka na zvetseny render skel; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro tesneni.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod tesneni proti referenci a brana.py detail"
+  },
+  "vetraci-okenko": {
+   "stav": "nereseno",
+   "duvod": "Bod vetraci-okenko v v100 zustava nereseno: vetraci okenko ceka na render; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro vetraci-okenko.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod vetraci-okenko proti referenci a brana.py detail"
+  },
+  "sloupky": {
+   "stav": "nereseno",
+   "duvod": "Bod sloupky v v100 zustava nereseno: sloupky u skel cekaji na render; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro sloupky.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod sloupky proti referenci a brana.py detail"
+  },
+  "sedadla": {
+   "stav": "nereseno",
+   "duvod": "Bod sedadla v v100 zustava nereseno: bod sedadla se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro sedadla.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod sedadla proti referenci a brana.py detail"
+  },
+  "palubka": {
+   "stav": "nereseno",
+   "duvod": "Bod palubka v v100 zustava nereseno: bod palubka se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro palubka.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod palubka proti referenci a brana.py detail"
+  },
+  "budiky": {
+   "stav": "nereseno",
+   "duvod": "Bod budiky v v100 zustava nereseno: bod budiky se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro budiky.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod budiky proti referenci a brana.py detail"
+  },
+  "volant": {
+   "stav": "nereseno",
+   "duvod": "Bod volant v v100 zustava nereseno: jeden volant chraneny, nesaha se na nej; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro volant.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod volant proti referenci a brana.py detail"
+  },
+  "tapecirunk": {
+   "stav": "resi",
+   "zmena": 11
+  },
+  "strop-clony-zrcatko": {
+   "stav": "resi",
+   "zmena": 12
+  },
+  "paka-pedaly-koberec": {
+   "stav": "resi",
+   "zmena": 10
+  },
+  "rozmery": {
+   "stav": "nereseno",
+   "duvod": "Bod rozmery v v100 zustava nereseno: rozmery a rozvor chranene a assertovane; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro rozmery.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod rozmery proti referenci a brana.py detail"
+  },
+  "duplicity": {
+   "stav": "nereseno",
+   "duvod": "Bod duplicity v v100 zustava nereseno: duplicity kontroluje az render celeho auta; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro duplicity.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod duplicity proti referenci a brana.py detail"
+  },
+  "dily-pojmenovane": {
+   "stav": "resi",
+   "zmena": 9
+  },
+  "ulice-kostky": {
+   "stav": "resi",
+   "zmena": 22
+  },
+  "chodniky-obrubniky": {
+   "stav": "resi",
+   "zmena": 22
+  },
+  "rada-domu": {
+   "stav": "nereseno",
+   "duvod": "Bod rada-domu v v100 zustava nereseno: rada domu ceka na screenshot po balicku; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro rada-domu.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod rada-domu proti referenci a brana.py detail"
+  },
+  "strechy": {
+   "stav": "resi",
+   "zmena": 14
+  },
+  "vikyre-mansardy": {
+   "stav": "resi",
+   "zmena": 13
+  },
+  "pravy-dum-hvezda": {
+   "stav": "nereseno",
+   "duvod": "Bod pravy-dum-hvezda v v100 zustava nereseno: bod pravy-dum-hvezda se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro pravy-dum-hvezda.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod pravy-dum-hvezda proti referenci a brana.py detail"
+  },
+  "okna": {
+   "stav": "resi",
+   "zmena": 15
+  },
+  "vylohy-cedule": {
+   "stav": "nereseno",
+   "duvod": "Bod vylohy-cedule v v100 zustava nereseno: bod vylohy-cedule se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro vylohy-cedule.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod vylohy-cedule proti referenci a brana.py detail"
+  },
+  "levy-dum": {
+   "stav": "resi",
+   "zmena": 16
+  },
+  "mobiliar": {
+   "stav": "resi",
+   "zmena": 20
+  },
+  "barvy-svetlo-stiny": {
+   "stav": "nereseno",
+   "duvod": "Bod barvy-svetlo-stiny v v100 zustava nereseno: bod barvy-svetlo-stiny se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro barvy-svetlo-stiny.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod barvy-svetlo-stiny proti referenci a brana.py detail"
+  },
+  "pozadi-vez-spad": {
+   "stav": "resi",
+   "zmena": 18
+  },
+  "svata-hora": {
+   "stav": "nereseno",
+   "duvod": "Bod svata-hora v v100 zustava nereseno: Svata Hora v zaberu Prazske neni; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro svata-hora.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod svata-hora proti referenci a brana.py detail"
+  },
+  "panelaky": {
+   "stav": "resi",
+   "zmena": 17
+  },
+  "stromy-zelen": {
+   "stav": "resi",
+   "zmena": 19
+  },
+  "znacky-semafory": {
+   "stav": "resi",
+   "zmena": 21
+  },
+  "benzina": {
+   "stav": "nereseno",
+   "duvod": "Bod benzina v v100 zustava nereseno: Benzina v zaberu Prazske neni; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro benzina.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod benzina proti referenci a brana.py detail"
+  },
+  "hospoda": {
+   "stav": "nereseno",
+   "duvod": "Bod hospoda v v100 zustava nereseno: bod hospoda se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro hospoda.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod hospoda proti referenci a brana.py detail"
+  },
+  "provoz-auta": {
+   "stav": "nereseno",
+   "duvod": "Bod provoz-auta v v100 zustava nereseno: provoz je system AI pres diff limit; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro provoz-auta.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod provoz-auta proti referenci a brana.py detail"
+  },
+  "hud": {
+   "stav": "nereseno",
+   "duvod": "Bod hud v v100 zustava nereseno: HUD razitko musi zustat pro identifikaci buildu; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro hud.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod hud proti referenci a brana.py detail"
+  },
+  "vsechny-ulice": {
+   "stav": "nereseno",
+   "duvod": "Bod vsechny-ulice v v100 zustava nereseno: vsechny ulice overi az jizda mestem; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro vsechny-ulice.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod vsechny-ulice proti referenci a brana.py detail"
+  },
+  "fasady-data": {
+   "stav": "nereseno",
+   "duvod": "Bod fasady-data v v100 zustava nereseno: bod fasady-data se v v100 geometrii neresi, resi se jine body; hlavni vada zadny z 69 detailu nesedi s obrazkem (Jan 2026-12-24 16:06 v93 zadna zmena), tento balicek resi viditelnou geometrii jinych bodu a bez noveho renderu by opakovani bylo hadani. Nemam dukaz brana detail pro fasady-data.",
+   "co_chybi": "render nebo screenshot po model-142 zvetsene bod fasady-data proti referenci a brana.py detail"
+  }
+ },
+ "nedotceno": [
+  "ploutev",
+  "predek-v28",
+  "bocni-skla",
+  "rozmery-rozvor",
+  "jeden-volant",
+  "souvisly-plech"
+ ]
+}
