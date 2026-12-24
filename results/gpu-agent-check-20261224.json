@@ -1,0 +1,22 @@
+{
+  "id": "gpu-agent-check-20261224",
+  "type": "ping_compute",
+  "started_at": "2026-12-24T17:17:10+00:00",
+  "output": {
+    "compute_enabled": true,
+    "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER, 16376 MiB, 14452 MiB, 621.47",
+    "disk_free_gb": 43.6,
+    "disk_total_gb": 1999.2,
+    "blender": "C:\\AI unreal a pokusy\\HotRodBridge\\compute\\blender\\blender.exe",
+    "ffmpeg": "C:\\AI unreal a pokusy\\HotRodBridge\\compute\\ffmpeg\\bin\\ffmpeg.exe",
+    "meshroom": "nenalezen",
+    "blender_car_repair": "ok sha256 79423c88e23bbca81209c285a119a3e34a2c09c1171e34d7c99385033b386eb2",
+    "ai_installed": false,
+    "compute_inbox": "C:\\AI unreal a pokusy\\HotRodBridge\\compute\\inbox",
+    "compute_results": "C:\\AI unreal a pokusy\\HotRodBridge\\compute\\results",
+    "python": "3.15.2",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "status": "ok",
+  "finished_at": "2026-12-24T17:17:10+00:00"
+}
