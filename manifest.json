@@ -1,13 +1,7 @@
 {
-  "version": "auto-1000mb-oprava-v46",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v46/tasks.json",
-  "package_sha256": "3a2181a6f494eb819ab43f7bdd3736a142e0301541741dd7063d3b2e3e99776b",
-  "sha256": "3a2181a6f494eb819ab43f7bdd3736a142e0301541741dd7063d3b2e3e99776b",
-  "car_repair_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v46/blender_car_repair.py",
-    "sha256": "ae4f9ce83efc6506694a5ab62c9fdb8a2d24a10ac8e3b5a88ad2b0ece9f69f92",
-    "version": "v46",
-    "version_number": 46
-  },
-  "notes": "v46 ploutev bez coat + ZATEZ pred rendery mereni PC"
+  "version": "localai-v47",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/localai-v47/tasks.json",
+  "package_sha256": "dfa739eef736b2701be9ade9c2d03fb58f471aeb2ec99c0bde34359bbca66a51",
+  "sha256": "dfa739eef736b2701be9ade9c2d03fb58f471aeb2ec99c0bde34359bbca66a51",
+  "notes": "konzultace Qwen v47"
 }
