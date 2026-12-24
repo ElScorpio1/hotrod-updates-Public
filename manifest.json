@@ -1,19 +1,19 @@
 {
- "version": "model-112-pribram-v85-auto-v70-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-112/tasks.json",
- "package_sha256": "9ce5aa13795b21afe0c96c678e32f660ce800ea2209a6bae0b1828f4f7d335cf",
- "sha256": "9ce5aa13795b21afe0c96c678e32f660ce800ea2209a6bae0b1828f4f7d335cf",
+ "version": "model-113-pribram-v85-auto-v71-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-113/tasks.json",
+ "package_sha256": "7f67c890ee10d44eefc220a368ddbdf40d5f8cc0f1aba29e70aaa3de111f6372",
+ "sha256": "7f67c890ee10d44eefc220a368ddbdf40d5f8cc0f1aba29e70aaa3de111f6372",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-112/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-113/agent.py",
   "sha256": "3342fecbac4a6ac2452b553d097062b10094aa4ca4ac370e4cf82240db274d53",
   "version": "v101-cache-buster",
   "version_number": 101
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v70/blender_car_repair.py",
-  "sha256": "d0728d1df98a41f475d9c8042937a2f336bdb92f79cb965ca32cf6e1c68bd3be",
-  "version": "v70",
-  "version_number": 70
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v71/blender_car_repair.py",
+  "sha256": "564199e66e63c4c7b084f7fad159c023fbac6c54c3413e51d27d5baff6d8de1d",
+  "version": "v71",
+  "version_number": 71
  },
- "notes": "Pribram v85 + auto v70 poklice chrom bez puntiku, razitko v88, predek v28"
+ "notes": "Pribram v85 + auto v71 zadni naraznik chrom kontrast, razitko v89, predek v28, paralelne"
 }
