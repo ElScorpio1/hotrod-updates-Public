@@ -1,8 +1,8 @@
 {
- "version": "model-158-jina-ai-orig-komplet",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-158/tasks.json",
- "package_sha256": "a1707bf315a540c38b8e1559c1563d97c3e6dc258538e4c7004bcdbf926f33c3",
- "sha256": "a1707bf315a540c38b8e1559c1563d97c3e6dc258538e4c7004bcdbf926f33c3",
+ "version": "model-159-jina-ai-orig-komplet",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-159/tasks.json",
+ "package_sha256": "1f823728d18f62ce69ab43ff4ef17f22b234dfb5edaec0705e147c595acd2810",
+ "sha256": "1f823728d18f62ce69ab43ff4ef17f22b234dfb5edaec0705e147c595acd2810",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
   "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
