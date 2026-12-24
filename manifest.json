@@ -1,19 +1,19 @@
 {
-  "version": "model-97-pribram-v83-auto-v55-paralelni",
-  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-97/tasks.json",
-  "package_sha256": "75b05904999da6ede7448a9d13c7d3e39d88986146f1a221ec2798ef5f3635d2",
-  "sha256": "75b05904999da6ede7448a9d13c7d3e39d88986146f1a221ec2798ef5f3635d2",
+  "version": "model-98-pribram-auto-v56-predek-v28-paralelni",
+  "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-98/tasks.json",
+  "package_sha256": "6fd1fda2c6b4bd43efdbae379b71b5fb66f84ae2a53a17e9f717bdc0ed7b79d0",
+  "sha256": "6fd1fda2c6b4bd43efdbae379b71b5fb66f84ae2a53a17e9f717bdc0ed7b79d0",
   "agent_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-97/agent.py",
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-98/agent.py",
     "sha256": "af15ff00aa57385446fff588c05ba28eb662a8a0b65776eb9af3d4f4ecb0cb69",
-    "version": "v97-paralelni",
-    "version_number": 97
+    "version": "v98-paralelni",
+    "version_number": 98
   },
   "car_repair_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v55/blender_car_repair.py",
-    "sha256": "6d17289716465b822857f0136a719466de87783d806998724b86b7b8960b1261",
-    "version": "v55",
-    "version_number": 55
+    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v56/blender_car_repair.py",
+    "sha256": "b6afd833d52798c455b132b39f204e3b5d710980f2946aded71e9468603d05c6",
+    "version": "v56",
+    "version_number": 56
   },
-  "notes": "Paralelne Pribram v83 + auto v55 jen lak v28, agent v97, kolize stagingu model-96 opravena"
+  "notes": "Paralelne Pribram + auto v56 predek presne v28"
 }
