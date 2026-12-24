@@ -1,13 +1,13 @@
 {
- "version": "model-154-jina-ai-read",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-154/tasks.json",
- "package_sha256": "33ba209e37e8fcf6666c29eb9f0d31cd8301ba8695a39e7b8efb9cb733cd6829",
- "sha256": "33ba209e37e8fcf6666c29eb9f0d31cd8301ba8695a39e7b8efb9cb733cd6829",
+ "version": "model-155-jina-ai-kola",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-155/tasks.json",
+ "package_sha256": "e45c89a3cda38805abec14ce027fe9dc8ec86fea43b391489c1027cf27a08ecf",
+ "sha256": "e45c89a3cda38805abec14ce027fe9dc8ec86fea43b391489c1027cf27a08ecf",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
   "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
   "version": "v103-lnk1104-retry",
   "version_number": 103
  },
- "notes": "READ-ONLY: zjistit co jina AI zmenila na PC (HotRodCarPawn.cpp/.h, seznam Source/Content, screenshot garaz+Pribram). Zadny write_files, zadny blender_car_repair, zadny car_repair_script - nic se neprepisuje. Jan 2026-12-24 20:47 nakopiruj praci jine AI do hry, 20:48 podivej se do githubu. Auto ani Pribram nejsou hotove, zadny z 69 detailu nesedi bez dukazu brany."
+ "notes": "Jan 2026-12-24 20:54 doprdele nakopiruj do hry co delala jina ai. Jen HotRodCarPawn.cpp: kategorie 9 pneumatika cerna, 10 disk stribrny, 4/5 tmave, default ne bily; kostkova mrizka a pridane valcove cocky/lamely odstraneny, orig mesh beze zmeny. Zadny blender_car_repair. Auto ani Pribram nejsou hotove."
 }
