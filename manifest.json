@@ -1,19 +1,19 @@
 {
- "version": "model-129-pribram-v93-auto-v87-paralelni",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-129/tasks.json",
- "package_sha256": "4efa1dc80125c8fc2f9726803f0157f2b44e6967c4b8fae52faef64d5643da78",
- "sha256": "4efa1dc80125c8fc2f9726803f0157f2b44e6967c4b8fae52faef64d5643da78",
+ "version": "model-130-pribram-v94-auto-v88-paralelni",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-130/tasks.json",
+ "package_sha256": "4a8049c66aeb526ccd2fed8af20f49bd90343809f600e54d5578eb189df66dfd",
+ "sha256": "4a8049c66aeb526ccd2fed8af20f49bd90343809f600e54d5578eb189df66dfd",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-129/agent.py",
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-130/agent.py",
   "sha256": "e7fd3018b5e882e6f40f61edbcdcbb9e3716f464e7372de4340d7018127d8959",
   "version": "v102-livecoding-retry",
   "version_number": 102
  },
  "car_repair_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v87/blender_car_repair.py",
-  "sha256": "e0219384b539d333a5fda43b609c7c5b92fc328d13b5294fc2cf9b06b96cc30a",
-  "version": "v87",
-  "version_number": 87
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/auto-1000mb-oprava-v88/blender_car_repair.py",
+  "sha256": "1d8c6b2c5f647ee1871298ffa952ed2b46bb796dda938daae93a2f42ca7cc246",
+  "version": "v88",
+  "version_number": 88
  },
- "notes": "Pribram v93 jako v92, razitko HOT ROD v105 + auto v87 Material poklice CHROME_POKLICE (0,40;0,43;0,46) rough 0,20 metal 0,35 na (0,45; (duvod.json), compile ceka na auto, screenshot pribram-jizda-v105.png, predok v28, paralelne + agent v102"
+ "notes": "Pribram v94 jako v93, razitko HOT ROD v106 + auto v88 Material pneu RUBBER (0,012;0,012;0,012) rough 0,92 na (0,035;0,035;0,035) rough (duvod.json), compile ceka na auto, screenshot pribram-jizda-v106.png, predok v28, paralelne + agent v102"
 }
