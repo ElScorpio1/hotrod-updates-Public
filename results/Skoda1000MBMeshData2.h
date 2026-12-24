@@ -1,4 +1,4 @@
-// Skoda 1000 MB v67 do hry (v68), cast 2/5.
+// Skoda 1000 MB v67 do hry (v68), cast 2/6.
 #pragma once
 #define SKODA_MB_BLOB_2 \
 "Ue`Wy?$?7ocP+m2Ky5C(Xs~^Tb3yqHUW#Y0XR!T-eFyEWasI-XPtgOrXzeedyV-B>A6;Ab5%Eb!o*&O;&uPzV^DBB{p3A!%EG+Vz" \
