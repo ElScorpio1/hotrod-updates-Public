@@ -1,13 +1,13 @@
 {
- "version": "model-179-pribram-v132",
- "package_url": "https://muse.ai/files/1557945014064465/1643629473727378/vyowa1kux8ih2czwkopwekoe/tasks.json",
- "package_sha256": "afe2e611fadcf03328acd13cde2d7e9b1a9b25b761f35ad7858c3e4be6cf96a2",
- "sha256": "afe2e611fadcf03328acd13cde2d7e9b1a9b25b761f35ad7858c3e4be6cf96a2",
+ "version": "model-180-pribram-v133",
+ "package_url": "https://muse.ai/files/1557945014064465/1903764384375334/j0n7ajjr6gk2w3qnn0gxmppk/tasks.json",
+ "package_sha256": "e3fceb3276072f3189997fdf2f41ee3aedec3bf6026185af8144df57c96bacf8",
+ "sha256": "e3fceb3276072f3189997fdf2f41ee3aedec3bf6026185af8144df57c96bacf8",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Jan 25.12.2026: jeden balicek 50-100 MB, nedelit. Model-179 v132: 84,9 MB, oprava compile chyby C2660 z model-178, jinak stejny obsah. Auto nedotceno."
+ "notes": "Jan 25.12.2026: jeden balicek 50-100 MB, nedelit. Model-180 v133: 54,1 MB, patche F1-F9 (zeleny teren, neon, moire/vyjir, DefaultLit svetlo/stin, sachovnice, auta pres hrace, sloup Riegrova) + assety varianty A zapojene v kodu (roughness+AO, PaintedPlaster017, PavingStones128, Concrete042A, Bricks105, CUZK ortofoto zem). Auto nedotceno, HotRodCarPawn.cpp v balicku neni."
 }
