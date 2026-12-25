@@ -1,13 +1,13 @@
 {
- "version": "model-182-pribram-v133",
- "package_url": "https://muse.ai/files/1557945014064465/1720736339718175/a0dcg0y20l2zb2u3rfvqcs77/tasks.json",
- "package_sha256": "af5e47db378ec3fe6222996559fcaea570be60149eb78b2cd885300caa91c4d2",
- "sha256": "af5e47db378ec3fe6222996559fcaea570be60149eb78b2cd885300caa91c4d2",
+ "version": "model-183-pribram-v134-prazska",
+ "package_url": "https://muse.ai/files/1557945014064465/1515403137359338/fwathtkt1s8meoda8c8cmngu/tasks.json",
+ "package_sha256": "7485b855ebf3442c6dc9f64ae96111f7e96e281c4971d2e8ffcef3dfa8e9c20d",
+ "sha256": "7485b855ebf3442c6dc9f64ae96111f7e96e281c4971d2e8ffcef3dfa8e9c20d",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-182 v133: 54,1 MB, oprava cernych fasad z model-181 (obracene normaly procedurani geometrie ven, skylight 1.4, fill 0.7, emissive podlaha 0.50, shadow bias 1.5), jinak stejny obsah. Auto nedotceno."
+ "notes": "Model-183 v134 Prazska dum od domu podle mustru: 54,2 MB. Svetlo poledne/modra obloha, vejir kostek, chodniky bez cerne linky, fasady R1 kremovy hvezda ODEYY/SPODNI PRADLO, R2 ruzovy, R3 sv.zluty, R4 bily, L1 zluty RIEKER, L2 LITEX/FOTOLAB, okna 105x165, vylohy, strechy/dormery, stozarove lampy smazany, kose u obrubniku. Auto nedotceno, HotRodCarPawn.cpp v balicku neni."
 }
