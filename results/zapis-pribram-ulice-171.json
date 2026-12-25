@@ -1,0 +1,21 @@
+{
+  "id": "zapis-pribram-ulice-171",
+  "type": "write_files",
+  "started_at": "2026-12-25T00:39:29+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 329033,
+        "sha256": "4d75995b915ba40d"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 102185,
+        "sha256": "1ad61122b7d66f39"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-25T00:39:29+00:00"
+}
