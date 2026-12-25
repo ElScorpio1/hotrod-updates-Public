@@ -1,13 +1,13 @@
 {
- "version": "model-168-orig-final",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-168/tasks.json",
- "package_sha256": "8c75abc063551b7268e907dc5c2fdc688240c998b75bfdcf16c464058ab14aca",
- "sha256": "8c75abc063551b7268e907dc5c2fdc688240c998b75bfdcf16c464058ab14aca",
+ "version": "model-169-pribram-ulice-v128",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-169/tasks.json",
+ "package_sha256": "d821d2c70faa36a841882b29eef9aadb89dc666eb1adbcfe3edde1116e7b6913",
+ "sha256": "d821d2c70faa36a841882b29eef9aadb89dc666eb1adbcfe3edde1116e7b6913",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
   "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
   "version": "v103-lnk1104-retry",
   "version_number": 103
  },
- "notes": "Jan 24.12.2026 22:46: dohledej ktera je ta verze z obrazku a nahraj ji. Jeden finalni: 1000mb-orig-opravene.glb bez cisla verze, presne GLB materialy, bez pridaneho znaku, blinkry z GLB. Nahrazuje model-167, ktery agent jeste nevzal."
+ "notes": "Jan 25.12.2026: auto nechat, nejdriv ulice a spravny tvar, domy az potom, delat na Janove PC pres agenta. Tvar ulic cele Pribrami 100 cm/m z OSM polygonu, volna jizda a okruh v Pribrami, razitko v128. Auto nedotceno."
 }
