@@ -1,69 +1,69 @@
 {
- "version": "model-204-pribram-v151-dilene",
+ "version": "model-205-pribram-v152-dilene",
  "package_url": "https://muse.ai/files/1557945014064465/1952180212829934/o9bviv7lzre1uuapolaf9dfg/tasks.json",
- "package_sha256": "568cfea775b7cc9433708730935551c87731f2786135de1dde49c97fd87e5829",
- "sha256": "568cfea775b7cc9433708730935551c87731f2786135de1dde49c97fd87e5829",
- "package_size": 999979711,
+ "package_sha256": "eb24776567e99b93a30796747932f3b01d19969a72fa03e9ea600138840c5e92",
+ "sha256": "eb24776567e99b93a30796747932f3b01d19969a72fa03e9ea600138840c5e92",
+ "package_size": 999052327,
  "package_parts": [
   {
-   "url": "https://muse.ai/files/1557945014064465/1805821543844195/r5ne26ln9ajo1quu8s8zkft7/tasks.json.part-00",
-   "sha256": "0363ad189910e6230a8701d426b3ccb29a23f6b1003d4b64c2c0c761c49570e2",
+   "url": "https://muse.ai/files/1557945014064465/1478075483979531/3zy02bdysito0wtheqsp5yod/tasks.json.part-00",
+   "sha256": "72168b7c910e7bdcd8c8e360605a6cd58c7206d87b4451586497de851508c93f",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/30138558705751329/5licmm0kpta8di0kjahhn70p/tasks.json.part-01",
-   "sha256": "2617545c882d1313c61dca8fb95c30441b008ad7c1cae585cfb1c21f7d85c0ff",
+   "url": "https://muse.ai/files/1557945014064465/1148762324458423/dkmupumktg40qa9nt3i1wkmu/tasks.json.part-01",
+   "sha256": "35002d4c798a996e375edadaa4e89d90bc2342d323e1475d88128b950520a1fa",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1188023607065643/hr55hfmalk6s8k38bekdc3b2/tasks.json.part-02",
-   "sha256": "dbb5f788d898f9a206341fc1b57c352cdfbeef7d92d299897a5143df66eedbbe",
+   "url": "https://muse.ai/files/1557945014064465/1937149777267366/ip7h21hos14lm0f46v6g7t7w/tasks.json.part-02",
+   "sha256": "c5c0fba1dd371d1e9f5713fb5eca9b6288d8526279f3fffa11c9738ca9c2753c",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1474478337753023/g9tzf9rpr8mzferetlf0vp15/tasks.json.part-03",
-   "sha256": "f5c0915e3e9ba58a45ffd42f3785baa536d52a6d44fc5f87a3ee1bdd05650469",
+   "url": "https://muse.ai/files/1557945014064465/1803015044136433/robgynixj4hqhnp9cjzak2rm/tasks.json.part-03",
+   "sha256": "0ee01e4a2fcf18ee53d084ffdf06dd37f0b3265cbecb8f654b95cbb262ce5cda",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2829435107562261/lrvbxbdb1hvrh8udpgigzh2t/tasks.json.part-04",
-   "sha256": "3e1f8a2f0b605594e6aa8e92a66d1be6b8a91be03f76646017c7527365d17b80",
+   "url": "https://muse.ai/files/1557945014064465/1171862518780185/v14nw29o7u7vr1xylc3s8v59/tasks.json.part-04",
+   "sha256": "9639d174e841e66a1542d4c13fd0d34767d4cb2ffa1d0f71fddf4c09a141b770",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2555975464925733/cocbtul1fttsawcc7t3e8uxy/tasks.json.part-05",
-   "sha256": "6eaafa4cf07e5e2801388d9ebe77687c7a708ed6d1a3d3b9c9e570fa45a5a8be",
+   "url": "https://muse.ai/files/1557945014064465/1731706248412418/3itgf1ase7r9zu4jw5wtj58m/tasks.json.part-05",
+   "sha256": "7c1c28a5a15a907af2ec9e33a108346828dcc690d10d5e53293debcab9b70ab5",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1885959095886660/xfqsvx0ungdp2fcu8sh4ufjo/tasks.json.part-06",
-   "sha256": "39906069cc22ed58b34ceb96ca2bf8b9cbfafccd7ceaf82f57f6064dbdc9f0e8",
+   "url": "https://muse.ai/files/1557945014064465/1646576666776677/0egw9pxosv6v828leuo3yau4/tasks.json.part-06",
+   "sha256": "a82fa4f46c06b5a873f7dd54b07bc7b97976622ca4899c7114b6d94713abd03c",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1528878069209157/w19e2woc8u4dy0l9h9wpgdi8/tasks.json.part-07",
-   "sha256": "fd6e38225734cee0729262c265e556db1e35cff1734eaecdc69fc51310f88e67",
+   "url": "https://muse.ai/files/1557945014064465/1687268249612053/jso3noybphs9tj8xfruciz7v/tasks.json.part-07",
+   "sha256": "9272bc75282399d7dfe39cc9deda607a3edc5af2beb58af22523b66dcd86866a",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1731452568311958/qbrijuhsflcxff4ql2bxhpbg/tasks.json.part-08",
-   "sha256": "62234309cb87c8ef573d745889b6b1b0cc4ced2c6345773d3db78169638702c8",
+   "url": "https://muse.ai/files/1557945014064465/1721104256267006/qqpi976n0ob8gb2puqv6maf5/tasks.json.part-08",
+   "sha256": "c03dfb4d27ed24e18adc8e1755535731f00b194c2abf2a0cad4855ff4a66eab7",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1868999241080857/dcouln41xdx4zw7pxokiygcm/tasks.json.part-09",
-   "sha256": "7946c250815618c245c81fb5ee99291ecb9992850ed05cbceb8fc8f59a797e5e",
+   "url": "https://muse.ai/files/1557945014064465/1730162022049640/grt9c90wj4u94uhseclg58ox/tasks.json.part-09",
+   "sha256": "57ed935adf95a05b8b88897f167d0a967594024f4187475160808701fa7e5509",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2053805595315099/ex2v3mni9zbwwzghhqipsll9/tasks.json.part-10",
-   "sha256": "b383d0ab6ed5c3104fd70a5e6f3952ca0a738fc9b33f93486a086fe7c6e7eb57",
+   "url": "https://muse.ai/files/1557945014064465/2919798948405984/w5t33wxh20e297p26ewms8m7/tasks.json.part-10",
+   "sha256": "98aec332535cc16f29e147a0e07db54d16efa46b59781dcb3252bed87820b4c2",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1997973184497506/egcn0qnpmnaalfyimno82xwr/tasks.json.part-11",
-   "sha256": "e5b1fbe3498e939232e9fef62d83f4d36d241ab07d20c615b3e73e8cc224b17b",
-   "size": 9979711
+   "url": "https://muse.ai/files/1557945014064465/1881299229851946/f72z71z8cj463gcwk20q952a/tasks.json.part-11",
+   "sha256": "ddb819b5d043b384c32b573014c17c1c3a06c1abfc8ff161b55278b0f798090c",
+   "size": 9052327
   }
  ],
  "agent_script": {
@@ -72,5 +72,5 @@
   "version": "v110-tsv-csv",
   "version_number": 110
  },
- "notes": "Model-204 v151: oprava C2059 carka v komentari kamery 136, obsah v150. Celek 999979711 B. Auto nedotceno."
+ "notes": "Model-205 v152: 136 oblouk segmenty, BALANC/jizni soused pred generickymi, sedy chodnik. Celek 999052327 B. Auto nedotceno."
 }
