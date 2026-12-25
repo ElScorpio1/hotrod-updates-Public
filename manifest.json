@@ -1,13 +1,13 @@
 {
- "version": "model-192-pribram-v139-prazska",
- "package_url": "https://muse.ai/files/1557945014064465/1718286466620242/y1xdwpmh7ui2sqacy6ajk0dr/tasks.json",
- "package_sha256": "09b6238021e8095f5da305d97d1c094c3c086b70d7365b4b9765be145f82b4ca",
- "sha256": "09b6238021e8095f5da305d97d1c094c3c086b70d7365b4b9765be145f82b4ca",
+ "version": "model-193-pribram-v140-prazska-rozmitalska",
+ "package_url": "https://muse.ai/files/1557945014064465/2797091880767624/e4rm8h44an30v8lm5hyx0y8x/tasks.json",
+ "package_sha256": "dd4a732aa67e6d227304bd7be31028143e476d8c2107085329886cb0e91ec5ad",
+ "sha256": "dd4a732aa67e6d227304bd7be31028143e476d8c2107085329886cb0e91ec5ad",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-192 v139 Prazska: oprava compile v138 C2143 strednik, vejir/stin v geometrii, souvisly obrubnik, vylohy, diakritika, RIEKER, ocni kamera. tasks.json 97964279 B = 98,0 MB. Auto nedotceno."
+ "notes": "Model-193 v140 Prazska+Rozmitalska dum od domu (OSM, barvy Rozmitalske neoverene, Panoramax 0). tasks.json 97972091 B = 98,0 MB. Auto nedotceno."
 }
