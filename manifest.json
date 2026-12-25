@@ -1,13 +1,13 @@
 {
- "version": "model-185-pribram-v134-prazska",
- "package_url": "https://muse.ai/files/1557945014064465/1079420435174020/ynxuymnr8dh4bopwvv133nhj/tasks.json",
- "package_sha256": "968c86c0b87dc2b574c4c2abd276079a50ac5b3604a55a52049fbb4a620c5cb9",
- "sha256": "968c86c0b87dc2b574c4c2abd276079a50ac5b3604a55a52049fbb4a620c5cb9",
+ "version": "model-186-pribram-v135-prazska",
+ "package_url": "https://muse.ai/files/1557945014064465/1196889009517378/q4fub95x1wly3df1pfjvvxfd/tasks.json",
+ "package_sha256": "87dcdb0aa56a982264422b1887dbb22893723a9b39a70c4b5c1b96586a6c9d84",
+ "sha256": "87dcdb0aa56a982264422b1887dbb22893723a9b39a70c4b5c1b96586a6c9d84",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-185 v134 Prazska: 54,2 MB, oprava compile C4459 (lokalni PrazskaRoofDark), jinak stejny obsah. Auto nedotceno."
+ "notes": "Model-186 v135 Prazska dum od domu: 54,2 MB. Slunce na prave fasady (yaw +35), vypln na leve, slunce 3.4, modra obloha, klidnejsi kostky, cedule/text Paper (ne kov/sklo heuristika), svetlejsi sklo. Auto nedotceno."
 }
