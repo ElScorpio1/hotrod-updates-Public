@@ -1,69 +1,69 @@
 {
- "version": "model-207-pribram-v154-dilene",
+ "version": "model-208-pribram-v155-dilene",
  "package_url": "https://muse.ai/files/1557945014064465/1952180212829934/o9bviv7lzre1uuapolaf9dfg/tasks.json",
- "package_sha256": "a0820e1c89054e9947302d4be063c4a0dcab1c9661163ec3fc0b7fa1bd7d4668",
- "sha256": "a0820e1c89054e9947302d4be063c4a0dcab1c9661163ec3fc0b7fa1bd7d4668",
- "package_size": 999053258,
+ "package_sha256": "67ca3d35fe442ce88a04e77723819d69d995e3355fa8a9835af6da9b3e819c8f",
+ "sha256": "67ca3d35fe442ce88a04e77723819d69d995e3355fa8a9835af6da9b3e819c8f",
+ "package_size": 999978988,
  "package_parts": [
   {
-   "url": "https://muse.ai/files/1557945014064465/1048223314306994/9xqinmf9mdmukr8ckp60hhzd/tasks.json.part-00",
-   "sha256": "b20017339905fbbb9121d69295cfe2088aaa4eafbf5017c1f47631b129806414",
+   "url": "https://muse.ai/files/1557945014064465/1650133183067315/gkefko2uccgkkcuwrug55k01/tasks.json.part-00",
+   "sha256": "3b121bf873398693250622c49dc5b42efdd012270200fe0a304634d3d259e044",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/3299859956866234/2slq8b5h5pemn9vfr6v7b5ru/tasks.json.part-01",
-   "sha256": "6be781fa41f57bc978bc92c03b9bf0e2d5760c7002879121c52a4ee88d117942",
+   "url": "https://muse.ai/files/1557945014064465/1266272032527792/1oc9trfqm5unf5xpv13bu3ag/tasks.json.part-01",
+   "sha256": "0710ab6a0be990677a22fd4cf4815d109992489d9fdcaf85f3c82211802321a5",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1540274741387481/gzqf2wr0g4zxw4qexh1he7wt/tasks.json.part-02",
-   "sha256": "a9f2d51d4eabad886b35af3aa77e366861d4ca61a26782dc176357e0cf9b8eb7",
+   "url": "https://muse.ai/files/1557945014064465/30033054669623457/ty6gzae4d1a9nogb222noh8y/tasks.json.part-02",
+   "sha256": "517b39fc7c92e2e7e888a77e3375f03c17c2ccc61dfbd05652e09afa4986c603",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1808912006839613/zkaox4f07k37djgjwk6oad2l/tasks.json.part-03",
-   "sha256": "97aac5fcb9c58f572efd9162330023c78155ff132ae2a1c6e8b965a42ec30dc0",
+   "url": "https://muse.ai/files/1557945014064465/2300886157152698/upxu9wgmvetfk7mr6pas3sqp/tasks.json.part-03",
+   "sha256": "d02f05990371e220d7df62b99e246cf794aef1b2520bb318ecd17d9aaf84d6b6",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/4467875760131274/lefojvjva0rtdv0q7rxmj9q1/tasks.json.part-04",
-   "sha256": "d49f45418a40bd06762423a941ee6006441069f5e68df99fa15724ca60a7e040",
+   "url": "https://muse.ai/files/1557945014064465/1229136803405772/49qwbz6ugzshwsm6ra0wh269/tasks.json.part-04",
+   "sha256": "e30d8e63d81830a2e3396ca4121cf0506f618ca4850d967f6aa01de147f03390",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1936799847489949/8qsikynqbxyv7yxof04qcacf/tasks.json.part-05",
-   "sha256": "2ef523a16eb4a20a7d2e921662d50c9295487f11aad13ad353261ce0ef6832c8",
+   "url": "https://muse.ai/files/1557945014064465/2783212918743543/d8gnkgop8a11spt55le4fcmo/tasks.json.part-05",
+   "sha256": "8092151d8e4449eb75c4548973cc8d52b84ae536cce0968ce5c4ac12662dc6a5",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1908362577027400/ggjcc43narikft9vl4ctzwfp/tasks.json.part-06",
-   "sha256": "b14e41f13769d42b1f3895201b2484f3b0f03a76815e142fe7cc0202eb126082",
+   "url": "https://muse.ai/files/1557945014064465/1947247856712573/6plfudvrer7cxcbeguwk86lc/tasks.json.part-06",
+   "sha256": "8ce89b67bfeee2f418fb58d797879be227cc522a5615e393b2cfebf0551fcb97",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2128524328534668/4voyw4puhfa3j03sit0ebrkl/tasks.json.part-07",
-   "sha256": "49f55d6bcd58de0e4edc07be0d2bfd25a4549046648460f2a21dd4a20c9e92b5",
+   "url": "https://muse.ai/files/1557945014064465/1181870124735972/ba13h1b7hesgplhad4z4pnq7/tasks.json.part-07",
+   "sha256": "2c2710ee912d8a10795fd04fa99c742c09036548b4de037f2471cf04490c7d4f",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/4794790374128405/ubmh83xpctn8te1hrpj2iglk/tasks.json.part-08",
-   "sha256": "aa2a6976ca4054a3951dcffba586dae0389e12cf4b5af6ca2c8b020988536955",
+   "url": "https://muse.ai/files/1557945014064465/1020591597329586/v3v92e04q3zedoiqxnefiwl0/tasks.json.part-08",
+   "sha256": "fc84da551625416e301b8b9885bc4c298e9130e7231f46b519ff9be9b34c34a4",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1192682276498729/q18okldbe8v2ayl2an68z2i3/tasks.json.part-09",
-   "sha256": "f43ed5d7690d1a6613119af404384f92d3e453619d2bfbb8fda57bd8c840f650",
+   "url": "https://muse.ai/files/1557945014064465/1543401790995919/2i155vi03oxl4jjthkmtukg8/tasks.json.part-09",
+   "sha256": "f439896410666c1b2da3849711f3bbec5dedb457b7bf628320cfd0c7ca1dc42d",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2012990576121468/y53lemxasropixp9sqwpea8d/tasks.json.part-10",
-   "sha256": "6ae1a2a745152af90a68e6575860e1406183392370a75b48a6667fcf32d102ed",
+   "url": "https://muse.ai/files/1557945014064465/939136912618503/s441fpbg0lj52a7gfp17doh7/tasks.json.part-10",
+   "sha256": "d143efd2ca98c34634fd2556bf508430a3b25d5ac7ab771af0b7a8cedf46b073",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1174504615439559/9ujxzk6kronr8pm1ziagoxog/tasks.json.part-11",
-   "sha256": "b6de0169c4d66d6bc29d53c884b1026d767d2093d30a3cffd532ea5fcf3d1fc0",
-   "size": 9053258
+   "url": "https://muse.ai/files/1557945014064465/1014771041292516/4jjk6sbkk927yp60fxmwo865/tasks.json.part-11",
+   "sha256": "5885303fc73a2c007657351224c984d0878d4588f68de121d28bdcd7afbeafc1",
+   "size": 9978988
   }
  ],
  "agent_script": {
@@ -72,5 +72,5 @@
   "version": "v110-tsv-csv",
   "version_number": 110
  },
- "notes": "Model-207 v154: kamera Rozmitalska 136 pred fasadou, genericke domy u 136 potlaceny. Auto nedotceno. Celek 999053258 B."
+ "notes": "Model-208 v155: kamera 136 30.6m od fasady, koridor bez generickych domu. Auto nedotceno. Celek 999978988 B."
 }
