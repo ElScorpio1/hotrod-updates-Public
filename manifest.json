@@ -1,13 +1,13 @@
 {
- "version": "model-171-pribram-ulice-v128",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-171/tasks.json",
- "package_sha256": "acafb48f66112f90ac38cbf96186ca7ce2094f34dc2ecec30abf88f2557d460b",
- "sha256": "acafb48f66112f90ac38cbf96186ca7ce2094f34dc2ecec30abf88f2557d460b",
+ "version": "model-172-agent-v104-limit-16mb",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-172/tasks.json",
+ "package_sha256": "04b39702635c6ec24da20704047bfce8cba651774010b3f613fd445b4aa66bed",
+ "sha256": "04b39702635c6ec24da20704047bfce8cba651774010b3f613fd445b4aa66bed",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
-  "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
-  "version": "v103-lnk1104-retry",
-  "version_number": 103
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-172/agent.py",
+  "sha256": "ef1711e68880dcfa75b5364869552be9d80a6a8b136f459f63bd2d2b3c4bb3e1",
+  "version": "v104-limit-16mb",
+  "version_number": 104
  },
- "notes": "Oprava compile chyb model-170 (bFree mimo StartRace, FVector::Lerp, makro PI). Data ulic ve 4 castech uz jsou na PC z model-170. Ulice Pribrami 100 cm/m, auto nedotceno."
+ "notes": "Jan 25.12.2026: zmen limit 2 MB v agentovi. Agent v104: max 16 MB na soubor, 64 MB na ukol, ping hlasi limit. Hra zustava v128 z model-171."
 }
