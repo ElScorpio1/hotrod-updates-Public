@@ -1,13 +1,7 @@
 {
- "version": "model-173-agent-v105-limit-100mb",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-173/tasks.json",
- "package_sha256": "3febcbf8dff0a64878a4e6a2e591fa69089dad3684051fffb83f16879b70fc45",
- "sha256": "3febcbf8dff0a64878a4e6a2e591fa69089dad3684051fffb83f16879b70fc45",
- "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-173/agent.py",
-  "sha256": "7454a1802fa9984bfa7721ff3175c8534b97b6449ecb151061a6180df7a6b9c7",
-  "version": "v105-limit-100mb",
-  "version_number": 105
- },
- "notes": "Jan 25.12.2026: dej tam aspon 100mb. Agent v105: max 100 MB na soubor, 400 MB na ukol, balicek 512 MB, ping hlasi limit. Hra zustava v128."
+ "version": "model-174-pribram-prazska-v129",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-174/tasks.json",
+ "package_sha256": "dc97b60ab28198afe841e17052c834615320c0d102d8e379d7b7eac9b9fec5dc",
+ "sha256": "dc97b60ab28198afe841e17052c834615320c0d102d8e379d7b7eac9b9fec5dc",
+ "notes": "Jan: agent stoji, dalsi prace Pribram ulice/hra, auto nech. Profil Prazske v129 podle fotky: vejir kostek, chodniky velke svetle dlazdice, obrubnikovy pas, zelene pasy pryc, kose/sloupky, ostrejsi slunce/stin. Screenshoty Prazska/Milinska/Riegrova/krizovatka/mesto/prujezd. HotRodCarPawn.cpp neni v balicku."
 }
