@@ -1,0 +1,16 @@
+{
+  "id": "pribram-mesto-v129",
+  "type": "unreal_run",
+  "started_at": "2026-12-25T01:21:29+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "artifacts": [
+      "results/artifacts/pribram-mesto-v129.png"
+    ],
+    "screenshot_exists": true
+  },
+  "status": "ok",
+  "finished_at": "2026-12-25T01:22:40+00:00"
+}
