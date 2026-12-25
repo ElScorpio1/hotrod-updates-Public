@@ -1,0 +1,146 @@
+{
+  "id": "zapis-pribram-v138-191",
+  "type": "write_files",
+  "started_at": "2026-12-25T04:17:45+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 382557,
+        "sha256": "17192bfd3b7ee15a"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 110845,
+        "sha256": "11841cfd9cd0ff95"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 112388,
+        "sha256": "f3c9ad4e3c44c0f7"
+      },
+      {
+        "path": "Source/HotRod/HotRodMaterials.cpp",
+        "bytes": 35358,
+        "sha256": "de9026aee129270e"
+      },
+      {
+        "path": "Source/HotRod/HotRodMaterials.h",
+        "bytes": 2263,
+        "sha256": "bdedf1ff397cf283"
+      },
+      {
+        "path": "Source/HotRod/PribramPropsData.h",
+        "bytes": 207546,
+        "sha256": "b5c95349aac2449e"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Asphalt2K_Diff.txt",
+        "bytes": 7242116,
+        "sha256": "344e06666904ee03"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Asphalt2K_Rough.txt",
+        "bytes": 4348808,
+        "sha256": "b1bd8b4b94c38f70"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Brick2K_Diff.txt",
+        "bytes": 3763456,
+        "sha256": "15d21663d02e05c7"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Brick2K_Nor.txt",
+        "bytes": 4511464,
+        "sha256": "027c50a106d88a66"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Brick2K_Rough.txt",
+        "bytes": 656808,
+        "sha256": "0d235eae99b25ab5"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Cobble_Diff.txt",
+        "bytes": 7366448,
+        "sha256": "ec4447fc6ad3368a"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Cobble_Rough.txt",
+        "bytes": 1437776,
+        "sha256": "b7f57c9354bdea52"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Concrete2K_Diff.txt",
+        "bytes": 4828856,
+        "sha256": "8ffbd439a548a420"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Concrete2K_Rough.txt",
+        "bytes": 1482832,
+        "sha256": "e1207ac6cee16a19"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Grass_Diff.txt",
+        "bytes": 10192412,
+        "sha256": "b60e0b8de6475b81"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Grass_Rough.txt",
+        "bytes": 4424040,
+        "sha256": "7bfccf48da099c20"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Orto_Diff.txt",
+        "bytes": 22100224,
+        "sha256": "171a907faa514088"
+      },
+      {
+        "path": "Source/HotRod/Data/T_PaintedPlaster_Diff.txt",
+        "bytes": 2246936,
+        "sha256": "c8eed2a2a17b8020"
+      },
+      {
+        "path": "Source/HotRod/Data/T_PaintedPlaster_Nor.txt",
+        "bytes": 6185036,
+        "sha256": "d155e011d6af38b6"
+      },
+      {
+        "path": "Source/HotRod/Data/T_PaintedPlaster_Rough.txt",
+        "bytes": 175176,
+        "sha256": "b0d1c6404276098f"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Pavement2K_Diff.txt",
+        "bytes": 7366448,
+        "sha256": "ec4447fc6ad3368a"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Pavement2K_Rough.txt",
+        "bytes": 2135848,
+        "sha256": "0b39d636a54e566d"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Plaster2K_Diff.txt",
+        "bytes": 2246936,
+        "sha256": "c8eed2a2a17b8020"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Plaster2K_Rough.txt",
+        "bytes": 346840,
+        "sha256": "dc5bf4f8b0353c82"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Roof_Diff.txt",
+        "bytes": 2646692,
+        "sha256": "bef43375867b576c"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Roof_Rough.txt",
+        "bytes": 1367828,
+        "sha256": "9bc748fa9bc8bb7e"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-25T04:17:45+00:00"
+}
