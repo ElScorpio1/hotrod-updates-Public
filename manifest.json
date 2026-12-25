@@ -1,69 +1,69 @@
 {
- "version": "model-211-pribram-v158-dilene",
- "package_url": "https://muse.ai/files/1557945014064465/1191380816846930/rl7o1kdkp5fl3cb7ey71lgti/tasks.json.part-00",
- "package_sha256": "9176113e748d2e7a78612be1ec6238e520a22858bce88bf08c3cdc00de68f71b",
- "sha256": "9176113e748d2e7a78612be1ec6238e520a22858bce88bf08c3cdc00de68f71b",
- "package_size": 999967741,
+ "version": "model-212-pribram-v159-dilene",
+ "package_url": "https://muse.ai/files/1557945014064465/2136868703700261/b2p7lprprqrj6e10dhjhk8x9/tasks.json.part-00",
+ "package_sha256": "f9fb143734807d04b0ce1f9e9d91fc6c3352ffafe303ba54c97824bca63d859b",
+ "sha256": "f9fb143734807d04b0ce1f9e9d91fc6c3352ffafe303ba54c97824bca63d859b",
+ "package_size": 999968461,
  "package_parts": [
   {
-   "url": "https://muse.ai/files/1557945014064465/1191380816846930/rl7o1kdkp5fl3cb7ey71lgti/tasks.json.part-00",
-   "sha256": "95256f1c53d7bda930ea52c04bd045d030990364a39fd399d0d35ccc84630072",
+   "url": "https://muse.ai/files/1557945014064465/2136868703700261/b2p7lprprqrj6e10dhjhk8x9/tasks.json.part-00",
+   "sha256": "0b68001be53f4109bf3dc613fe9b178bd469c74d2e2a74aa247d03d16f356b2f",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/4483327391977584/foqqg6zbuvh5qx2rmwhno00q/tasks.json.part-01",
-   "sha256": "9cd63bd02739d4450450b71a76a9a5bf83fcdab56276c0fe3eda09f74e8c37b8",
+   "url": "https://muse.ai/files/1557945014064465/1650606399648337/bwu0t03q8bgicd04qc64pc58/tasks.json.part-01",
+   "sha256": "037d2ce7afb43e5f91bceb0eea0a2bcef8617bc9b81c5e8779167b1dbe1b80d7",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1014443251313241/ppvlzxcg7qvgv7fdcg8291cc/tasks.json.part-02",
-   "sha256": "aa90898a6a34973515982b5b22b89355c8a7cae069c42eaab073c4e9a5fc8f8c",
+   "url": "https://muse.ai/files/1557945014064465/2274730133075766/gxxzie48dggm49tqyk0z4mwu/tasks.json.part-02",
+   "sha256": "bb65a91ef438430773210484c02de291594e46cb07362eff448b4063dd736dce",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1570607541575621/gfhebt2y9ri364iflektnyh1/tasks.json.part-03",
-   "sha256": "8f61522b2ec53f43c0e95a7a92de8dc57c748bbd011defb998b92fbc434ddc9e",
+   "url": "https://muse.ai/files/1557945014064465/1655136735696004/isaonlpt0jmy69cjtadbx9su/tasks.json.part-03",
+   "sha256": "a61dad6fc0709b2503ccbb07f9f4885d6536900ef51e5c315a20ae9945eba73d",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2094116484592887/u1f4b7wr9ouu7zbur55pwo7i/tasks.json.part-04",
-   "sha256": "160f5b1902ee7f35131b3b58554932bbd6b0eeed379cd104b52ba5b7c6c03d5b",
+   "url": "https://muse.ai/files/1557945014064465/1868917771113131/uzbqo9g3unyop7t6b3pa5mpn/tasks.json.part-04",
+   "sha256": "7dca9ac574c9f816b95c66e14e94432ce3dc35f65adda6f591081b74698357a3",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2208031560106168/if53tnh4zf5pkrlxvd23gaku/tasks.json.part-05",
-   "sha256": "819b04522eca12b57f756a4181c83a999bcbefe879afeb60ed232cbcd74defe2",
+   "url": "https://muse.ai/files/1557945014064465/1193582906501882/0m12qnuqn82clo2j5nscdnr1/tasks.json.part-05",
+   "sha256": "f953438ec3d7fbee854e1e0203f928cfb1b219511cec679f53552784ff93d592",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/4710830235822353/4lag3xf4o1vpfqawzdagohej/tasks.json.part-06",
-   "sha256": "1e33482ddba551b2dd554d0a42779b9aff3e9dc8e633853284aae32cdf848ca8",
+   "url": "https://muse.ai/files/1557945014064465/1186773207551684/c4u6wpc6rlqbbu3s2k51n36v/tasks.json.part-06",
+   "sha256": "9fc595e4e9a91ce33f17fa2d10412db2b37500567c32d773814c8878655735b6",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1925769418840072/t866xmrepzghmsex53vke0j4/tasks.json.part-07",
-   "sha256": "0da25e62c805e1951337aaea9e78d3b2488dcee2f35076ed79f7c57ca23ac78a",
+   "url": "https://muse.ai/files/1557945014064465/1165863156263367/ih0lze0r45hcdegilucwt3rj/tasks.json.part-07",
+   "sha256": "dea770b26631e8bbd4e49bd6a24179307e61539da486f618695e0801536e5427",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1722239796162894/t0ni7gtt7hpsm3yqx4tcchdt/tasks.json.part-08",
-   "sha256": "e9e2351681d9e1981b41efc27bf876f02ca1fad91f54862550f7ad042ff1b7ee",
+   "url": "https://muse.ai/files/1557945014064465/2493430814521591/npum3myufucubc5tpeak19vg/tasks.json.part-08",
+   "sha256": "aeb75d61d8dffcf49060f550dd98b172beb0bfddc33e46ade268f0cd359cd4a3",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1688267123316462/e2q59shzycajeawlgj1mjk3j/tasks.json.part-09",
-   "sha256": "9c66a5348e7bd67dc9c23201854c781efe11fbee9090979f8c96f72c8b600279",
+   "url": "https://muse.ai/files/1557945014064465/1888065335658144/6hohbt4zn2isttru9a4x0zl1/tasks.json.part-09",
+   "sha256": "126b12697f3b78c9410fbe0f8dccf5d0524d034230cead6e7f75f6926c1c2155",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1155453857486028/wzzsycnwaj2d0sp2z065azc6/tasks.json.part-10",
-   "sha256": "207f6fa9aeb78d156df7d7c74f1b32db769e2e366c31f20194884f30abaf9482",
+   "url": "https://muse.ai/files/1557945014064465/1122451357422209/f1ytsgfh7j028g3vh72zhlg5/tasks.json.part-10",
+   "sha256": "6c9ea9823bbbc779ba85dc42cf0fe2dc23be56768784d4bd8cac19eba79772a5",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1721125822792434/1jywmq11ozyrxfiv574whhch/tasks.json.part-11",
-   "sha256": "d35dc2ced78751c858a81c94d511b4b23c366eca1655661c681ab593cc519dd3",
-   "size": 9967741
+   "url": "https://muse.ai/files/1557945014064465/1963735644628550/hlxs2ek3wz8zb7wiztqn55x4/tasks.json.part-11",
+   "sha256": "b3c25bed106b4f045f910742f11853d937462bc9751e94566566b60d621eb77e",
+   "size": 9968461
   }
  ],
  "agent_script": {
@@ -72,5 +72,5 @@
   "version": "v110-tsv-csv",
   "version_number": 110
  },
- "notes": "Model-211 v158: 136 vychodni kremova obloukova cihelne prizemi garaz bily vikyr heading55, zluty dum naproti heading235 cislo null, kamera na fasadu, Prazska cela + ostatni ulice screenshoty, DMR kopce log. Auto nedotceno. Celek 999967741 B."
+ "notes": "Model-212 v159: cela Pribram podle mapy Google jen overeni tvaru data OSM/CUZK, koridor kamery 136 vycisten od budov celeho mesta, 136 kremova obloukova cihelne prizemi garaz, zluty naproti null, Prazska cela + ostatni ulice, DMR kopce. Auto nedotceno. 999968461 B."
 }
