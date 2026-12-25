@@ -1,13 +1,13 @@
 {
- "version": "model-188-pribram-v137-prazska",
- "package_url": "https://muse.ai/files/1557945014064465/993937533580791/owi5zt10q3g6vzq3l7tgm0eq/tasks.json",
- "package_sha256": "f4aa4bcbdf36c7174f5f9731cf76598ac3a85e6a925625a7947a4107d1cf9606",
- "sha256": "f4aa4bcbdf36c7174f5f9731cf76598ac3a85e6a925625a7947a4107d1cf9606",
+ "version": "model-189-pribram-v137-prazska",
+ "package_url": "https://muse.ai/files/1557945014064465/1184799537743204/lajbf5e4hhzrioocslsb98fe/tasks.json",
+ "package_sha256": "85e800e45737fc39be51d68c2224ab08886673b2768cb722bf8ab71d54d4825c",
+ "sha256": "85e800e45737fc39be51d68c2224ab08886673b2768cb722bf8ab71d54d4825c",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-188 v137 Prazska dum od domu: tasks.json 97957652 B = 98,0 MB. PBR zpet Unlit+ShadeFactor (DefaultLit cerne fasady dukaz v133-136), stin levych domu pas, barvy domu. Auto nedotceno."
+ "notes": "Model-189 v137 Prazska: tasks.json 97957672 B = 98,0 MB. Oprava compile 188 (Axis pole, SA/SB stineni). Unlit+ShadeFactor, stin pas. Auto nedotceno."
 }
