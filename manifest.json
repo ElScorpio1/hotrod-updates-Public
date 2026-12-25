@@ -1,69 +1,69 @@
 {
- "version": "model-205-pribram-v152-dilene",
+ "version": "model-206-pribram-v153-dilene",
  "package_url": "https://muse.ai/files/1557945014064465/1952180212829934/o9bviv7lzre1uuapolaf9dfg/tasks.json",
- "package_sha256": "eb24776567e99b93a30796747932f3b01d19969a72fa03e9ea600138840c5e92",
- "sha256": "eb24776567e99b93a30796747932f3b01d19969a72fa03e9ea600138840c5e92",
- "package_size": 999052327,
+ "package_sha256": "61d3bd98fedb3f475f75cfbdf05c6efe5c499574c0fbde4580e3dbdec7b0500d",
+ "sha256": "61d3bd98fedb3f475f75cfbdf05c6efe5c499574c0fbde4580e3dbdec7b0500d",
+ "package_size": 999978487,
  "package_parts": [
   {
-   "url": "https://muse.ai/files/1557945014064465/1478075483979531/3zy02bdysito0wtheqsp5yod/tasks.json.part-00",
-   "sha256": "72168b7c910e7bdcd8c8e360605a6cd58c7206d87b4451586497de851508c93f",
+   "url": "https://muse.ai/files/1557945014064465/1169881245644427/ml1lr94bns9ddcs3z0wdrsl5/tasks.json.part-00",
+   "sha256": "137b0b6625a84f109d9fe62d5ede93a731c3b16006adf8e8183c3b24f6d0a012",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1148762324458423/dkmupumktg40qa9nt3i1wkmu/tasks.json.part-01",
-   "sha256": "35002d4c798a996e375edadaa4e89d90bc2342d323e1475d88128b950520a1fa",
+   "url": "https://muse.ai/files/1557945014064465/2231658961114014/4469pq2wcgfccu2ufh7q8isq/tasks.json.part-01",
+   "sha256": "0e1e42c665c917ad90ca170dccd4a796442a68086be9ae65d7f0f4da7789e5db",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1937149777267366/ip7h21hos14lm0f46v6g7t7w/tasks.json.part-02",
-   "sha256": "c5c0fba1dd371d1e9f5713fb5eca9b6288d8526279f3fffa11c9738ca9c2753c",
+   "url": "https://muse.ai/files/1557945014064465/1532118122119712/9p18jqo5exab9kc1c9xrf0mc/tasks.json.part-02",
+   "sha256": "46e48c4507bc5294262cfdc115fde06f39291cce4df4f1542e38e935f7a36777",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1803015044136433/robgynixj4hqhnp9cjzak2rm/tasks.json.part-03",
-   "sha256": "0ee01e4a2fcf18ee53d084ffdf06dd37f0b3265cbecb8f654b95cbb262ce5cda",
+   "url": "https://muse.ai/files/1557945014064465/1162107276818164/l5b7rnowcvm8xbc57tmhbcs7/tasks.json.part-03",
+   "sha256": "b186264a85c71d1a27e0b56bc8cb0935e69a84069ac956f9b9b5f70a21c4051e",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1171862518780185/v14nw29o7u7vr1xylc3s8v59/tasks.json.part-04",
-   "sha256": "9639d174e841e66a1542d4c13fd0d34767d4cb2ffa1d0f71fddf4c09a141b770",
+   "url": "https://muse.ai/files/1557945014064465/1943036887057401/mau84em4pa2uhnpohms1s8vq/tasks.json.part-04",
+   "sha256": "792026a9d2dbb9805820ca881432e845ab3fc6fbf38d315958c726918e650219",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1731706248412418/3itgf1ase7r9zu4jw5wtj58m/tasks.json.part-05",
-   "sha256": "7c1c28a5a15a907af2ec9e33a108346828dcc690d10d5e53293debcab9b70ab5",
+   "url": "https://muse.ai/files/1557945014064465/29693775680254922/e0lw8kq3z8ew21hh4yybxblc/tasks.json.part-05",
+   "sha256": "6c6b2323a5c554a957eb4b352e71c33ad5bb09f5c6a6c34e9d6cb22a94b068e3",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1646576666776677/0egw9pxosv6v828leuo3yau4/tasks.json.part-06",
-   "sha256": "a82fa4f46c06b5a873f7dd54b07bc7b97976622ca4899c7114b6d94713abd03c",
+   "url": "https://muse.ai/files/1557945014064465/2074677129896880/9djy0c145n9netw42kntaiqb/tasks.json.part-06",
+   "sha256": "c1b6a7148b178f93ea72a8484d397f15161b40bb29d3bf632c5a0427b20a5361",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1687268249612053/jso3noybphs9tj8xfruciz7v/tasks.json.part-07",
-   "sha256": "9272bc75282399d7dfe39cc9deda607a3edc5af2beb58af22523b66dcd86866a",
+   "url": "https://muse.ai/files/1557945014064465/29671249812569711/sxr5gk5za4zvv3o8nk7y3tyo/tasks.json.part-07",
+   "sha256": "75433a254e9e0866ffe0e66aaa29191e1ddede0df97f45164b91cfa16128855f",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1721104256267006/qqpi976n0ob8gb2puqv6maf5/tasks.json.part-08",
-   "sha256": "c03dfb4d27ed24e18adc8e1755535731f00b194c2abf2a0cad4855ff4a66eab7",
+   "url": "https://muse.ai/files/1557945014064465/1393896549388045/111p01fs0rzqjjwpzh9xbv0e/tasks.json.part-08",
+   "sha256": "cbad08ad3a1369fbfb3e656c5a9049959870d5d35f97bc009108e7550ed28d9e",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1730162022049640/grt9c90wj4u94uhseclg58ox/tasks.json.part-09",
-   "sha256": "57ed935adf95a05b8b88897f167d0a967594024f4187475160808701fa7e5509",
+   "url": "https://muse.ai/files/1557945014064465/1236020548754589/hgk8zn0zoqmiekltbsym9rq3/tasks.json.part-09",
+   "sha256": "6298c23d86c1c57f65223bfe157070f88afae4a73f70a9fe6336a4f7a4e8f251",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2919798948405984/w5t33wxh20e297p26ewms8m7/tasks.json.part-10",
-   "sha256": "98aec332535cc16f29e147a0e07db54d16efa46b59781dcb3252bed87820b4c2",
+   "url": "https://muse.ai/files/1557945014064465/1028583836464020/0ya1l72icf6hax3qocmmmkfj/tasks.json.part-10",
+   "sha256": "3a1e677e607f64bd0c3dd2ebb12afa0792ec994377f87e020b559132dc917e3b",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1881299229851946/f72z71z8cj463gcwk20q952a/tasks.json.part-11",
-   "sha256": "ddb819b5d043b384c32b573014c17c1c3a06c1abfc8ff161b55278b0f798090c",
-   "size": 9052327
+   "url": "https://muse.ai/files/1557945014064465/1205506295158362/92ha93e5aj1grwx249kv3rbe/tasks.json.part-11",
+   "sha256": "3032536211897076ea35231c39197c454da6de450546f3086fabee779048d305",
+   "size": 9978487
   }
  ],
  "agent_script": {
@@ -72,5 +72,5 @@
   "version": "v110-tsv-csv",
   "version_number": 110
  },
- "notes": "Model-205 v152: 136 oblouk segmenty, BALANC/jizni soused pred generickymi, sedy chodnik. Celek 999052327 B. Auto nedotceno."
+ "notes": "Model-206 v153: Rozmitalska 136 vychodni strana osy OSM 1018793559, adresa 49.682335555556,13.988807777778, stred herni -164803,-10318, kamera heading55. Celek 999978487 B."
 }
