@@ -1,13 +1,13 @@
 {
- "version": "model-184-pribram-v134-prazska",
- "package_url": "https://muse.ai/files/1557945014064465/1857960735469536/fzyvv8w716beyqxopo0xpbt5/tasks.json",
- "package_sha256": "f2d56d8bb43f88d97b9cf3ee89f20914d692f379efe4090c6221c8b77deaaeca",
- "sha256": "f2d56d8bb43f88d97b9cf3ee89f20914d692f379efe4090c6221c8b77deaaeca",
+ "version": "model-185-pribram-v134-prazska",
+ "package_url": "https://muse.ai/files/1557945014064465/1079420435174020/ynxuymnr8dh4bopwvv133nhj/tasks.json",
+ "package_sha256": "968c86c0b87dc2b574c4c2abd276079a50ac5b3604a55a52049fbb4a620c5cb9",
+ "sha256": "968c86c0b87dc2b574c4c2abd276079a50ac5b3604a55a52049fbb4a620c5cb9",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-184 v134 Prazska: 54,2 MB, oprava compile C4459 RoofDark z model-183, jinak stejny obsah. Auto nedotceno."
+ "notes": "Model-185 v134 Prazska: 54,2 MB, oprava compile C4459 (lokalni PrazskaRoofDark), jinak stejny obsah. Auto nedotceno."
 }
