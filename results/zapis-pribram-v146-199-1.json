@@ -1,0 +1,8 @@
+{
+  "id": "zapis-pribram-v146-199-1",
+  "type": "write_files",
+  "started_at": "2026-12-25T05:58:05+00:00",
+  "status": "blocked_or_failed",
+  "error": "Nepovolena pripona souboru: Source/HotRod/Data/Orto/ortofoto-index.tsv",
+  "finished_at": "2026-12-25T05:58:06+00:00"
+}
