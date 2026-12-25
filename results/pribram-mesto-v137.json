@@ -1,0 +1,16 @@
+{
+  "id": "pribram-mesto-v137",
+  "type": "unreal_run",
+  "started_at": "2026-12-25T04:16:15+00:00",
+  "output": {
+    "exit_code": 0,
+    "stdout": "LogStreaming: Display: AsyncLoading2 - Created: Async Loading Thread: false, Async Post Load: false, Multithreaded: false\nLogWindowsTouchpad: Display: CacheForceMaxTouchpadSensitivityMode SetMaxTouchpadSensitivity\nLogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' with subface index 0 in Game thread.\nLogSlate: Display: Took 0.000067 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K) on Game thread.\nLogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface 0 in Game thread.\nLogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface index 0 successfully added to font face map in Game thread.\nLogLiveCodingServer: Display: Registered process C:\\Users\\ERION BUILDZ\\Epic Games\\UE_5.9\\Engine\\Binaries\\Win64\\UnrealEditor.exe (PID: 30848)\nLogLiveCodingServer: Display: Loading module C:\\AI unreal a pokusy\\HotRodBridge\\project\\Binaries\\Win64\\UnrealEditor-HotRod.dll (17.091 MB)\nLogLiveCodingServer: Display: Loaded 1 module(s), 776 lazy load module(s), and 426 reserved page ranges (0.000s, 11 translation units)\nLogLiveCodingServer: Display: Live coding ready - Save changes and press Ctrl+Alt+F11 to re-compile code\n",
+    "stderr": "",
+    "artifacts": [
+      "results/artifacts/pribram-mesto-v137.png"
+    ],
+    "screenshot_exists": true
+  },
+  "status": "ok",
+  "finished_at": "2026-12-25T04:17:10+00:00"
+}
