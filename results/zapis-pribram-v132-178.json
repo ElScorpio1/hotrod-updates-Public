@@ -1,0 +1,91 @@
+{
+  "id": "zapis-pribram-v132-178",
+  "type": "write_files",
+  "started_at": "2026-12-25T02:30:02+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 361124,
+        "sha256": "1d43a253d2243ba0"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 110780,
+        "sha256": "df99121cc54e00ae"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 112388,
+        "sha256": "e93d055413a33c25"
+      },
+      {
+        "path": "Source/HotRod/HotRodMaterials.cpp",
+        "bytes": 32169,
+        "sha256": "b56d1dfc6df7c5e3"
+      },
+      {
+        "path": "Source/HotRod/HotRodMaterials.h",
+        "bytes": 2138,
+        "sha256": "ed006e0fddbe765d"
+      },
+      {
+        "path": "Source/HotRod/PribramPropsData.h",
+        "bytes": 207546,
+        "sha256": "b5c95349aac2449e"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Asphalt2K_Diff.txt",
+        "bytes": 7242116,
+        "sha256": "344e06666904ee03"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Asphalt2K_Nor.txt",
+        "bytes": 12897708,
+        "sha256": "2ae475ab9236c4e5"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Cobble_Diff.txt",
+        "bytes": 7366448,
+        "sha256": "ec4447fc6ad3368a"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Cobble_Nor.txt",
+        "bytes": 11720636,
+        "sha256": "cb27c661dd1373fc"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Grass_Diff.txt",
+        "bytes": 10192412,
+        "sha256": "b60e0b8de6475b81"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Grass_Nor.txt",
+        "bytes": 13353440,
+        "sha256": "847a1ef55e3a3400"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Plaster2K_Diff.txt",
+        "bytes": 2246936,
+        "sha256": "c8eed2a2a17b8020"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Plaster2K_Nor.txt",
+        "bytes": 6181928,
+        "sha256": "ce66a1b22c976413"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Roof_Diff.txt",
+        "bytes": 2646692,
+        "sha256": "bef43375867b576c"
+      },
+      {
+        "path": "Source/HotRod/Data/T_Roof_Nor.txt",
+        "bytes": 10211856,
+        "sha256": "94ae36ce906e68ad"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-25T02:30:02+00:00"
+}
