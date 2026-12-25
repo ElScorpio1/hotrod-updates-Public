@@ -1,0 +1,26 @@
+{
+  "id": "zapis-pribram-prazska-174",
+  "type": "write_files",
+  "started_at": "2026-12-25T01:21:29+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 337593,
+        "sha256": "2e3dc4dd9c5d0fa4"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 104827,
+        "sha256": "457ea28e5e1e7c81"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 110874,
+        "sha256": "b52aa48b35b08d6b"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-25T01:21:29+00:00"
+}
