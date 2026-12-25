@@ -1,0 +1,21 @@
+{
+  "id": "ping-pribram-v171-223",
+  "type": "ping",
+  "started_at": "2026-12-25T20:59:55+00:00",
+  "output": {
+    "agent": "hotrod-bridge",
+    "agent_version": "v110-tsv-csv",
+    "package_parts_supported": true,
+    "max_file_bytes": 1000000000,
+    "max_total_write_bytes": 4000000000,
+    "max_package_bytes": 2000000000,
+    "max_compute_input_bytes": 1000000000,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.15.2",
+    "project_dir": "C:\\AI unreal a pokusy\\HotRodBridge\\project",
+    "godot_configured": false,
+    "unreal_configured": true
+  },
+  "status": "ok",
+  "finished_at": "2026-12-25T20:59:55+00:00"
+}
