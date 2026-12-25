@@ -1,13 +1,13 @@
 {
- "version": "model-169-pribram-ulice-v128",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-169/tasks.json",
- "package_sha256": "d821d2c70faa36a841882b29eef9aadb89dc666eb1adbcfe3edde1116e7b6913",
- "sha256": "d821d2c70faa36a841882b29eef9aadb89dc666eb1adbcfe3edde1116e7b6913",
+ "version": "model-170-pribram-ulice-v128",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-170/tasks.json",
+ "package_sha256": "1399922ca1d276f2d448d7881816a3d19e2cbc9febd24bc04a10e52beeca207a",
+ "sha256": "1399922ca1d276f2d448d7881816a3d19e2cbc9febd24bc04a10e52beeca207a",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-149/agent.py",
   "sha256": "02bd5caa3d02d0163c650bb979496627415ec0c5c84a88e39ffd5b04ab9a91bd",
   "version": "v103-lnk1104-retry",
   "version_number": 103
  },
- "notes": "Jan 25.12.2026: auto nechat, nejdriv ulice a spravny tvar, domy az potom, delat na Janove PC pres agenta. Tvar ulic cele Pribrami 100 cm/m z OSM polygonu, volna jizda a okruh v Pribrami, razitko v128. Auto nedotceno."
+ "notes": "Jan 25.12.2026: zapis 169 selhal, PribramUliceData.h pres limit 2 MB. Data ulic rozdelena na 4 casti po ~0.75 MB, posilaji se postupne v 5 zapisovych ukolech pod 2 MB. Ulice Pribrami 100 cm/m, auto nedotceno, domy az po ulicich."
 }
