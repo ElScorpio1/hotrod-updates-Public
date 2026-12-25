@@ -1,13 +1,13 @@
 {
- "version": "model-186-pribram-v135-prazska",
- "package_url": "https://muse.ai/files/1557945014064465/1196889009517378/q4fub95x1wly3df1pfjvvxfd/tasks.json",
- "package_sha256": "87dcdb0aa56a982264422b1887dbb22893723a9b39a70c4b5c1b96586a6c9d84",
- "sha256": "87dcdb0aa56a982264422b1887dbb22893723a9b39a70c4b5c1b96586a6c9d84",
+ "version": "model-187-pribram-v136-prazska",
+ "package_url": "https://muse.ai/files/1557945014064465/1035849986250146/tn0og1k6r0msoz56b7agq5t5/tasks.json",
+ "package_sha256": "066e17312ce05f71171c941dd8890c52d753dd8ecb5db0b3ded3bd35b0108510",
+ "sha256": "066e17312ce05f71171c941dd8890c52d753dd8ecb5db0b3ded3bd35b0108510",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-186 v135 Prazska dum od domu: 54,2 MB. Slunce na prave fasady (yaw +35), vypln na leve, slunce 3.4, modra obloha, klidnejsi kostky, cedule/text Paper (ne kov/sklo heuristika), svetlejsi sklo. Auto nedotceno."
+ "notes": "Model-187 v136 Prazska dum od domu: tasks.json 97956619 B = 98,0 MB (tesne pod 100). Obsah: Diff textury 5 sad, normal mapy PaintedPlaster/Bricks zapojene MP_Normal, ortofoto q90, emissive podlaha 1.6, slunce zpet na prave fasady. Auto nedotceno."
 }
