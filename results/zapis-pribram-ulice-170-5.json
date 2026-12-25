@@ -1,0 +1,16 @@
+{
+  "id": "zapis-pribram-ulice-170-5",
+  "type": "write_files",
+  "started_at": "2026-12-25T00:29:34+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/PribramUliceData4.h",
+        "bytes": 744423,
+        "sha256": "c3601bc6a9b35d71"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-25T00:29:34+00:00"
+}
