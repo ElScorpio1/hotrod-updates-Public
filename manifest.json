@@ -1,13 +1,13 @@
 {
- "version": "model-197-pribram-v144-rozmitalska136-cela-prazska-hd",
- "package_url": "https://muse.ai/files/1557945014064465/1681977133621761/5krpwdul0i7d8ww9z7xbqkg2/tasks.json",
- "package_sha256": "8c93588821d6fcda9028b18fa426d68180cda99b2cd8c9365237325dd549280a",
- "sha256": "8c93588821d6fcda9028b18fa426d68180cda99b2cd8c9365237325dd549280a",
+ "version": "model-198-pribram-v145-rozmitalska136-zluty-dum-hd",
+ "package_url": "https://muse.ai/files/1557945014064465/1952180212829934/o9bviv7lzre1uuapolaf9dfg/tasks.json",
+ "package_sha256": "4fd21a7b13c46764fe372c2d50f45505ee62cc17386b1168a16f1416f2ee0f61",
+ "sha256": "4fd21a7b13c46764fe372c2d50f45505ee62cc17386b1168a16f1416f2ee0f61",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v107/agent.py",
   "sha256": "181bed7a9b35bd5bd118d87a43e0ae2f9ba4d262ec56dda10a405258c7a54569",
   "version": "v107-limit-1gb",
   "version_number": 107
  },
- "notes": "Model-197 v144 HD: kamera Rozmitalska 136 pred dum OSM 99568278, oprava prebijeni kamer Prazske (zacatek/stred/konec/zpet/shora), cela Prazska 293m, 301 ulic. tasks.json 98226070 B = 98,2 MB. Auto nedotceno. Agent v107-limit-1gb: MAX_FILE_BYTES 1 GiB (1073741824 B), balicek 2 GiB streamovane, zapis 4 GiB; balicek Pribrami beze zmeny."
+ "notes": "Model-198 v145 HD: Rozmitalska 136 zluty dvoupodlazni dum vlastni geometrie (niky, hnedy pas, sokl, plot, lososovy soused), kamera z pohledu 49.68230,13.98860; oprava kamer cele Prazske na osu. tasks.json 98230400 B = 98,2 MB. Auto nedotceno."
 }
