@@ -1,13 +1,13 @@
 {
- "version": "model-190-pribram-v137-prazska",
- "package_url": "https://muse.ai/files/1557945014064465/1045168805323129/c5kpr2by9tqjy5cuniuzwz0m/tasks.json",
- "package_sha256": "5e13f6075bf591009736fc3dc4173d0be9c9123699f8777922fc742f40326612",
- "sha256": "5e13f6075bf591009736fc3dc4173d0be9c9123699f8777922fc742f40326612",
+ "version": "model-191-pribram-v138-prazska",
+ "package_url": "https://muse.ai/files/1557945014064465/1150734661213376/dgvzxm8a3pcs04vtc8fq8j2l/tasks.json",
+ "package_sha256": "eb75ac09d2d349d806a7360777223662d7e497dbeb6a73138a43c9a37bd1c2d5",
+ "sha256": "eb75ac09d2d349d806a7360777223662d7e497dbeb6a73138a43c9a37bd1c2d5",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-190 v137 Prazska: tasks.json 97957668 B = 98,0 MB. Oprava compile 189 (ShA/ShB prepis). Auto nedotceno."
+ "notes": "Model-191 v138 Prazska dum od domu: tasks.json 97957808 B = 98,0 MB. Stin svetlejsi/uzsi, tlumene zbozi, hvezda mezi okny, vejir kontrast, spawn bliz R1. Auto nedotceno."
 }
