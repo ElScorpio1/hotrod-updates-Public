@@ -1,13 +1,13 @@
 {
- "version": "model-196-pribram-v143-cela-prazska-301-ulic-hd",
- "package_url": "https://muse.ai/files/1557945014064465/1159801116855775/6xqrwi830opwsv8543qd58cb/tasks.json",
- "package_sha256": "2045aa1b2fb7ac69e773a94b8b1919eb8ae22b3c5bcd6df735b8c2be31fcf1d3",
- "sha256": "2045aa1b2fb7ac69e773a94b8b1919eb8ae22b3c5bcd6df735b8c2be31fcf1d3",
+ "version": "model-197-pribram-v144-rozmitalska136-cela-prazska-hd",
+ "package_url": "https://muse.ai/files/1557945014064465/1681977133621761/5krpwdul0i7d8ww9z7xbqkg2/tasks.json",
+ "package_sha256": "8c93588821d6fcda9028b18fa426d68180cda99b2cd8c9365237325dd549280a",
+ "sha256": "8c93588821d6fcda9028b18fa426d68180cda99b2cd8c9365237325dd549280a",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-196 v143 HD oprava compile v142 (komentar spolkl carku): cela Prazska 293m, screenshoty zacatek/stred/konec/zpet/shora bez HUD, 301/301 ulic, Rozmitalska. tasks.json 98225150 B = 98,2 MB. Auto nedotceno."
+ "notes": "Model-197 v144 HD: kamera Rozmitalska 136 pred dum OSM 99568278, oprava prebijeni kamer Prazske (zacatek/stred/konec/zpet/shora), cela Prazska 293m, 301 ulic. tasks.json 98226070 B = 98,2 MB. Auto nedotceno."
 }
