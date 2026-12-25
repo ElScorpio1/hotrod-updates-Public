@@ -1,0 +1,26 @@
+{
+  "id": "zapis-pribram-v131-177",
+  "type": "write_files",
+  "started_at": "2026-12-25T02:08:42+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 340853,
+        "sha256": "30f64f7abf5c89b6"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 105082,
+        "sha256": "161d411519da737f"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 110874,
+        "sha256": "2ea1ada60509bd93"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-25T02:08:42+00:00"
+}
