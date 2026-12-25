@@ -1,7 +1,7 @@
 {
- "version": "model-174-pribram-prazska-v129",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-174/tasks.json",
- "package_sha256": "dc97b60ab28198afe841e17052c834615320c0d102d8e379d7b7eac9b9fec5dc",
- "sha256": "dc97b60ab28198afe841e17052c834615320c0d102d8e379d7b7eac9b9fec5dc",
- "notes": "Jan: agent stoji, dalsi prace Pribram ulice/hra, auto nech. Profil Prazske v129 podle fotky: vejir kostek, chodniky velke svetle dlazdice, obrubnikovy pas, zelene pasy pryc, kose/sloupky, ostrejsi slunce/stin. Screenshoty Prazska/Milinska/Riegrova/krizovatka/mesto/prujezd. HotRodCarPawn.cpp neni v balicku."
+ "version": "model-175-pribram-prazska-v129b",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-175/tasks.json",
+ "package_sha256": "01e7b93ed813b7c2a4ff66d4a911014f1cbc01fd06111f8d07cf7e7833b69cbf",
+ "sha256": "01e7b93ed813b7c2a4ff66d4a911014f1cbc01fd06111f8d07cf7e7833b69cbf",
+ "notes": "Oprava model-174: chybejici depends_on, agent pustil zapis/compile/run paralelne a screenshot mel razitko v128 (stary build). Ted retez ping->zapis->compile->screenshoty postupne, nove nazvy v129b. Kod stejny jako 174, auto nedotceno."
 }
