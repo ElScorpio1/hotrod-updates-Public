@@ -1,13 +1,13 @@
 {
- "version": "model-189-pribram-v137-prazska",
- "package_url": "https://muse.ai/files/1557945014064465/1184799537743204/lajbf5e4hhzrioocslsb98fe/tasks.json",
- "package_sha256": "85e800e45737fc39be51d68c2224ab08886673b2768cb722bf8ab71d54d4825c",
- "sha256": "85e800e45737fc39be51d68c2224ab08886673b2768cb722bf8ab71d54d4825c",
+ "version": "model-190-pribram-v137-prazska",
+ "package_url": "https://muse.ai/files/1557945014064465/1045168805323129/c5kpr2by9tqjy5cuniuzwz0m/tasks.json",
+ "package_sha256": "5e13f6075bf591009736fc3dc4173d0be9c9123699f8777922fc742f40326612",
+ "sha256": "5e13f6075bf591009736fc3dc4173d0be9c9123699f8777922fc742f40326612",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-189 v137 Prazska: tasks.json 97957672 B = 98,0 MB. Oprava compile 188 (Axis pole, SA/SB stineni). Unlit+ShadeFactor, stin pas. Auto nedotceno."
+ "notes": "Model-190 v137 Prazska: tasks.json 97957668 B = 98,0 MB. Oprava compile 189 (ShA/ShB prepis). Auto nedotceno."
 }
