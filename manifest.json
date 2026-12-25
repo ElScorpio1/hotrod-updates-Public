@@ -1,7 +1,13 @@
 {
- "version": "model-177-pribram-v131",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-177/tasks.json",
- "package_sha256": "2146af86a8d15f7f2d43b69e9b7657a049d0026ce1b9eaa01f3f52068a33686c",
- "sha256": "2146af86a8d15f7f2d43b69e9b7657a049d0026ce1b9eaa01f3f52068a33686c",
- "notes": "Po v130: vejir Prazske silnejsi oblouk + tmavsi kostky/spary, Riegrova spawn na bode Panoramax fotky (6729,31518) yaw 26.3, prujezd mezibod osy (3507,-10353) 20 km/h, Milinska dlazdena plocha misto zelenych pasu. Auto nedotceno, depends_on retez, screenshoty v131 vc. krizovatka/mesto."
+ "version": "model-178-pribram-v132",
+ "package_url": "https://muse.ai/files/1557945014064465/1149725538061501/t7gp3dufbnt3hd59p2zig91l/tasks.json",
+ "package_sha256": "f1ba4f98ff82e36eacfe9c6e151a84cd5cd097e7bff9d4079ccb2596f5ee03b0",
+ "sha256": "f1ba4f98ff82e36eacfe9c6e151a84cd5cd097e7bff9d4079ccb2596f5ee03b0",
+ "agent_script": {
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
+  "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
+  "version": "v106-jeden-balicek",
+  "version_number": 106
+ },
+ "notes": "Jan 25.12.2026: jeden balicek 50-100 MB, nedelit, opravit co nejvic chyb. Model-178 v132: 84,9 MB jeden tasks.json (2K CC0 textury asfalt/kostky/trava/strechy/omitka, props z OSM, patche E1-E15+G1-G8). Auto nedotceno."
 }
