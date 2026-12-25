@@ -1,0 +1,8 @@
+{
+  "id": "zapis-pribram-ulice-169",
+  "type": "write_files",
+  "started_at": "2026-12-25T00:19:21+00:00",
+  "status": "blocked_or_failed",
+  "error": "Soubor je prilis velky (max 2 MB): Source/HotRod/PribramUliceData.h",
+  "finished_at": "2026-12-25T00:19:21+00:00"
+}
