@@ -1,5 +1,5 @@
 {
- "version": "model-199-pribram-v146-dilene",
+ "version": "model-199-pribram-v146-dilene-v110",
  "package_url": "https://muse.ai/files/1557945014064465/1952180212829934/o9bviv7lzre1uuapolaf9dfg/tasks.json",
  "package_sha256": "f52fcf70d17266cbfe1da9bccdf98a465343a8982bfe9667471d944e1c8070f7",
  "sha256": "f52fcf70d17266cbfe1da9bccdf98a465343a8982bfe9667471d944e1c8070f7",
@@ -67,10 +67,10 @@
   }
  ],
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v109/agent.py",
-  "sha256": "436e919a8aa11e722f37da8c331517bc3933160ac95dac88fd63e8b269d33a9a",
-  "version": "v109-package-parts",
-  "version_number": 109
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v110/agent.py",
+  "sha256": "979f6f1df92a6fb4aba6d1906c57ebead538a7e37576963c2592ecb9a80afd7f",
+  "version": "v110-tsv-csv",
+  "version_number": 110
  },
- "notes": "Model-199 v146 dilene doruceni Jan povolil 25.12. 12 casti po 90 MB, celek 999979795 B sha256 overi agent v109. package_url je dosavadni model-198 jen pro prechod v108->v109. Auto nedotceno."
+ "notes": "Model-199 v146 dilene doruceni Jan povolil 25.12. 12 casti po 90 MB, celek 999979795 B sha256 overi agent v109. package_url je dosavadni model-198 jen pro prechod v108->v109. Auto nedotceno. Oprava: zapis-1 selhal na .tsv (nepovolena pripona), agent v110 povoluje .tsv/.csv, po restartu znovu zpracuje nedokoncene ukoly z inbox."
 }
