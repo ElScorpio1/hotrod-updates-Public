@@ -1,0 +1,911 @@
+{
+  "id": "zapis-pribram-v173-223-1",
+  "type": "write_files",
+  "started_at": "2026-12-25T22:25:51+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodEnvironment.cpp",
+        "bytes": 506208,
+        "sha256": "11e49f91178ae2a8"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 120953,
+        "sha256": "094912cfca7f3260"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 112894,
+        "sha256": "5b0695994585058e"
+      },
+      {
+        "path": "Source/HotRod/HotRodMaterials.cpp",
+        "bytes": 41852,
+        "sha256": "b4fe28342ef549b9"
+      },
+      {
+        "path": "Source/HotRod/HotRodMaterials.h",
+        "bytes": 2768,
+        "sha256": "fc5693f08f67ef18"
+      },
+      {
+        "path": "Source/HotRod/PribramDomyData.h",
+        "bytes": 225713,
+        "sha256": "74b077e17d5f50b9"
+      },
+      {
+        "path": "Source/HotRod/PribramPropsData.h",
+        "bytes": 207546,
+        "sha256": "b5c95349aac2449e"
+      },
+      {
+        "path": "Source/HotRod/Data/Ruian/cisla.tsv",
+        "bytes": 9306,
+        "sha256": "71187adb504dad85"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/balanc-81.txt",
+        "bytes": 354284,
+        "sha256": "f1ea182ed09ef93c"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1438.txt",
+        "bytes": 60208,
+        "sha256": "cb055d3f2aa9c6d5"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1506.txt",
+        "bytes": 213248,
+        "sha256": "263b9d79f2d26311"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1509.txt",
+        "bytes": 134132,
+        "sha256": "932257ce7e8ee6d4"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1515.txt",
+        "bytes": 190840,
+        "sha256": "7f78191534618faa"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1516.txt",
+        "bytes": 212152,
+        "sha256": "a3f48cfd5ac5f32b"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1517.txt",
+        "bytes": 187156,
+        "sha256": "3e2b2ded9ba6b2d2"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1518.txt",
+        "bytes": 217292,
+        "sha256": "e03b4b60c3a7698b"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1520.txt",
+        "bytes": 219544,
+        "sha256": "2dea5db7842d28e1"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1527.txt",
+        "bytes": 51660,
+        "sha256": "44fcff164c22e662"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1534.txt",
+        "bytes": 58416,
+        "sha256": "1bc91cb24a33346a"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1535.txt",
+        "bytes": 59260,
+        "sha256": "3a5317b17ebbfbda"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1536.txt",
+        "bytes": 61044,
+        "sha256": "57e8aace13f8a9b1"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1587.txt",
+        "bytes": 50348,
+        "sha256": "96961262e7f6839a"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-159.txt",
+        "bytes": 49404,
+        "sha256": "9a5cbe7c8d5f79a8"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1595.txt",
+        "bytes": 58096,
+        "sha256": "113207e8b8fe4e92"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-160.txt",
+        "bytes": 50972,
+        "sha256": "ab6aead271e5f232"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1609.txt",
+        "bytes": 55304,
+        "sha256": "d034856bf7ba5902"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1637.txt",
+        "bytes": 50904,
+        "sha256": "36d275ba540c34df"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1651.txt",
+        "bytes": 58844,
+        "sha256": "49a3a2e564cb60d0"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1659.txt",
+        "bytes": 54684,
+        "sha256": "ca64873470a165b0"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1672.txt",
+        "bytes": 60200,
+        "sha256": "a21ee4520f1c3013"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1673.txt",
+        "bytes": 59268,
+        "sha256": "b843f3c54c03e0b5"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1680.txt",
+        "bytes": 60136,
+        "sha256": "d96fab65753aaef1"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1694.txt",
+        "bytes": 51680,
+        "sha256": "94ab8ae2be439ece"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1699.txt",
+        "bytes": 54828,
+        "sha256": "277b13bd83ddf7a4"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1702.txt",
+        "bytes": 51108,
+        "sha256": "b5406db21c70299b"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1706.txt",
+        "bytes": 73056,
+        "sha256": "eb2ddd3a304cba35"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1711.txt",
+        "bytes": 51680,
+        "sha256": "16c27cfe318fe6ce"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1713.txt",
+        "bytes": 51280,
+        "sha256": "a36614c8d25251ec"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1718.txt",
+        "bytes": 48452,
+        "sha256": "389116f245dd59f7"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1719.txt",
+        "bytes": 106916,
+        "sha256": "2a00fb9852c470ae"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1723.txt",
+        "bytes": 75188,
+        "sha256": "a3e18bc48d5a093c"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1724.txt",
+        "bytes": 51764,
+        "sha256": "6e6f50d423785abc"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1745.txt",
+        "bytes": 51220,
+        "sha256": "b05085d22efc81b7"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1746.txt",
+        "bytes": 56072,
+        "sha256": "cb47c6cf88fafac0"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1751.txt",
+        "bytes": 58788,
+        "sha256": "369ec7179cc54428"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1755.txt",
+        "bytes": 49616,
+        "sha256": "95ba283d27c1ed4d"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1768.txt",
+        "bytes": 55964,
+        "sha256": "a25917256ec2a288"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1773.txt",
+        "bytes": 60204,
+        "sha256": "34610c4c9a8a3ece"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1779.txt",
+        "bytes": 51820,
+        "sha256": "966ad8ada2ed32d2"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1794.txt",
+        "bytes": 69304,
+        "sha256": "317cc6b0b818c05e"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1796.txt",
+        "bytes": 52468,
+        "sha256": "eb278f3da3285cfe"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1797.txt",
+        "bytes": 58000,
+        "sha256": "4aed2b7820fe9f4f"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1799.txt",
+        "bytes": 51884,
+        "sha256": "bc95ba2ad845df05"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1802.txt",
+        "bytes": 51420,
+        "sha256": "b760066146b14ed7"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1810.txt",
+        "bytes": 52408,
+        "sha256": "c66943e34962008e"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1817.txt",
+        "bytes": 52424,
+        "sha256": "af6fda1286306e18"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1818.txt",
+        "bytes": 54468,
+        "sha256": "5915c99d6b3ddcbc"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1820.txt",
+        "bytes": 51516,
+        "sha256": "e9fee8b3a90d3112"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1823.txt",
+        "bytes": 51384,
+        "sha256": "fb86ec81cb3d6726"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1825.txt",
+        "bytes": 55648,
+        "sha256": "c362eb47663d3fe2"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1829.txt",
+        "bytes": 52736,
+        "sha256": "87a8bbbcf4e2aae2"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1835.txt",
+        "bytes": 51844,
+        "sha256": "068af4fbfb875c80"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1837.txt",
+        "bytes": 51892,
+        "sha256": "583364f00db80a44"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1842.txt",
+        "bytes": 51644,
+        "sha256": "8391faafe391c941"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1865.txt",
+        "bytes": 51692,
+        "sha256": "d262829902f0ba62"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1870.txt",
+        "bytes": 52432,
+        "sha256": "2437a5ddda6657d3"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1884.txt",
+        "bytes": 52116,
+        "sha256": "8489fa4506722f23"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1890.txt",
+        "bytes": 52276,
+        "sha256": "09458e4690b80ac6"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1897.txt",
+        "bytes": 51540,
+        "sha256": "3473893899de4174"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1898.txt",
+        "bytes": 51360,
+        "sha256": "20a5c5bab1d17351"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1901.txt",
+        "bytes": 51200,
+        "sha256": "8652b6021005be7a"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1903.txt",
+        "bytes": 51708,
+        "sha256": "5b3e9f6a8659646d"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1905.txt",
+        "bytes": 51064,
+        "sha256": "8a6b65c13c58a572"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1926.txt",
+        "bytes": 55976,
+        "sha256": "6230c9265d32612b"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1929.txt",
+        "bytes": 55224,
+        "sha256": "d12a4070b9618fe0"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1935.txt",
+        "bytes": 51648,
+        "sha256": "9a6b9cfb08dd1754"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1940.txt",
+        "bytes": 51784,
+        "sha256": "846721bed85aa3f9"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1953.txt",
+        "bytes": 57564,
+        "sha256": "51e78ef6c5a300e8"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1985.txt",
+        "bytes": 186304,
+        "sha256": "c8598d4a728537e7"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1991.txt",
+        "bytes": 77120,
+        "sha256": "88cc743f9931d437"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-1993.txt",
+        "bytes": 53400,
+        "sha256": "8b62a466f1c98af1"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2012.txt",
+        "bytes": 58840,
+        "sha256": "348cccef67b82b43"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2034.txt",
+        "bytes": 81480,
+        "sha256": "76094371d52aef12"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2065.txt",
+        "bytes": 80768,
+        "sha256": "d906cdcbe42a38bf"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2075.txt",
+        "bytes": 184956,
+        "sha256": "c763a3a62ab51318"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2119.txt",
+        "bytes": 51996,
+        "sha256": "31181157a3d610f8"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2120.txt",
+        "bytes": 52056,
+        "sha256": "0eaa4b88bb6c3f98"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2146.txt",
+        "bytes": 51468,
+        "sha256": "c3bcc7c3fa2cfd30"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2172.txt",
+        "bytes": 56668,
+        "sha256": "3b02cde268d15d12"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2174.txt",
+        "bytes": 52352,
+        "sha256": "d755be21c4d15845"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2175.txt",
+        "bytes": 51788,
+        "sha256": "b772db814867b1b7"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2176.txt",
+        "bytes": 51852,
+        "sha256": "ed1c5eb918938505"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2180.txt",
+        "bytes": 51764,
+        "sha256": "871174773e8d4a3f"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2183.txt",
+        "bytes": 49396,
+        "sha256": "d5b7f0f7898b7490"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2185.txt",
+        "bytes": 51672,
+        "sha256": "0a4ddadbf1fe6a04"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2186.txt",
+        "bytes": 52416,
+        "sha256": "1a52576d8df1ed2b"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2188.txt",
+        "bytes": 145108,
+        "sha256": "f98fd5430965b98c"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2189.txt",
+        "bytes": 53300,
+        "sha256": "bb8891746a12dcba"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2190.txt",
+        "bytes": 50592,
+        "sha256": "dc21dc3340198f3a"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2193.txt",
+        "bytes": 60156,
+        "sha256": "d50c672e88455475"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2194.txt",
+        "bytes": 51300,
+        "sha256": "f74ab1f0220b85a9"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2197.txt",
+        "bytes": 56100,
+        "sha256": "713b2a399e586b4f"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2198.txt",
+        "bytes": 51436,
+        "sha256": "365428e0b419f0ab"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2199.txt",
+        "bytes": 55960,
+        "sha256": "5220bdbdc4eb255e"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2203.txt",
+        "bytes": 50964,
+        "sha256": "a621da50bfde6c2b"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2205.txt",
+        "bytes": 49848,
+        "sha256": "f14d7ad8c45dd575"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2211.txt",
+        "bytes": 50704,
+        "sha256": "9e84436228272686"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2213.txt",
+        "bytes": 50148,
+        "sha256": "639cabe98ebe6672"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2214.txt",
+        "bytes": 48908,
+        "sha256": "606cd22a4c1d1b35"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2215.txt",
+        "bytes": 50536,
+        "sha256": "8d52d445014639d7"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2218.txt",
+        "bytes": 51084,
+        "sha256": "a54282ce943d0288"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2221.txt",
+        "bytes": 51380,
+        "sha256": "11b67ec81f78bbfc"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2222.txt",
+        "bytes": 52492,
+        "sha256": "2b3d7c710ffd9d6e"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2223.txt",
+        "bytes": 52100,
+        "sha256": "4e659564c5a62c20"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2225.txt",
+        "bytes": 51524,
+        "sha256": "ad2d15df7937edfd"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2226.txt",
+        "bytes": 51912,
+        "sha256": "d4fdf71cf2474363"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2228.txt",
+        "bytes": 49476,
+        "sha256": "59c58381f171fdf7"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2229.txt",
+        "bytes": 60984,
+        "sha256": "558382269dd93195"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2232.txt",
+        "bytes": 93920,
+        "sha256": "6d00c7711fe5b070"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2233.txt",
+        "bytes": 55516,
+        "sha256": "7c7e7dea5d38ba38"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2235.txt",
+        "bytes": 59424,
+        "sha256": "2965776225770cc0"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2239.txt",
+        "bytes": 51396,
+        "sha256": "18e50a3e666cebcd"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2241.txt",
+        "bytes": 47132,
+        "sha256": "855c6ff11cc46a8f"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2242.txt",
+        "bytes": 52328,
+        "sha256": "b73ae6b625480e68"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2243.txt",
+        "bytes": 51668,
+        "sha256": "f282e7b1235f264c"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2245.txt",
+        "bytes": 51796,
+        "sha256": "612aaa299f87c68d"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2247.txt",
+        "bytes": 56260,
+        "sha256": "4199ad14d4657981"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2250.txt",
+        "bytes": 48600,
+        "sha256": "1e860e12898277f9"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2252.txt",
+        "bytes": 52784,
+        "sha256": "815a50a40cd89e97"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2254.txt",
+        "bytes": 51612,
+        "sha256": "ad95987ae7be2c95"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2255.txt",
+        "bytes": 50732,
+        "sha256": "d4be8de12dde2b42"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2259.txt",
+        "bytes": 53036,
+        "sha256": "a8b4c745af2e5ecd"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2260.txt",
+        "bytes": 143220,
+        "sha256": "4c43fb97c6abb64b"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2261.txt",
+        "bytes": 51768,
+        "sha256": "522d2216d38bf6eb"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2265.txt",
+        "bytes": 52756,
+        "sha256": "b546c10eb6f436f5"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2267.txt",
+        "bytes": 49416,
+        "sha256": "19b338dea4dbe45a"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2268.txt",
+        "bytes": 49464,
+        "sha256": "6b10ef180c5e7b88"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2270.txt",
+        "bytes": 52656,
+        "sha256": "8eb5c2d412651b2a"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2274.txt",
+        "bytes": 48560,
+        "sha256": "c73967bdb51c2bf4"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2278.txt",
+        "bytes": 50880,
+        "sha256": "f2f2246947e83572"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2279.txt",
+        "bytes": 61176,
+        "sha256": "f5bfa1eea459b7cf"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2280.txt",
+        "bytes": 65508,
+        "sha256": "d8f32f8230f38da4"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2282.txt",
+        "bytes": 58008,
+        "sha256": "4bb599c1a8cf8bd7"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2283.txt",
+        "bytes": 51016,
+        "sha256": "c0863eb5f2deba3b"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2284.txt",
+        "bytes": 51152,
+        "sha256": "42e9ffd1326680fb"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2285.txt",
+        "bytes": 48280,
+        "sha256": "dcab8f9ae857b7c3"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2286.txt",
+        "bytes": 93192,
+        "sha256": "ff76d4376cbd1d86"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2293.txt",
+        "bytes": 51004,
+        "sha256": "321346796e89cbff"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2294.txt",
+        "bytes": 50356,
+        "sha256": "6daa677c0569134b"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2295.txt",
+        "bytes": 51780,
+        "sha256": "0920d68a9d5062bd"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2297.txt",
+        "bytes": 50988,
+        "sha256": "b05adb7a52efc487"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2299.txt",
+        "bytes": 54212,
+        "sha256": "06faac807335c10e"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2300.txt",
+        "bytes": 51248,
+        "sha256": "5e324157526b9f46"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2301.txt",
+        "bytes": 51396,
+        "sha256": "c73c2e846effbfb9"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2302.txt",
+        "bytes": 140432,
+        "sha256": "d6d37c82753bd8b0"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2303.txt",
+        "bytes": 51628,
+        "sha256": "0440e24d3fc3ba0e"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2304.txt",
+        "bytes": 55152,
+        "sha256": "5790a4cf3246a254"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2305.txt",
+        "bytes": 54364,
+        "sha256": "643c41f5985943f3"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2307.txt",
+        "bytes": 51368,
+        "sha256": "5691b66c93f11cd4"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2308.txt",
+        "bytes": 51104,
+        "sha256": "9948b7a307782838"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2309.txt",
+        "bytes": 50908,
+        "sha256": "d0b6a44437d428b1"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2312.txt",
+        "bytes": 52852,
+        "sha256": "6710af208aafdffd"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2316.txt",
+        "bytes": 57736,
+        "sha256": "c00ab3142d80c1fb"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2318.txt",
+        "bytes": 52280,
+        "sha256": "adf518b21ddeea82"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2319.txt",
+        "bytes": 49404,
+        "sha256": "c5cca0239bb358b9"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2323.txt",
+        "bytes": 50596,
+        "sha256": "a0f1fe290db83dc0"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2328.txt",
+        "bytes": 60384,
+        "sha256": "3ce40739b7e8e620"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2329.txt",
+        "bytes": 52008,
+        "sha256": "7b5eb449376dbad6"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2335.txt",
+        "bytes": 49520,
+        "sha256": "43f05a4acf90d823"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2337.txt",
+        "bytes": 50480,
+        "sha256": "cee8767d26169c33"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2344.txt",
+        "bytes": 52024,
+        "sha256": "b3f8c65fb459fd62"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2351.txt",
+        "bytes": 50948,
+        "sha256": "b8b574c888bfd7d9"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2358.txt",
+        "bytes": 62968,
+        "sha256": "b1e700c401a557e6"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2360.txt",
+        "bytes": 57484,
+        "sha256": "1106380180f64a1a"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2361.txt",
+        "bytes": 60448,
+        "sha256": "84aa3859d1617776"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2365.txt",
+        "bytes": 75996,
+        "sha256": "46ea09af485fd920"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2369.txt",
+        "bytes": 48508,
+        "sha256": "06f18c43534f64a4"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2371.txt",
+        "bytes": 51908,
+        "sha256": "d53225ab0ecd8973"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2375.txt",
+        "bytes": 50708,
+        "sha256": "2530aa640cbe03bc"
+      },
+      {
+        "path": "Source/HotRod/Data/Fasady2D/fasada-2379.txt",
+        "bytes": 57192,
+        "sha256": "107190ac5d7fc01c"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-25T22:25:52+00:00"
+}
