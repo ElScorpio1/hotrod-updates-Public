@@ -1,13 +1,13 @@
 {
- "version": "model-183-pribram-v134-prazska",
- "package_url": "https://muse.ai/files/1557945014064465/1515403137359338/fwathtkt1s8meoda8c8cmngu/tasks.json",
- "package_sha256": "7485b855ebf3442c6dc9f64ae96111f7e96e281c4971d2e8ffcef3dfa8e9c20d",
- "sha256": "7485b855ebf3442c6dc9f64ae96111f7e96e281c4971d2e8ffcef3dfa8e9c20d",
+ "version": "model-184-pribram-v134-prazska",
+ "package_url": "https://muse.ai/files/1557945014064465/1857960735469536/fzyvv8w716beyqxopo0xpbt5/tasks.json",
+ "package_sha256": "f2d56d8bb43f88d97b9cf3ee89f20914d692f379efe4090c6221c8b77deaaeca",
+ "sha256": "f2d56d8bb43f88d97b9cf3ee89f20914d692f379efe4090c6221c8b77deaaeca",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-183 v134 Prazska dum od domu podle mustru: 54,2 MB. Svetlo poledne/modra obloha, vejir kostek, chodniky bez cerne linky, fasady R1 kremovy hvezda ODEYY/SPODNI PRADLO, R2 ruzovy, R3 sv.zluty, R4 bily, L1 zluty RIEKER, L2 LITEX/FOTOLAB, okna 105x165, vylohy, strechy/dormery, stozarove lampy smazany, kose u obrubniku. Auto nedotceno, HotRodCarPawn.cpp v balicku neni."
+ "notes": "Model-184 v134 Prazska: 54,2 MB, oprava compile C4459 RoofDark z model-183, jinak stejny obsah. Auto nedotceno."
 }
