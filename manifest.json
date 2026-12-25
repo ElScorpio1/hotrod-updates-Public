@@ -1,13 +1,13 @@
 {
- "version": "model-194-pribram-v141-vsechny-ulice",
- "package_url": "https://muse.ai/files/1557945014064465/29579837948376316/ef1anf2xdeogq4vaomcs346q/tasks.json",
- "package_sha256": "a35b9011ac54a72e613cf673fb394017f3f426d6865d0de28aeee7e4f876c8fe",
- "sha256": "a35b9011ac54a72e613cf673fb394017f3f426d6865d0de28aeee7e4f876c8fe",
+ "version": "model-195-pribram-v142-cela-prazska-301-ulic-hd",
+ "package_url": "https://muse.ai/files/1557945014064465/1411450897595897/kjwxp00f9my0l7l36jck9ic6/tasks.json",
+ "package_sha256": "d2784d77abefdfda52088b85c0f714e35da3037b6447dc4b3906a7ea92211bbc",
+ "sha256": "d2784d77abefdfda52088b85c0f714e35da3037b6447dc4b3906a7ea92211bbc",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-194 v141 vsechny ulice dum od domu (5143 domu, 295 ulic, OSM; barvy neoverene, Panoramax kandidati 267/10547) + Prazska/Rozmitalska/Jinecka/Plzenska screenshoty. tasks.json 98212942 B = 98,2 MB. Auto nedotceno."
+ "notes": "Model-195 v142 HD: cela Prazska 293m dum od domu (zapad16+vychod22, log), screenshoty zacatek/stred/konec/zpet/shora bez HUD, 301/301 ulic (Modrinova proposed doplnena), Rozmitalska/Jinecka/Plzenska. tasks.json 98225150 B = 98,2 MB. Auto nedotceno."
 }
