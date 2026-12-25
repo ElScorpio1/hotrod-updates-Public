@@ -1,7 +1,7 @@
 {
- "version": "model-176-pribram-v130",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-176/tasks.json",
- "package_sha256": "b9d8461604e6e22f8750ff3f6e5ab47ee18a31671d7a7cf5c1da28c2096559be",
- "sha256": "b9d8461604e6e22f8750ff3f6e5ab47ee18a31671d7a7cf5c1da28c2096559be",
- "notes": "Navazujici po v129b: kostky bez sachovnice, Milinska smer jako fotka + stredova cara/parkovaci pruhy, Riegrova spawn mimo teren, prujezd waypoint na ose Prazske. Auto nedotceno, depends_on retez."
+ "version": "model-177-pribram-v131",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-177/tasks.json",
+ "package_sha256": "2146af86a8d15f7f2d43b69e9b7657a049d0026ce1b9eaa01f3f52068a33686c",
+ "sha256": "2146af86a8d15f7f2d43b69e9b7657a049d0026ce1b9eaa01f3f52068a33686c",
+ "notes": "Po v130: vejir Prazske silnejsi oblouk + tmavsi kostky/spary, Riegrova spawn na bode Panoramax fotky (6729,31518) yaw 26.3, prujezd mezibod osy (3507,-10353) 20 km/h, Milinska dlazdena plocha misto zelenych pasu. Auto nedotceno, depends_on retez, screenshoty v131 vc. krizovatka/mesto."
 }
