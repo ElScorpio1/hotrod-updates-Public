@@ -1,69 +1,69 @@
 {
-  "version": "model-217-pribram-v164-dilene",
-  "package_url": "https://muse.ai/files/1557945014064465/1938857960614524/tkqih4vkuznh8ttr4oqipl8c/tasks.json.part-00",
-  "package_sha256": "671e102e7cbcd4f89447946a5cc88d69916ee45d427a1536a09d7da1ff00052a",
-  "sha256": "671e102e7cbcd4f89447946a5cc88d69916ee45d427a1536a09d7da1ff00052a",
-  "package_size": 999975303,
+  "version": "model-218-pribram-v165-dilene",
+  "package_url": "https://muse.ai/files/1557945014064465/2240307073534103/21i0bg4ht5r2p17eiv51cicc/tasks.json.part-00",
+  "package_sha256": "553840d0cc0f61ae5c9835a9fa287fbc26f368882c200bd0843c316857777874",
+  "sha256": "553840d0cc0f61ae5c9835a9fa287fbc26f368882c200bd0843c316857777874",
+  "package_size": 999975923,
   "package_parts": [
     {
-      "url": "https://muse.ai/files/1557945014064465/1938857960614524/tkqih4vkuznh8ttr4oqipl8c/tasks.json.part-00",
-      "sha256": "0c3c244034de810a5ecf2a839b811d1a79d326cd0b686a43fa11d23cfe6b27d0",
+      "url": "https://muse.ai/files/1557945014064465/2240307073534103/21i0bg4ht5r2p17eiv51cicc/tasks.json.part-00",
+      "sha256": "3e6a07db3c2181796c37975a2dee9525befdb82c544043cabde8f3a593748835",
       "size": 90000000
     },
     {
-      "url": "https://muse.ai/files/1557945014064465/1908908317201276/vgnav5chmafytjqrkveft8hq/tasks.json.part-01",
-      "sha256": "b04ea81b711b5e168e9849642fc8e02ea73026aac0f59f83e5290e5c95343ad2",
+      "url": "https://muse.ai/files/1557945014064465/2293110381607682/0dpp8uvpkuy4nmnxlxw5y7dx/tasks.json.part-01",
+      "sha256": "63ba7c078268d8161945353ad734089d75146a27a93ccb0eaf15ae399431f86b",
       "size": 90000000
     },
     {
-      "url": "https://muse.ai/files/1557945014064465/1799036851192034/vuza1lyfyoo9jd3u02d23b22/tasks.json.part-02",
-      "sha256": "9c5005aec87922a4aed8a13bc3a355ecb3c0a9e8c2d35253e95772a787e6553f",
+      "url": "https://muse.ai/files/1557945014064465/1597348385771751/973xlgsir6pdmn3b9izoxun0/tasks.json.part-02",
+      "sha256": "40d6fa403b8095a8c68227aee4e06c8949ddd55d4f7d23b7568e4e8d6a73de18",
       "size": 90000000
     },
     {
-      "url": "https://muse.ai/files/1557945014064465/1215482497708223/cfhkboagud0ppb4hgz5fymt5/tasks.json.part-03",
-      "sha256": "de1e630a61e06af41925aae32c4ab8ab00552c3532385528af691187ceb03cbc",
+      "url": "https://muse.ai/files/1557945014064465/1772587154431885/pwbmhvbc459adqeqts3f3oge/tasks.json.part-03",
+      "sha256": "5294d3d42abce80da722b24bb6dcf62d5d249c0cf78d1041ebdc11e37a78ce1c",
       "size": 90000000
     },
     {
-      "url": "https://muse.ai/files/1557945014064465/1181741431113414/59codnpd8iedg8fu63xul1r7/tasks.json.part-04",
-      "sha256": "b70cb91daf90cc121b3d335a84109f8811324ded1e97966fe127a9d1c0a7b4a3",
+      "url": "https://muse.ai/files/1557945014064465/2600401767111990/kb3llmpsmh5mps35sk9i3lcn/tasks.json.part-04",
+      "sha256": "95d7f35889f425b54f95da87474c294515580ccb72894b079220bdd74564ee32",
       "size": 90000000
     },
     {
-      "url": "https://muse.ai/files/1557945014064465/1183973960795075/dmjm3nlc7ngasnbhknx3ysrt/tasks.json.part-05",
-      "sha256": "d23fcd638980f3eac52bac5ccb34c04302f1010e1e4521ed8c532ad0b7c50dd1",
+      "url": "https://muse.ai/files/1557945014064465/1742805564217997/r8s32oa6y251zmu02dq9ne8t/tasks.json.part-05",
+      "sha256": "627c6cfef9af174e18cffe10b45f1ea9f1795894447c04ed493ef052419697d2",
       "size": 90000000
     },
     {
-      "url": "https://muse.ai/files/1557945014064465/1719384199554395/0rxfw8psnwkdskko055g53sx/tasks.json.part-06",
-      "sha256": "98c8d4342601642e59720a520c9b73aa3a413f49242be66eb748502ed46c826f",
+      "url": "https://muse.ai/files/1557945014064465/1145162681852349/ikounsawx3y4vddrvieb0jzw/tasks.json.part-06",
+      "sha256": "e077b88a44913539b9738dd5393b87b689d1df0ad6e7c399e2b92274a03a6342",
       "size": 90000000
     },
     {
-      "url": "https://muse.ai/files/1557945014064465/1979472896371315/f4pwqg2r2kaqyjxukki1arq3/tasks.json.part-07",
-      "sha256": "51ebe3dbeb236ed26d3f06ca936946cbf5049aa96b8bb7e5857a66fed1c8c75b",
+      "url": "https://muse.ai/files/1557945014064465/30401478752874798/8mk8w86mxwhjfai9kguuh5qz/tasks.json.part-07",
+      "sha256": "672e6d0017c0074323e9b785cf4a2d5a3b8279d1b0da626026693e547ebd9491",
       "size": 90000000
     },
     {
-      "url": "https://muse.ai/files/1557945014064465/1208425264909706/iul4bsg4odwgpsmtpqnziwvf/tasks.json.part-08",
-      "sha256": "402b2349e56b74ddb47dface77c881a8e3d43b5b9dc7772474b983d32a8ff55e",
+      "url": "https://muse.ai/files/1557945014064465/4600710993577861/7v6ugshuxb4ap6cmcl0fuvtn/tasks.json.part-08",
+      "sha256": "abc5a3c6558f603000615957e18d3be1a45fbbd3c3958d2cb98bf6272b402f1b",
       "size": 90000000
     },
     {
-      "url": "https://muse.ai/files/1557945014064465/2648943722233785/jzheslmqpj2l3t2oh1l6ua8h/tasks.json.part-09",
-      "sha256": "1aece9a0047a0abadfad606723a593623b160638cfd69c6456b1e865d9f019d2",
+      "url": "https://muse.ai/files/1557945014064465/4557403644516583/34ijl59t7y90ycbivz30dmut/tasks.json.part-09",
+      "sha256": "8de2df248d715e3260e09c6cfa1bff82172675249d72600ccaef6182aa1360c1",
       "size": 90000000
     },
     {
-      "url": "https://muse.ai/files/1557945014064465/1496799535733319/vpxew7ww7fj0d3mb16s3lyy1/tasks.json.part-10",
-      "sha256": "2caef1ede536b71c6ee03687899a83a9f82e0d829880b52bf9bf701f327ffba5",
+      "url": "https://muse.ai/files/1557945014064465/1508719084794737/y2w7t07i6qqsjmaq612mkt0f/tasks.json.part-10",
+      "sha256": "f9936b82e5c56b3255f3eb5c0449ed0a3219b25a82900f2fb094d1fe47786396",
       "size": 90000000
     },
     {
-      "url": "https://muse.ai/files/1557945014064465/1706420407819338/j7gn9z42gcfeimi9me7b82be/tasks.json.part-11",
-      "sha256": "8666e9acb067464e9567572832074554e8bb0cd804f501d7e507685c66bcbf83",
-      "size": 9975303
+      "url": "https://muse.ai/files/1557945014064465/1554195383231352/h82bzhako7cfry8wadgt8a00/tasks.json.part-11",
+      "sha256": "3f893021791bda69052c7f24040d61a3e62febaff8c53f9df6ecfe03611428a3",
+      "size": 9975923
     }
   ],
   "agent_script": {
@@ -72,5 +72,5 @@
     "version": "v110-tsv-csv",
     "version_number": 110
   },
-  "notes": "Model-217 v164: 136 cedule strecha vyloha BALANC81, Prazska cedule vejir, mesto DMR steny teren ortofoto, RUIAN 109 adres. Cela Pribram Google jen overeni fasad OSM/CUZK/RUIAN. Auto nedotceno. 999975303 B."
+  "notes": "Model-218 v165: ortofoto clamp, cedule 136, tisky, BALANC, Prazska mirror glyphu. Auto nedotceno. 999975923 B."
 }
