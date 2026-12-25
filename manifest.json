@@ -1,69 +1,69 @@
 {
- "version": "model-200-pribram-v147-dilene",
+ "version": "model-201-pribram-v148-dilene",
  "package_url": "https://muse.ai/files/1557945014064465/1952180212829934/o9bviv7lzre1uuapolaf9dfg/tasks.json",
- "package_sha256": "9345a600f91b78a1ec4ad32d257b67b0b8bd0f5c49ce782c3924a59c0e6d46b0",
- "sha256": "9345a600f91b78a1ec4ad32d257b67b0b8bd0f5c49ce782c3924a59c0e6d46b0",
- "package_size": 999975687,
+ "package_sha256": "d6e55c603080c9cb1b3f844984686821b11e070ca17bb700b3b73a40ea614515",
+ "sha256": "d6e55c603080c9cb1b3f844984686821b11e070ca17bb700b3b73a40ea614515",
+ "package_size": 999050033,
  "package_parts": [
   {
-   "url": "https://muse.ai/files/1557945014064465/1680075940477569/p66oh85lfd2sivcr3nf7kgo1/tasks.json.part-00",
-   "sha256": "7984f24e5744defbb9b7267fcc2da477234d0215999592207d90d3681cf1709b",
+   "url": "https://muse.ai/files/1557945014064465/1349690493955276/6ceo1pge755s1rl3n1x49t7q/tasks.json.part-00",
+   "sha256": "65fc602e2b725d158436d1dd233e19bd6488b8a4ba55c53abff0e6d3b892f54a",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2094962087842229/iy527k58wwughgicd2pcbg46/tasks.json.part-01",
-   "sha256": "1ddc3e1191e0f6579b24778af3559592c5d8b89c65e382830ce8e7f376484326",
+   "url": "https://muse.ai/files/1557945014064465/1812832653153251/d109gxg9kjqnxzjzbp8byx6a/tasks.json.part-01",
+   "sha256": "af774cfc261b38e01154e420cc0a9076f34c9670fcf59edb535a8156e3bc1474",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1069248712863838/xa09fqgzojca799bwuej9nb1/tasks.json.part-02",
-   "sha256": "5a7a001dda6cffa5b962b2cc5d440e80dfeb6c23b30acb3d9712e46779522b92",
+   "url": "https://muse.ai/files/1557945014064465/1723478709370583/j77y2s2wzq8oorvetd7xkebo/tasks.json.part-02",
+   "sha256": "4c80fadf04fe2c6ce457bc9da07733d41ad94131852a6485b83ae73f56ab5ba3",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/3396673647200380/62q973o1xul33ey4943yiczn/tasks.json.part-03",
-   "sha256": "907951edc78657105fa11ea2206296e8d443dc9346e9066fd72c480c56f20926",
+   "url": "https://muse.ai/files/1557945014064465/1116016261497675/cm57yfeqfpi0204bpesxynk1/tasks.json.part-03",
+   "sha256": "081dd7af03fe2ca3adb171ac8a49652bef0bd1b9a93c12a51fd81600243224b8",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1203773122164883/h4eekygxx99rsdmq4dlm2cpa/tasks.json.part-04",
-   "sha256": "c4d2cef312101d124bc301979e40d3b7bb1f4f5f02dab43f225cf1914b267037",
+   "url": "https://muse.ai/files/1557945014064465/2263608494511139/xifztgzu1dpo5o6lhjp1o02t/tasks.json.part-04",
+   "sha256": "9b1f0a46bc65607b6be00f2d653cfa5f8a993ec04407a1375736091c4f8e9037",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1176678874909783/nnyrajklvdf2bya2xvm9kgqs/tasks.json.part-05",
-   "sha256": "55edfc75b489cffcf84c7655cd3c27b53611ae344a19e744237ddd15f68dc56a",
+   "url": "https://muse.ai/files/1557945014064465/1508900487857780/lm006c6yi9sfribk5h6rnq9q/tasks.json.part-05",
+   "sha256": "3ab01b7faeccf5aaebb0593f99dbd9c78f9e5be963c262acfe0b66080986f716",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1738150017757707/8scbr4xx8dqtrb3yd7gbfzuk/tasks.json.part-06",
-   "sha256": "3e13c7d567ca2f2771e0f09a34b81df1b0560fed9951d668cf27d678151858e3",
+   "url": "https://muse.ai/files/1557945014064465/1762445221967253/fhj2wmmmzzleaebl8rvc3isg/tasks.json.part-06",
+   "sha256": "77502ff0fcaa15bbba0ae7a9227cc531a0b7ae5cf8d7811f880d324bd507172c",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2157850528157158/po29uv9pdiikc3uj5rp3bt4o/tasks.json.part-07",
-   "sha256": "1b70f3ef76f38db2d8478b2c8fab5ee5c41a12d326d5afed647630ee20ecc112",
+   "url": "https://muse.ai/files/1557945014064465/2085887972028779/kl84y5vrzta9yzdf0d9b636q/tasks.json.part-07",
+   "sha256": "f118d1ab1b4edeec2f004fb745fa9b084333410d9d17066cc8b2b2004577d66d",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1203597098837720/kwdngs6lbciipoanq5xj2w9o/tasks.json.part-08",
-   "sha256": "4e4d05784e14b09408be6ca74addb55dde4d8fb6c02ae2d181b9392d43706622",
+   "url": "https://muse.ai/files/1557945014064465/3062120637500927/vf3d4n6h9klcedcp4a862ktz/tasks.json.part-08",
+   "sha256": "bbfb6c0b8b232161e5a10729fb22401f0c603d07015f5004c0af1629d2268b43",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1838649361594800/ndf9fg82nf39cz5bykz7eib5/tasks.json.part-09",
-   "sha256": "941fa4e93bd55bcf8c1d118038ba432aaaf00f449f211d8f57b58fa4bfda23eb",
+   "url": "https://muse.ai/files/1557945014064465/1658101803025725/kq4mcu8xa6lf29meb95un692/tasks.json.part-09",
+   "sha256": "ab2db5524c0b58ae181d2844f25483211893ac7df4cef51608ef3b2b1a9b5bb6",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1159667730216415/7k77vqh6dkpzfiohbhm9ir4v/tasks.json.part-10",
-   "sha256": "7644284ecdeb42b3c804cc3a94fb0b893285e41078b8f17bc855c62e2b805fbb",
+   "url": "https://muse.ai/files/1557945014064465/1746214463888953/v78d9af5h8j3qp2mozvisqj2/tasks.json.part-10",
+   "sha256": "f9d9212416c5e267f35c1f1ca70c22b5c88e0e3521d696cd3260ebb7742a706c",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1486326130377090/dqh8uuemm2ifq9kd4oxv0soz/tasks.json.part-11",
-   "sha256": "93144335a9592f70e21f9d80d6d7a2465092ab1f650c2b8231662d658a44215e",
-   "size": 9975687
+   "url": "https://muse.ai/files/1557945014064465/1709701473864157/b6selr78b4aoy77fnhnv2sf8/tasks.json.part-11",
+   "sha256": "c5e845f4022a532055f884feeb07a1d7d69632f007e50eb7d66bc269f80906a4",
+   "size": 9050033
   }
  ],
  "agent_script": {
@@ -72,5 +72,5 @@
   "version": "v110-tsv-csv",
   "version_number": 110
  },
- "notes": "Model-200 v147 dilene: PBR graf zpet na v145 tvar (Ao/Disp/Metal samplery pryc, Rough linear white) proti cernym fasadam/sachovnici v146, Cobble070 bez makra, Panoramax 148 novych fotek ulic. Celek 999975687 B. Auto nedotceno."
+ "notes": "Model-201 v148 dilene: Rozmitalska 136 detailne vlastni geometrie podle popisu (okrova, niky, dvoukridle dvere, sambrany/rimsy, sokl, plot+branka, lososovy soused), Panoramax 154 novych fotek ulic. Celek 999050033 B. Auto nedotceno."
 }
