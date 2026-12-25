@@ -1,69 +1,69 @@
 {
- "version": "model-199-pribram-v146-dilene-v110",
+ "version": "model-199-pribram-v146b-dilene",
  "package_url": "https://muse.ai/files/1557945014064465/1952180212829934/o9bviv7lzre1uuapolaf9dfg/tasks.json",
- "package_sha256": "f52fcf70d17266cbfe1da9bccdf98a465343a8982bfe9667471d944e1c8070f7",
- "sha256": "f52fcf70d17266cbfe1da9bccdf98a465343a8982bfe9667471d944e1c8070f7",
- "package_size": 999979795,
+ "package_sha256": "b789a685fe1f94a7b9e151e28f48d2b847a0b315332d71f711d6286659d9c1f0",
+ "sha256": "b789a685fe1f94a7b9e151e28f48d2b847a0b315332d71f711d6286659d9c1f0",
+ "package_size": 999979954,
  "package_parts": [
   {
-   "url": "https://muse.ai/files/1557945014064465/1029035573617546/6w8mskwer0t087yuqkczd3qg/tasks.json.part-00",
-   "sha256": "3a4877a24b09f05a7e9bd52dfa790c1ab397f458809392f13bb735d0cd501024",
+   "url": "https://muse.ai/files/1557945014064465/1698846581731966/6hf1p3csaic080uy4pcu66pe/tasks.json.part-00",
+   "sha256": "598ab18bf6873334b596de17c6a2e4d1e3239d1a81a6a41f3d0e86c791c72493",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1164836559667152/1a7jj9mpndjjrt7izrfjg2km/tasks.json.part-01",
-   "sha256": "1dae0d25e5d3ffc7c186b3be0918fc290b5a94b7bec5509024ea62e14c07599b",
+   "url": "https://muse.ai/files/1557945014064465/1976640486633412/y72v41zux6tej8hdihnu1k7a/tasks.json.part-01",
+   "sha256": "3754a8ab4fc8322ac8f5f3ca0da73a724aaf431a6fe4950efbcf99164ffd0f1a",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1162464473322493/hkmufc0y2q8hkb4y6ro28zxu/tasks.json.part-02",
-   "sha256": "a3d4498e7d67c8401df7eeb4ab55a3b186abc2a1f9a376845c5845d1bddc7238",
+   "url": "https://muse.ai/files/1557945014064465/2064276167580877/a4za5bvshrlm8ecg9poz6571/tasks.json.part-02",
+   "sha256": "05cae1c37b5b34514cbce9c4eb9da9f996696797e170a02c60b6670982eb448e",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1606883361204885/ti9enlu5m378zrqprk3ixjf5/tasks.json.part-03",
-   "sha256": "8d9a5a15ca61bd61d911b69de30f165b2ce0b68aaa09f262f7ed25dc142ad89b",
+   "url": "https://muse.ai/files/1557945014064465/1458712246334087/cdatkaujzy8kfiikicp2lhgc/tasks.json.part-03",
+   "sha256": "825366bbdff3d83f2fdb17ea92e380e2a504b194f78bf185e655fa5314493cec",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1538560921524251/p9z3r2oeueo3puj5c7eyruzu/tasks.json.part-04",
-   "sha256": "ad667de30ab4389ff8b5d6a47dca44a90e9306eef137df5ab11580efca78d808",
+   "url": "https://muse.ai/files/1557945014064465/1165335729600036/29nddn13y0poivv5aiuzslz8/tasks.json.part-04",
+   "sha256": "bce7f2eac2db076ca1f983308e3e54982f79acdd71022d84d5868a097d0301ca",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1536303118376958/vc29pry5xg0ppadl46uxf939/tasks.json.part-05",
-   "sha256": "951d931c0a11d4a081924e15b25f98274a6ff542d195338b3336249ab035803a",
+   "url": "https://muse.ai/files/1557945014064465/1476760374093134/ej59k17nivp0jhu7dane67ww/tasks.json.part-05",
+   "sha256": "0347fba2edaeea2ec04b18492a2afc6f9d0d5f021c94582ec882756dc486c602",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1862060661579112/tpbm0aaa7ehqlrdqs601ncut/tasks.json.part-06",
-   "sha256": "e1cedd74a8d633604c5cea6241331c69346e36ffa6dbb97126e39e86af653889",
+   "url": "https://muse.ai/files/1557945014064465/2635064750293551/qz4bv2nvvp3gjk8oo2dluicl/tasks.json.part-06",
+   "sha256": "642988cfac194b6b81b12c00f19aa3bf175c83c8746c90098ad834345440417f",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2768732216893709/29o8wsiv2cmdi6be24gvyp89/tasks.json.part-07",
-   "sha256": "39138d2af3307c9faef964d0bab42de8399240ae3235697ea54bc22ac344f61e",
+   "url": "https://muse.ai/files/1557945014064465/1146903701676341/6o5ar4d8hm8pf17zq09hijtt/tasks.json.part-07",
+   "sha256": "2164088dc6487016a9273d307c4c85d6ed12c8f7cc691123402371046ddeebbd",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1870717027466417/84mdhyzvb689yei24xut68uf/tasks.json.part-08",
-   "sha256": "41d3dc057b04d6942f4c952bd7fc93d4e41382da3ab80bcf704eb55dc70c97e4",
+   "url": "https://muse.ai/files/1557945014064465/2595857310827005/9jddqgj9yybq74y6b7dbaviq/tasks.json.part-08",
+   "sha256": "1984ebbf0fcbc175d49528e51f37f68cdd3f57e19c42613a75cc82c77fff545a",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1193075046872778/ipugu51zlw1hdyjg7jj2weeh/tasks.json.part-09",
-   "sha256": "17ab5fdd253dd16827977df26f3472c1d531c922f09c52d218c7a693aa0aede4",
+   "url": "https://muse.ai/files/1557945014064465/2418117228940860/sjkopeu43ozh4beodmikhwcr/tasks.json.part-09",
+   "sha256": "28aa405c4bd60a71f2e534271953a942206fb91978536870b8c2c5e8297b492d",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1177546448305708/h9vpbwv11mmqnvykswvbfh1o/tasks.json.part-10",
-   "sha256": "213fac0ea91b3cf726b2d4ae511295874155adb0d7d4732f8aca11f3feeb0427",
+   "url": "https://muse.ai/files/1557945014064465/2354808088699478/ukh9jhfgi25yz5yxnum3k7wh/tasks.json.part-10",
+   "sha256": "4de0b4b37c6390e60e389d434c2ad354d080355d84e79f69fb88d360ffdb2ec9",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1179047274864872/mwz1saf504cxbm2he8y87eic/tasks.json.part-11",
-   "sha256": "2dd3a4c437475ab1555a902112b9f226ab8cb5d97e8964aadb783d200f0f384e",
-   "size": 9979795
+   "url": "https://muse.ai/files/1557945014064465/1720729266394329/rw6h4hqa1p59zkkl075oe897/tasks.json.part-11",
+   "sha256": "f0643fb7f3624e3bc7859ea8e19efa69724670076a2159c3c539faf52f50fdbd",
+   "size": 9979954
   }
  ],
  "agent_script": {
@@ -72,5 +72,5 @@
   "version": "v110-tsv-csv",
   "version_number": 110
  },
- "notes": "Model-199 v146 dilene doruceni Jan povolil 25.12. 12 casti po 90 MB, celek 999979795 B sha256 overi agent v109. package_url je dosavadni model-198 jen pro prechod v108->v109. Auto nedotceno. Oprava: zapis-1 selhal na .tsv (nepovolena pripona), agent v110 povoluje .tsv/.csv, po restartu znovu zpracuje nedokoncene ukoly z inbox."
+ "notes": "Model-199 v146b dilene: oprava compile C2065 MetalT v BuildPaint (chybel TexParam), zapis-1b. Celek 999979954 B. Auto nedotceno."
 }
