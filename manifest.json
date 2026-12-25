@@ -1,13 +1,13 @@
 {
- "version": "model-195-pribram-v142-cela-prazska-301-ulic-hd",
- "package_url": "https://muse.ai/files/1557945014064465/1411450897595897/kjwxp00f9my0l7l36jck9ic6/tasks.json",
- "package_sha256": "d2784d77abefdfda52088b85c0f714e35da3037b6447dc4b3906a7ea92211bbc",
- "sha256": "d2784d77abefdfda52088b85c0f714e35da3037b6447dc4b3906a7ea92211bbc",
+ "version": "model-196-pribram-v143-cela-prazska-301-ulic-hd",
+ "package_url": "https://muse.ai/files/1557945014064465/1159801116855775/6xqrwi830opwsv8543qd58cb/tasks.json",
+ "package_sha256": "2045aa1b2fb7ac69e773a94b8b1919eb8ae22b3c5bcd6df735b8c2be31fcf1d3",
+ "sha256": "2045aa1b2fb7ac69e773a94b8b1919eb8ae22b3c5bcd6df735b8c2be31fcf1d3",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-195 v142 HD: cela Prazska 293m dum od domu (zapad16+vychod22, log), screenshoty zacatek/stred/konec/zpet/shora bez HUD, 301/301 ulic (Modrinova proposed doplnena), Rozmitalska/Jinecka/Plzenska. tasks.json 98225150 B = 98,2 MB. Auto nedotceno."
+ "notes": "Model-196 v143 HD oprava compile v142 (komentar spolkl carku): cela Prazska 293m, screenshoty zacatek/stred/konec/zpet/shora bez HUD, 301/301 ulic, Rozmitalska. tasks.json 98225150 B = 98,2 MB. Auto nedotceno."
 }
