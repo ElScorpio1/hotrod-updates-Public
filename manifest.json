@@ -1,13 +1,13 @@
 {
- "version": "model-181-pribram-v133",
- "package_url": "https://muse.ai/files/1557945014064465/1853032675951257/uspromohbkyju5ho0ktwu0tr/tasks.json",
- "package_sha256": "1d9928259d2f692136c166541f61f09ac4ace967aab94764fb188fac26d6fe87",
- "sha256": "1d9928259d2f692136c166541f61f09ac4ace967aab94764fb188fac26d6fe87",
+ "version": "model-182-pribram-v133",
+ "package_url": "https://muse.ai/files/1557945014064465/1720736339718175/a0dcg0y20l2zb2u3rfvqcs77/tasks.json",
+ "package_sha256": "af5e47db378ec3fe6222996559fcaea570be60149eb78b2cd885300caa91c4d2",
+ "sha256": "af5e47db378ec3fe6222996559fcaea570be60149eb78b2cd885300caa91c4d2",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-181 v133: 54,1 MB, oprava compile chyby C2065 TF_AnisotropicLinear z model-180 (TF_Trilinear), jinak stejny obsah. Auto nedotceno."
+ "notes": "Model-182 v133: 54,1 MB, oprava cernych fasad z model-181 (obracene normaly procedurani geometrie ven, skylight 1.4, fill 0.7, emissive podlaha 0.50, shadow bias 1.5), jinak stejny obsah. Auto nedotceno."
 }
