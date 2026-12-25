@@ -1,13 +1,13 @@
 {
- "version": "model-191-pribram-v138-prazska",
- "package_url": "https://muse.ai/files/1557945014064465/1150734661213376/dgvzxm8a3pcs04vtc8fq8j2l/tasks.json",
- "package_sha256": "eb75ac09d2d349d806a7360777223662d7e497dbeb6a73138a43c9a37bd1c2d5",
- "sha256": "eb75ac09d2d349d806a7360777223662d7e497dbeb6a73138a43c9a37bd1c2d5",
+ "version": "model-192-pribram-v139-prazska",
+ "package_url": "https://muse.ai/files/1557945014064465/1718286466620242/y1xdwpmh7ui2sqacy6ajk0dr/tasks.json",
+ "package_sha256": "09b6238021e8095f5da305d97d1c094c3c086b70d7365b4b9765be145f82b4ca",
+ "sha256": "09b6238021e8095f5da305d97d1c094c3c086b70d7365b4b9765be145f82b4ca",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-178/agent.py",
   "sha256": "d6331e6adee2e019fceb57a0bdf4f9cff383bf67817e03cfbf76eecd03df6fa9",
   "version": "v106-jeden-balicek",
   "version_number": 106
  },
- "notes": "Model-191 v138 Prazska dum od domu: tasks.json 97957808 B = 98,0 MB. Stin svetlejsi/uzsi, tlumene zbozi, hvezda mezi okny, vejir kontrast, spawn bliz R1. Auto nedotceno."
+ "notes": "Model-192 v139 Prazska: oprava compile v138 C2143 strednik, vejir/stin v geometrii, souvisly obrubnik, vylohy, diakritika, RIEKER, ocni kamera. tasks.json 97964279 B = 98,0 MB. Auto nedotceno."
 }
