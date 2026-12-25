@@ -4,10 +4,10 @@
  "package_sha256": "4fd21a7b13c46764fe372c2d50f45505ee62cc17386b1168a16f1416f2ee0f61",
  "sha256": "4fd21a7b13c46764fe372c2d50f45505ee62cc17386b1168a16f1416f2ee0f61",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v107/agent.py",
-  "sha256": "181bed7a9b35bd5bd118d87a43e0ae2f9ba4d262ec56dda10a405258c7a54569",
-  "version": "v107-limit-1gb",
-  "version_number": 107
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v108/agent.py",
+  "sha256": "e72919fe229b2e27796cd3e1d6f04d20ef8f1c802577d39671aef7bdb7ff9c60",
+  "version": "v108-limit-1000mb",
+  "version_number": 108
  },
- "notes": "Model-198 v145 HD: Rozmitalska 136 zluty dvoupodlazni dum vlastni geometrie (niky, hnedy pas, sokl, plot, lososovy soused), kamera z pohledu 49.68230,13.98860; oprava kamer cele Prazske na osu. tasks.json 98230400 B = 98,2 MB. Auto nedotceno. Agent v107-limit-1gb (MAX_FILE_BYTES 1 GiB). Ping manifest agent-v107-ping docasne prepsal model-198, timto obnoven."
+ "notes": "Model-198 v145 HD: Rozmitalska 136 zluty dvoupodlazni dum vlastni geometrie (niky, hnedy pas, sokl, plot, lososovy soused), kamera z pohledu 49.68230,13.98860; oprava kamer cele Prazske na osu. tasks.json 98230400 B = 98,2 MB. Auto nedotceno. Agent v107-limit-1gb (MAX_FILE_BYTES 1 GiB). Ping manifest agent-v107-ping docasne prepsal model-198, timto obnoven. Agent v108-limit-1000mb: MAX_FILE_BYTES presne 1000 MB = 1000000000 B (Jan upresnil), balicek 2000 MB streamovane, zapis 4000 MB."
 }
