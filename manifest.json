@@ -1,7 +1,7 @@
 {
- "version": "model-175-pribram-prazska-v129b",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-175/tasks.json",
- "package_sha256": "01e7b93ed813b7c2a4ff66d4a911014f1cbc01fd06111f8d07cf7e7833b69cbf",
- "sha256": "01e7b93ed813b7c2a4ff66d4a911014f1cbc01fd06111f8d07cf7e7833b69cbf",
- "notes": "Oprava model-174: chybejici depends_on, agent pustil zapis/compile/run paralelne a screenshot mel razitko v128 (stary build). Ted retez ping->zapis->compile->screenshoty postupne, nove nazvy v129b. Kod stejny jako 174, auto nedotceno."
+ "version": "model-176-pribram-v130",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-176/tasks.json",
+ "package_sha256": "b9d8461604e6e22f8750ff3f6e5ab47ee18a31671d7a7cf5c1da28c2096559be",
+ "sha256": "b9d8461604e6e22f8750ff3f6e5ab47ee18a31671d7a7cf5c1da28c2096559be",
+ "notes": "Navazujici po v129b: kostky bez sachovnice, Milinska smer jako fotka + stredova cara/parkovaci pruhy, Riegrova spawn mimo teren, prujezd waypoint na ose Prazske. Auto nedotceno, depends_on retez."
 }
