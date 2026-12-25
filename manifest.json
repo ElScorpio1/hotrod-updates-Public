@@ -1,13 +1,13 @@
 {
- "version": "model-172-agent-v104-limit-16mb",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-172/tasks.json",
- "package_sha256": "04b39702635c6ec24da20704047bfce8cba651774010b3f613fd445b4aa66bed",
- "sha256": "04b39702635c6ec24da20704047bfce8cba651774010b3f613fd445b4aa66bed",
+ "version": "model-173-agent-v105-limit-100mb",
+ "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-173/tasks.json",
+ "package_sha256": "3febcbf8dff0a64878a4e6a2e591fa69089dad3684051fffb83f16879b70fc45",
+ "sha256": "3febcbf8dff0a64878a4e6a2e591fa69089dad3684051fffb83f16879b70fc45",
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-172/agent.py",
-  "sha256": "ef1711e68880dcfa75b5364869552be9d80a6a8b136f459f63bd2d2b3c4bb3e1",
-  "version": "v104-limit-16mb",
-  "version_number": 104
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/model-173/agent.py",
+  "sha256": "7454a1802fa9984bfa7721ff3175c8534b97b6449ecb151061a6180df7a6b9c7",
+  "version": "v105-limit-100mb",
+  "version_number": 105
  },
- "notes": "Jan 25.12.2026: zmen limit 2 MB v agentovi. Agent v104: max 16 MB na soubor, 64 MB na ukol, ping hlasi limit. Hra zustava v128 z model-171."
+ "notes": "Jan 25.12.2026: dej tam aspon 100mb. Agent v105: max 100 MB na soubor, 400 MB na ukol, balicek 512 MB, ping hlasi limit. Hra zustava v128."
 }
