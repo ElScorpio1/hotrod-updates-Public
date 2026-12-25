@@ -1,69 +1,69 @@
 {
- "version": "model-210-pribram-v157-dilene",
- "package_url": "https://muse.ai/files/1557945014064465/1952180212829934/o9bviv7lzre1uuapolaf9dfg/tasks.json",
- "package_sha256": "48697816817b638f3313aeb389d87f5f6de185027e295ceb138bf03a89c5710b",
- "sha256": "48697816817b638f3313aeb389d87f5f6de185027e295ceb138bf03a89c5710b",
- "package_size": 999978331,
+ "version": "model-211-pribram-v158-dilene",
+ "package_url": "https://muse.ai/files/1557945014064465/1191380816846930/rl7o1kdkp5fl3cb7ey71lgti/tasks.json.part-00",
+ "package_sha256": "9176113e748d2e7a78612be1ec6238e520a22858bce88bf08c3cdc00de68f71b",
+ "sha256": "9176113e748d2e7a78612be1ec6238e520a22858bce88bf08c3cdc00de68f71b",
+ "package_size": 999967741,
  "package_parts": [
   {
-   "url": "https://muse.ai/files/1557945014064465/1688319599706806/che9m8izo0zkpqxwd4ayb6r2/tasks.json.part-00",
-   "sha256": "bcbc20ccc6ba5c86fb6106c3e195b811910ce3ab0e1fe00fa788574ec95f4dec",
+   "url": "https://muse.ai/files/1557945014064465/1191380816846930/rl7o1kdkp5fl3cb7ey71lgti/tasks.json.part-00",
+   "sha256": "95256f1c53d7bda930ea52c04bd045d030990364a39fd399d0d35ccc84630072",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1172020458906594/ga6luss68ptw082g7a0bde2d/tasks.json.part-01",
-   "sha256": "9fc3ac5907470d91c7ffd68cd6d847c45103fcd2dce86a20aef1600d7627a00c",
+   "url": "https://muse.ai/files/1557945014064465/4483327391977584/foqqg6zbuvh5qx2rmwhno00q/tasks.json.part-01",
+   "sha256": "9cd63bd02739d4450450b71a76a9a5bf83fcdab56276c0fe3eda09f74e8c37b8",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1496006612702327/i1px8v11w64hnvpv49k8lxci/tasks.json.part-02",
-   "sha256": "e61086bdffc1981d33fab1ae98fb0249ab592a22663e0c15c2ee5243c887627b",
+   "url": "https://muse.ai/files/1557945014064465/1014443251313241/ppvlzxcg7qvgv7fdcg8291cc/tasks.json.part-02",
+   "sha256": "aa90898a6a34973515982b5b22b89355c8a7cae069c42eaab073c4e9a5fc8f8c",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1189233043552805/z367upejcprij6f8p9nqyrkx/tasks.json.part-03",
-   "sha256": "57005ddd2522cb7d704e18b7011cbbd9a2aaa636cbbef04ad729aa9c8a3f37dd",
+   "url": "https://muse.ai/files/1557945014064465/1570607541575621/gfhebt2y9ri364iflektnyh1/tasks.json.part-03",
+   "sha256": "8f61522b2ec53f43c0e95a7a92de8dc57c748bbd011defb998b92fbc434ddc9e",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1677820976623006/s9vnjm2zgd2tct1xijz46yc6/tasks.json.part-04",
-   "sha256": "a15603fcb6fc6c9df18f295f1f2922051163b11255c649bd82bb318fc4dfa05e",
+   "url": "https://muse.ai/files/1557945014064465/2094116484592887/u1f4b7wr9ouu7zbur55pwo7i/tasks.json.part-04",
+   "sha256": "160f5b1902ee7f35131b3b58554932bbd6b0eeed379cd104b52ba5b7c6c03d5b",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1426400129358335/m7ts213wchv912e9lcqd0rsf/tasks.json.part-05",
-   "sha256": "fe03bb1c318c78b6f71b089cfbab53f3a9a1c88243982a7e6940777b3b566a64",
+   "url": "https://muse.ai/files/1557945014064465/2208031560106168/if53tnh4zf5pkrlxvd23gaku/tasks.json.part-05",
+   "sha256": "819b04522eca12b57f756a4181c83a999bcbefe879afeb60ed232cbcd74defe2",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2151564125494413/80894jpra1y606iha6j8k4zh/tasks.json.part-06",
-   "sha256": "9304334623d411d9d765d509e7e6ff6f65f4a53efc1d3437f6a37a3c92a2cb51",
+   "url": "https://muse.ai/files/1557945014064465/4710830235822353/4lag3xf4o1vpfqawzdagohej/tasks.json.part-06",
+   "sha256": "1e33482ddba551b2dd554d0a42779b9aff3e9dc8e633853284aae32cdf848ca8",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1855324798704392/7nedkt7kk551xxa8io3m3n3n/tasks.json.part-07",
-   "sha256": "d94fcc6d910cfa792946011a3b823683b3f08eea649a3babf86f28c77ceb9038",
+   "url": "https://muse.ai/files/1557945014064465/1925769418840072/t866xmrepzghmsex53vke0j4/tasks.json.part-07",
+   "sha256": "0da25e62c805e1951337aaea9e78d3b2488dcee2f35076ed79f7c57ca23ac78a",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2170038423653657/zpi4w5cqtfdqlctb410arorp/tasks.json.part-08",
-   "sha256": "b305e2175ae449ce2ff85d2947b5d5ff0e7a28d7b254a8e55889113168997bac",
+   "url": "https://muse.ai/files/1557945014064465/1722239796162894/t0ni7gtt7hpsm3yqx4tcchdt/tasks.json.part-08",
+   "sha256": "e9e2351681d9e1981b41efc27bf876f02ca1fad91f54862550f7ad042ff1b7ee",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1647270159933051/k8j2c2l8gzw4gtfb3hngq04l/tasks.json.part-09",
-   "sha256": "747abd6a6d7fd02c79433603427d607cf37773a0d9f2d920b4632746f73e5946",
+   "url": "https://muse.ai/files/1557945014064465/1688267123316462/e2q59shzycajeawlgj1mjk3j/tasks.json.part-09",
+   "sha256": "9c66a5348e7bd67dc9c23201854c781efe11fbee9090979f8c96f72c8b600279",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/2826013381170205/3i0dbi0l9k66ht9v2t0yd4g4/tasks.json.part-10",
-   "sha256": "e27abc6f207bd562974d751b5048d92b003e2729dac3790236add74ca3d22f34",
+   "url": "https://muse.ai/files/1557945014064465/1155453857486028/wzzsycnwaj2d0sp2z065azc6/tasks.json.part-10",
+   "sha256": "207f6fa9aeb78d156df7d7c74f1b32db769e2e366c31f20194884f30abaf9482",
    "size": 90000000
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1221626790196814/l7hre9iqtlxt7go19j0nmniq/tasks.json.part-11",
-   "sha256": "74bb46174b874001f73ab4bf75d96467a2952716300c0bce4a8bf24c0413a954",
-   "size": 9978331
+   "url": "https://muse.ai/files/1557945014064465/1721125822792434/1jywmq11ozyrxfiv574whhch/tasks.json.part-11",
+   "sha256": "d35dc2ced78751c858a81c94d511b4b23c366eca1655661c681ab593cc519dd3",
+   "size": 9967741
   }
  ],
  "agent_script": {
@@ -72,5 +72,5 @@
   "version": "v110-tsv-csv",
   "version_number": 110
  },
- "notes": "Model-210 v157: 136 vychodni neutralni neovereno, zluty dum naproti cislo null, ulice screenshoty, DMR log. Auto nedotceno. Celek 999978331 B."
+ "notes": "Model-211 v158: 136 vychodni kremova obloukova cihelne prizemi garaz bily vikyr heading55, zluty dum naproti heading235 cislo null, kamera na fasadu, Prazska cela + ostatni ulice screenshoty, DMR kopce log. Auto nedotceno. Celek 999967741 B."
 }
