@@ -1,13 +1,76 @@
 {
- "version": "model-198-pribram-v145-rozmitalska136-zluty-dum-hd",
+ "version": "model-199-pribram-v146-dilene",
  "package_url": "https://muse.ai/files/1557945014064465/1952180212829934/o9bviv7lzre1uuapolaf9dfg/tasks.json",
- "package_sha256": "4fd21a7b13c46764fe372c2d50f45505ee62cc17386b1168a16f1416f2ee0f61",
- "sha256": "4fd21a7b13c46764fe372c2d50f45505ee62cc17386b1168a16f1416f2ee0f61",
+ "package_sha256": "f52fcf70d17266cbfe1da9bccdf98a465343a8982bfe9667471d944e1c8070f7",
+ "sha256": "f52fcf70d17266cbfe1da9bccdf98a465343a8982bfe9667471d944e1c8070f7",
+ "package_size": 999979795,
+ "package_parts": [
+  {
+   "url": "https://muse.ai/files/1557945014064465/1029035573617546/6w8mskwer0t087yuqkczd3qg/tasks.json.part-00",
+   "sha256": "3a4877a24b09f05a7e9bd52dfa790c1ab397f458809392f13bb735d0cd501024",
+   "size": 90000000
+  },
+  {
+   "url": "https://muse.ai/files/1557945014064465/1164836559667152/1a7jj9mpndjjrt7izrfjg2km/tasks.json.part-01",
+   "sha256": "1dae0d25e5d3ffc7c186b3be0918fc290b5a94b7bec5509024ea62e14c07599b",
+   "size": 90000000
+  },
+  {
+   "url": "https://muse.ai/files/1557945014064465/1162464473322493/hkmufc0y2q8hkb4y6ro28zxu/tasks.json.part-02",
+   "sha256": "a3d4498e7d67c8401df7eeb4ab55a3b186abc2a1f9a376845c5845d1bddc7238",
+   "size": 90000000
+  },
+  {
+   "url": "https://muse.ai/files/1557945014064465/1606883361204885/ti9enlu5m378zrqprk3ixjf5/tasks.json.part-03",
+   "sha256": "8d9a5a15ca61bd61d911b69de30f165b2ce0b68aaa09f262f7ed25dc142ad89b",
+   "size": 90000000
+  },
+  {
+   "url": "https://muse.ai/files/1557945014064465/1538560921524251/p9z3r2oeueo3puj5c7eyruzu/tasks.json.part-04",
+   "sha256": "ad667de30ab4389ff8b5d6a47dca44a90e9306eef137df5ab11580efca78d808",
+   "size": 90000000
+  },
+  {
+   "url": "https://muse.ai/files/1557945014064465/1536303118376958/vc29pry5xg0ppadl46uxf939/tasks.json.part-05",
+   "sha256": "951d931c0a11d4a081924e15b25f98274a6ff542d195338b3336249ab035803a",
+   "size": 90000000
+  },
+  {
+   "url": "https://muse.ai/files/1557945014064465/1862060661579112/tpbm0aaa7ehqlrdqs601ncut/tasks.json.part-06",
+   "sha256": "e1cedd74a8d633604c5cea6241331c69346e36ffa6dbb97126e39e86af653889",
+   "size": 90000000
+  },
+  {
+   "url": "https://muse.ai/files/1557945014064465/2768732216893709/29o8wsiv2cmdi6be24gvyp89/tasks.json.part-07",
+   "sha256": "39138d2af3307c9faef964d0bab42de8399240ae3235697ea54bc22ac344f61e",
+   "size": 90000000
+  },
+  {
+   "url": "https://muse.ai/files/1557945014064465/1870717027466417/84mdhyzvb689yei24xut68uf/tasks.json.part-08",
+   "sha256": "41d3dc057b04d6942f4c952bd7fc93d4e41382da3ab80bcf704eb55dc70c97e4",
+   "size": 90000000
+  },
+  {
+   "url": "https://muse.ai/files/1557945014064465/1193075046872778/ipugu51zlw1hdyjg7jj2weeh/tasks.json.part-09",
+   "sha256": "17ab5fdd253dd16827977df26f3472c1d531c922f09c52d218c7a693aa0aede4",
+   "size": 90000000
+  },
+  {
+   "url": "https://muse.ai/files/1557945014064465/1177546448305708/h9vpbwv11mmqnvykswvbfh1o/tasks.json.part-10",
+   "sha256": "213fac0ea91b3cf726b2d4ae511295874155adb0d7d4732f8aca11f3feeb0427",
+   "size": 90000000
+  },
+  {
+   "url": "https://muse.ai/files/1557945014064465/1179047274864872/mwz1saf504cxbm2he8y87eic/tasks.json.part-11",
+   "sha256": "2dd3a4c437475ab1555a902112b9f226ab8cb5d97e8964aadb783d200f0f384e",
+   "size": 9979795
+  }
+ ],
  "agent_script": {
-  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v108/agent.py",
-  "sha256": "e72919fe229b2e27796cd3e1d6f04d20ef8f1c802577d39671aef7bdb7ff9c60",
-  "version": "v108-limit-1000mb",
-  "version_number": 108
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v109/agent.py",
+  "sha256": "436e919a8aa11e722f37da8c331517bc3933160ac95dac88fd63e8b269d33a9a",
+  "version": "v109-package-parts",
+  "version_number": 109
  },
- "notes": "Model-198 v145 HD: Rozmitalska 136 zluty dvoupodlazni dum vlastni geometrie (niky, hnedy pas, sokl, plot, lososovy soused), kamera z pohledu 49.68230,13.98860; oprava kamer cele Prazske na osu. tasks.json 98230400 B = 98,2 MB. Auto nedotceno. Agent v107-limit-1gb (MAX_FILE_BYTES 1 GiB). Ping manifest agent-v107-ping docasne prepsal model-198, timto obnoven. Agent v108-limit-1000mb: MAX_FILE_BYTES presne 1000 MB = 1000000000 B (Jan upresnil), balicek 2000 MB streamovane, zapis 4000 MB."
+ "notes": "Model-199 v146 dilene doruceni Jan povolil 25.12. 12 casti po 90 MB, celek 999979795 B sha256 overi agent v109. package_url je dosavadni model-198 jen pro prechod v108->v109. Auto nedotceno."
 }
