@@ -1,13 +1,13 @@
 {
- "version": "agent-v107-ping",
- "package_url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v107-ping/tasks.json",
- "package_sha256": "dd9cf90f29b19d9c503bb61db17e15da032e0994226f94d066fd08af4c9ff312",
- "sha256": "dd9cf90f29b19d9c503bb61db17e15da032e0994226f94d066fd08af4c9ff312",
+ "version": "model-198-pribram-v145-rozmitalska136-zluty-dum-hd",
+ "package_url": "https://muse.ai/files/1557945014064465/1952180212829934/o9bviv7lzre1uuapolaf9dfg/tasks.json",
+ "package_sha256": "4fd21a7b13c46764fe372c2d50f45505ee62cc17386b1168a16f1416f2ee0f61",
+ "sha256": "4fd21a7b13c46764fe372c2d50f45505ee62cc17386b1168a16f1416f2ee0f61",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v107/agent.py",
   "sha256": "181bed7a9b35bd5bd118d87a43e0ae2f9ba4d262ec56dda10a405258c7a54569",
   "version": "v107-limit-1gb",
   "version_number": 107
  },
- "notes": "Jen ping pro overeni agenta v107-limit-1gb (MAX_FILE_BYTES 1 GiB = 1073741824 B) po dokonceni model-197 v144. Zadna zmena hry ani auta."
+ "notes": "Model-198 v145 HD: Rozmitalska 136 zluty dvoupodlazni dum vlastni geometrie (niky, hnedy pas, sokl, plot, lososovy soused), kamera z pohledu 49.68230,13.98860; oprava kamer cele Prazske na osu. tasks.json 98230400 B = 98,2 MB. Auto nedotceno. Agent v107-limit-1gb (MAX_FILE_BYTES 1 GiB). Ping manifest agent-v107-ping docasne prepsal model-198, timto obnoven."
 }
