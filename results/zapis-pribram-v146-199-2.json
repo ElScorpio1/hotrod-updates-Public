@@ -1,0 +1,251 @@
+{
+  "id": "zapis-pribram-v146-199-2",
+  "type": "write_files",
+  "started_at": "2026-12-25T06:04:39+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_048.txt",
+        "bytes": 3852228,
+        "sha256": "e161ff2a13a3be32"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_046.txt",
+        "bytes": 3688788,
+        "sha256": "502e547b81ec0db0"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_044.txt",
+        "bytes": 3675488,
+        "sha256": "9cce2772ec90d6ba"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_148.txt",
+        "bytes": 3986032,
+        "sha256": "3c26a48154f1e173"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_164.txt",
+        "bytes": 3961884,
+        "sha256": "f9542534c0ad6a18"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_176.txt",
+        "bytes": 4087924,
+        "sha256": "12b58067eb10d9ae"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_085.txt",
+        "bytes": 3992548,
+        "sha256": "5915413005b5ee55"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_101.txt",
+        "bytes": 4159728,
+        "sha256": "30522fd868910a9d"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_113.txt",
+        "bytes": 4034988,
+        "sha256": "5ce6c13e71eed8f7"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_118.txt",
+        "bytes": 3748912,
+        "sha256": "75e2c0e5a2cb043e"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_242.txt",
+        "bytes": 4025196,
+        "sha256": "18a67fe213de0b90"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_191.txt",
+        "bytes": 3980992,
+        "sha256": "6987de6d7ac1df71"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_073.txt",
+        "bytes": 3806300,
+        "sha256": "3993c8229899fe54"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_081.txt",
+        "bytes": 3654764,
+        "sha256": "cca93554494079c9"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_111.txt",
+        "bytes": 4397780,
+        "sha256": "64274aec5c4f8971"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_116.txt",
+        "bytes": 4224380,
+        "sha256": "eaa4aa80dff103b1"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_084.txt",
+        "bytes": 4054988,
+        "sha256": "d6d9f497c264191c"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_119.txt",
+        "bytes": 4506928,
+        "sha256": "a596f334bf96c43d"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_091.txt",
+        "bytes": 3781556,
+        "sha256": "69873965667b12d7"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_136.txt",
+        "bytes": 4290612,
+        "sha256": "c0970eab5c0ea3a8"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_122.txt",
+        "bytes": 3734648,
+        "sha256": "24836381d1590f28"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_138.txt",
+        "bytes": 3621008,
+        "sha256": "b4a104f160b22b3a"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_185.txt",
+        "bytes": 4995520,
+        "sha256": "bcc9cc93d0abbafd"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_183.txt",
+        "bytes": 5017120,
+        "sha256": "9261683eabb37e84"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_195.txt",
+        "bytes": 4385380,
+        "sha256": "b1eae174087daec2"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_186.txt",
+        "bytes": 4152988,
+        "sha256": "c21dc6fcc580fb0d"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_192.txt",
+        "bytes": 4341504,
+        "sha256": "145a873432999d1c"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_213.txt",
+        "bytes": 4587204,
+        "sha256": "413d170dc8f4c949"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_220.txt",
+        "bytes": 5363116,
+        "sha256": "1efc8c4949cd521a"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_218.txt",
+        "bytes": 4035628,
+        "sha256": "b7e8c79d0739f704"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_224.txt",
+        "bytes": 4458604,
+        "sha256": "355f2f0a87cde8bf"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_230.txt",
+        "bytes": 4694652,
+        "sha256": "4260ad77df192ffc"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_014.txt",
+        "bytes": 4859844,
+        "sha256": "45a353efdf843160"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_234.txt",
+        "bytes": 4240664,
+        "sha256": "f4989b8cbc331880"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_249.txt",
+        "bytes": 4143356,
+        "sha256": "2b055621ac8d907f"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_413.txt",
+        "bytes": 4177196,
+        "sha256": "c39736a1e2bf4e7c"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_414.txt",
+        "bytes": 4124924,
+        "sha256": "bfd98a5dbe282e56"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_416.txt",
+        "bytes": 4302452,
+        "sha256": "e4f8957d02b0b86f"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_322.txt",
+        "bytes": 4365348,
+        "sha256": "e68bcec47c8bb26e"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_324.txt",
+        "bytes": 4398012,
+        "sha256": "ac15e908f923a543"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_326.txt",
+        "bytes": 4541936,
+        "sha256": "0015527ea8a18269"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_327.txt",
+        "bytes": 4152788,
+        "sha256": "fb1edf80511dcf3b"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_329.txt",
+        "bytes": 4154512,
+        "sha256": "62bc21e08d5abd4d"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_331.txt",
+        "bytes": 4328780,
+        "sha256": "aba43966ddf2b997"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_332.txt",
+        "bytes": 4169328,
+        "sha256": "0f8c71b025d4f523"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_335.txt",
+        "bytes": 4615224,
+        "sha256": "37c6631e80fcf3fa"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_336.txt",
+        "bytes": 4409508,
+        "sha256": "bc6ef4c95dac7c8b"
+      },
+      {
+        "path": "Source/HotRod/Data/Panoramax/P_291.txt",
+        "bytes": 4976216,
+        "sha256": "348b1beb5790fb15"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-25T06:04:39+00:00"
+}
