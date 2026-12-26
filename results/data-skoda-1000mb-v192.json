@@ -1,0 +1,196 @@
+{
+  "id": "data-skoda-1000mb-v192",
+  "type": "write_files",
+  "started_at": "2026-12-26T02:45:02+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Content/Skoda1000MB/HD/lak-azur-albedo-4096.jpg.b64.txt",
+        "bytes": 4396284,
+        "sha256": "fc0b99eefe81aef6"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/sedadla-vinyl-seda-albedo-4096.jpg.b64.txt",
+        "bytes": 2373416,
+        "sha256": "87144e10b4d2eb6a"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/palubka-albedo-4096.jpg.b64.txt",
+        "bytes": 2082808,
+        "sha256": "d9dc96dd690bd0c5"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/tapecirunk-dveri-albedo-4096.jpg.b64.txt",
+        "bytes": 2182264,
+        "sha256": "52a90d9e424b475c"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/stropnice-albedo-4096.jpg.b64.txt",
+        "bytes": 2428840,
+        "sha256": "b5810dc9968b4443"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/koberec-albedo-4096.jpg.b64.txt",
+        "bytes": 8751372,
+        "sha256": "a2800c4a2451394d"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/pneu-dezen-albedo-4096.jpg.b64.txt",
+        "bytes": 1879100,
+        "sha256": "fc95714c8f9504ba"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/pneu-bok-albedo-4096.jpg.b64.txt",
+        "bytes": 2033028,
+        "sha256": "745b072b98e5504e"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/bily-prstenec-albedo-4096.jpg.b64.txt",
+        "bytes": 1600392,
+        "sha256": "a9449bcffa596396"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/poklice-chrom-albedo-4096.jpg.b64.txt",
+        "bytes": 1726316,
+        "sha256": "14673ef2e6efb012"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/chrom-listy-albedo-4096.jpg.b64.txt",
+        "bytes": 3498184,
+        "sha256": "32148db4b13c01c5"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/sklo-celne-albedo-4096.jpg.b64.txt",
+        "bytes": 1103528,
+        "sha256": "03a90d218e8d9636"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/svetlomet-cocka-albedo-4096.jpg.b64.txt",
+        "bytes": 1836144,
+        "sha256": "b3f94e15c4200266"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/zadni-svetlo-cervena-albedo-4096.jpg.b64.txt",
+        "bytes": 2068520,
+        "sha256": "795f0610297f3853"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/blinkr-oranzova-albedo-4096.jpg.b64.txt",
+        "bytes": 1999684,
+        "sha256": "3787660d4bdff0b7"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/mrizka-chrom-albedo-4096.jpg.b64.txt",
+        "bytes": 1889356,
+        "sha256": "b109fe1af61160b0"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/tesneni-guma-albedo-4096.jpg.b64.txt",
+        "bytes": 2100712,
+        "sha256": "1c6c9041ce975ea7"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/volant-bakelit-albedo-4096.jpg.b64.txt",
+        "bytes": 1856536,
+        "sha256": "4bc8e4d9c57afd7b"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/budiky-cifernik-albedo-4096.jpg.b64.txt",
+        "bytes": 1523716,
+        "sha256": "21cd88450a37715e"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/motorovy-prostor-albedo-4096.jpg.b64.txt",
+        "bytes": 5779212,
+        "sha256": "a8a8b8132fed489b"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/sedadla-vinyl-seda-roughness-4096.jpg.b64.txt",
+        "bytes": 2728764,
+        "sha256": "3233609dd4b6c216"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/palubka-roughness-4096.jpg.b64.txt",
+        "bytes": 2377416,
+        "sha256": "0fbf45bd66fbea4f"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/tapecirunk-dveri-roughness-4096.jpg.b64.txt",
+        "bytes": 2493068,
+        "sha256": "d72f72006acceb3d"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/stropnice-roughness-4096.jpg.b64.txt",
+        "bytes": 2728024,
+        "sha256": "ac840aa76d672307"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/pneu-dezen-roughness-4096.jpg.b64.txt",
+        "bytes": 1458260,
+        "sha256": "3228b4f7addbc3d6"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/pneu-bok-roughness-4096.jpg.b64.txt",
+        "bytes": 2184168,
+        "sha256": "f7a367b12e152817"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/bily-prstenec-roughness-4096.jpg.b64.txt",
+        "bytes": 1852600,
+        "sha256": "85e19c534f9b575b"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/poklice-chrom-roughness-4096.jpg.b64.txt",
+        "bytes": 1916724,
+        "sha256": "9e7ef4ed78fcf0bf"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/sklo-celne-roughness-4096.jpg.b64.txt",
+        "bytes": 1332700,
+        "sha256": "32412512f494dee1"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/svetlomet-cocka-roughness-4096.jpg.b64.txt",
+        "bytes": 2058136,
+        "sha256": "d6ccc8bcbf47eff9"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/zadni-svetlo-cervena-roughness-4096.jpg.b64.txt",
+        "bytes": 2310640,
+        "sha256": "fc229a9fc72c2f94"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/blinkr-oranzova-roughness-4096.jpg.b64.txt",
+        "bytes": 2241244,
+        "sha256": "00bd0655fcc3b32b"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/mrizka-chrom-roughness-4096.jpg.b64.txt",
+        "bytes": 2053840,
+        "sha256": "08ac1610d9186014"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/tesneni-guma-roughness-4096.jpg.b64.txt",
+        "bytes": 2359100,
+        "sha256": "247d6eae25198f10"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/volant-bakelit-roughness-4096.jpg.b64.txt",
+        "bytes": 2133644,
+        "sha256": "89babb57382db091"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/budiky-cifernik-roughness-4096.jpg.b64.txt",
+        "bytes": 1817648,
+        "sha256": "3f67da6c14dd95ea"
+      },
+      {
+        "path": "Content/Skoda1000MB/HD/sedadla-vinyl-seda-normal-4096.jpg.b64.txt",
+        "bytes": 7609080,
+        "sha256": "e62984983cc5126c"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-26T02:45:02+00:00"
+}
