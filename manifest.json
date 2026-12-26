@@ -1,9 +1,9 @@
 {
- "version": "model-235-skoda-1000mb-v182-dilene",
- "notes": "pribram nedotcena, jen Skoda 1000 MB HD zapojeni, oprava manifest sha256 v181 STOP",
- "package_size": 94911435,
- "package_sha256": "9012c1ae11e9d5bf882d13e5d90abfad0285e87b31fdd69cb4d91d322d2f6b99",
- "sha256": "9012c1ae11e9d5bf882d13e5d90abfad0285e87b31fdd69cb4d91d322d2f6b99",
+ "version": "model-236-skoda-1000mb-v184-dilene",
+ "notes": "pribram nedotcena, jen Skoda 1000 MB screenshot trigger skoda-1000mb garaz 1000 MB ne 120L, razitko v184",
+ "package_size": 95153163,
+ "package_sha256": "368b358013ca97f8d79ff426e031bc7a9f60a278cb997776eff16aba6d8d0124",
+ "sha256": "368b358013ca97f8d79ff426e031bc7a9f60a278cb997776eff16aba6d8d0124",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v111/agent.py",
   "sha256": "b307c4daac6596ffb5f70c7765f082467391437952dfc4b877e4e26e28c01e15",
@@ -12,14 +12,14 @@
  },
  "package_parts": [
   {
-   "url": "https://muse.ai/files/1557945014064465/1126570713759648/3d3y2qj4jdyufy4xqn0c38mr/tasks.json.part-00",
+   "url": "https://muse.ai/files/1557945014064465/1929349461578585/cgm88feg9p7bn0jj29vkaax8/tasks.json.part-00",
    "size": 48000000,
-   "sha256": "b1b9f8dc7cfc4ac2281ac6b405135b7733690ceaa114c113b74479a8e5ea7bd7"
+   "sha256": "b103cc30fb2f589e6c529440955ac86a97b1a1a0fc17a67ced55b53625c7ef7d"
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1203643518903111/wmfb2xjcku5vfixuam0x6y3b/tasks.json.part-01",
-   "size": 46911435,
-   "sha256": "519a8ee7cb8c12d0ea996190c0a148186a1d4f413b81dcdd8546cd6343975ae6"
+   "url": "https://muse.ai/files/1557945014064465/1225856799968452/5mlvpymyx521ztk8269dg1ju/tasks.json.part-01",
+   "size": 47153163,
+   "sha256": "569a985901f36c946c42d8e613d28fc1bd24c3bf251cb7777cd1a3a605f6fb10"
   }
  ]
 }
