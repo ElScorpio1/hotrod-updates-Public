@@ -1,9 +1,9 @@
 {
- "version": "model-241-skoda-1000mb-v189-dilene",
+ "version": "model-242-skoda-1000mb-v190-dilene",
  "notes": "pribram nedotcena, jen Skoda 1000 MB vsechny detaily interier",
- "package_size": 95158132,
- "package_sha256": "b565647a623420687b7c155d2746d510c9ad5394c8b4b89ebddfe32e988c1db7",
- "sha256": "b565647a623420687b7c155d2746d510c9ad5394c8b4b89ebddfe32e988c1db7",
+ "package_size": 95161962,
+ "package_sha256": "3f73f7dcc95970e5912ffd61eb89ea126ac9504a6b8a7925e1a5e1895207fb21",
+ "sha256": "3f73f7dcc95970e5912ffd61eb89ea126ac9504a6b8a7925e1a5e1895207fb21",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v111/agent.py",
   "sha256": "b307c4daac6596ffb5f70c7765f082467391437952dfc4b877e4e26e28c01e15",
@@ -12,14 +12,14 @@
  },
  "package_parts": [
   {
-   "url": "https://muse.ai/files/1557945014064465/2114864885836424/rhdoyep8ps1f1v9cjfhlaalb/tasks.json.part-00",
+   "url": "https://muse.ai/files/1557945014064465/1360646882826609/9in3raowjf0h9ki1d3gx57g6/tasks.json.part-00",
    "size": 48000000,
-   "sha256": "f59140af01ae07d032851026083c50bd59b60f145bf4447bfaff7a6685f3a97d"
+   "sha256": "03fc4017652f3cacf7e3da2261ef61b968f0b707a8254f5ace0725464d0b687a"
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/3111584689173907/kh5ghitx453vq7lzribplxj0/tasks.json.part-01",
-   "size": 47158132,
-   "sha256": "0514e53ed7bff6c99044c7369fb94d2fed5b9c0c944e5c6811287f918728fcb2"
+   "url": "https://muse.ai/files/1557945014064465/1145789144926349/kszs1myjs9ryabwwr9jlzwgv/tasks.json.part-01",
+   "size": 47161962,
+   "sha256": "f2d8e6489f2b8a1ed2b73e5d9ead0122eb6e2fdf25583fb60eed17d0a6c07123"
   }
  ]
 }
