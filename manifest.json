@@ -1,88 +1,24 @@
 {
-  "version": "model-229-pribram-v176-dilene",
-  "package_url": "https://muse.ai/files/1557945014064465/1811557006595688/yh9mitbzi41ezs52g6ud8rx6/tasks.json.part-00",
-  "package_sha256": "030f62113ee7c78723885e61b304fe86eed168b7424fe8320067e351434ec438",
-  "sha256": "030f62113ee7c78723885e61b304fe86eed168b7424fe8320067e351434ec438",
-  "package_size": 999978878,
-  "package_parts": [
-    {
-      "url": "https://muse.ai/files/1557945014064465/1811557006595688/yh9mitbzi41ezs52g6ud8rx6/tasks.json.part-00",
-      "sha256": "3613d168aa8d29a17a01b779eb4916d55f4f7d97c496c9498f08a1c55551a2f0",
-      "size": 90000000,
-      "expires_at": "2026-12-27T23:51:39+00:00"
-    },
-    {
-      "url": "https://muse.ai/files/1557945014064465/2674662996315626/xdsze6hchqbv20emsqj2rh6m/tasks.json.part-01",
-      "sha256": "18ebf2c2ba73cca98218ef9cba985e4bae2cfe4b697a2311317b09b9654f233c",
-      "size": 90000000,
-      "expires_at": "2026-12-27T23:51:50+00:00"
-    },
-    {
-      "url": "https://muse.ai/files/1557945014064465/1018157037617751/wwtpmlnhi58cr287gck1mzc9/tasks.json.part-02",
-      "sha256": "a55a2178622ddde245d670f8d90eb41bbf8dc8efc358aba8b62125fb69e395dd",
-      "size": 90000000,
-      "expires_at": "2026-12-27T23:52:05+00:00"
-    },
-    {
-      "url": "https://muse.ai/files/1557945014064465/5214309918841443/l8kt42nd3fslzbqlj1h9jxys/tasks.json.part-03",
-      "sha256": "68c3d62cd900e6c199d44cdbccf83881b4012d53ea4e9b8279cb5e8cab1f0a27",
-      "size": 90000000,
-      "expires_at": "2026-12-27T23:52:17+00:00"
-    },
-    {
-      "url": "https://muse.ai/files/1557945014064465/29598317429821196/lx377xtpo4bcng6etlnpmxc9/tasks.json.part-04",
-      "sha256": "77a5019c3449290f34349b0d34a7b1b3cf630bb71daf409bcd8905c0adf1ac5f",
-      "size": 90000000,
-      "expires_at": "2026-12-27T23:52:29+00:00"
-    },
-    {
-      "url": "https://muse.ai/files/1557945014064465/1166901242988995/m8ocm52c1fttwi3n1br65pr1/tasks.json.part-05",
-      "sha256": "422e99e42ba4893535ad67c702889acbc2665f195c29da3666361af5f6e7ef56",
-      "size": 90000000,
-      "expires_at": "2026-12-27T23:52:40+00:00"
-    },
-    {
-      "url": "https://muse.ai/files/1557945014064465/1203259012097545/2bjk4o76x6wji8afegzqzxgm/tasks.json.part-06",
-      "sha256": "2965afb8dde20b762466c4097f7882c472049d19b71c9ff2b34aadc50abe400b",
-      "size": 90000000,
-      "expires_at": "2026-12-27T23:52:53+00:00"
-    },
-    {
-      "url": "https://muse.ai/files/1557945014064465/1191436780250052/w4283teycq5as95dahqh7hsv/tasks.json.part-07",
-      "sha256": "b5f5c8d9aae1a3af018a73b06599d6f5781038f0c44877325376af8702e63e0e",
-      "size": 90000000,
-      "expires_at": "2026-12-27T23:53:06+00:00"
-    },
-    {
-      "url": "https://muse.ai/files/1557945014064465/3045642922477135/3rv2mip1a245acmcpe3ij2x4/tasks.json.part-08",
-      "sha256": "b196bef67ae14a8251c9ade018eb59f92297b6626a0b2f8f7ef49a34161c2030",
-      "size": 90000000,
-      "expires_at": "2026-12-27T23:53:18+00:00"
-    },
-    {
-      "url": "https://muse.ai/files/1557945014064465/1885160436266184/vrl05slv4iifd6ugt6upu9io/tasks.json.part-09",
-      "sha256": "745c45f4a8e61929b6514e7b46d93d625ecb724834b4ca1ec99ca362ee8e2c60",
-      "size": 90000000,
-      "expires_at": "2026-12-27T23:53:30+00:00"
-    },
-    {
-      "url": "https://muse.ai/files/1557945014064465/1645416526847511/d03g5l2jmbwdkuob9rcw2mll/tasks.json.part-10",
-      "sha256": "49f83f79ee6e354f06438350b42c423d0c9356ac8753a6a81fc0be3231a83bae",
-      "size": 90000000,
-      "expires_at": "2026-12-27T23:53:42+00:00"
-    },
-    {
-      "url": "https://muse.ai/files/1557945014064465/1230385322763831/6s9r8ulc53k2qfhoxgp2nchd/tasks.json.part-11",
-      "sha256": "1003c7909fdfba33c42fa513ff765fc2c1e69a6a8495421472861990054f5b75",
-      "size": 9978878,
-      "expires_at": "2026-12-27T23:53:51+00:00"
-    }
-  ],
-  "agent_script": {
-    "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v111/agent.py",
-    "sha256": "b307c4daac6596ffb5f70c7765f082467391437952dfc4b877e4e26e28c01e15",
-    "version": "v111-vysledky-100mb",
-    "version_number": 111
+ "version": "model-234-skoda-1000mb-v181-dilene",
+ "notes": "pribram nedotcena, jen Skoda 1000 MB HD sada, Jan 2026-12-26 01:27/01:28 limit auta 5-100 MB",
+ "package_size": 94908398,
+ "package_sha256": "6bf6256344c56f5f5c71829822b9f2aeb500d29883fbab0c16c4d355c0946d49",
+ "agent_script": {
+  "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v111/agent.py",
+  "sha256": "b307c4daac6596ffb5f70c7765f082467391437952dfc4b877e4e26e28c01e15",
+  "version": "v111-vysledky-100mb",
+  "version_number": 111
+ },
+ "package_parts": [
+  {
+   "url": "https://muse.ai/files/1557945014064465/1185369294474887/d6rtfybikcisuenznpltr5mk/tasks.json.part-00",
+   "size": 48000000,
+   "sha256": "960596d36dc9e79d574b68ac4d27baeb8c9f82b7eb84f8db3207f5b0106bb768"
   },
-  "notes": "Model-229 v176 Pribram 136 Prazska TGM Milinska mesto, agent-v111 limit vysledku 100 MB. Auto nedotceno. 999978878 B."
+  {
+   "url": "https://muse.ai/files/1557945014064465/1860436218505079/opcp2gbmn2ybf1hrhpntu1ue/tasks.json.part-01",
+   "size": 46908398,
+   "sha256": "14b1bdcdf6d1c2a5dd7a8f5ca0159442ef967e04df5fba3f5b0d977d331c84e5"
+  }
+ ]
 }
