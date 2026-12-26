@@ -1,8 +1,9 @@
 {
- "version": "model-234-skoda-1000mb-v181-dilene",
- "notes": "pribram nedotcena, jen Skoda 1000 MB HD sada, Jan 2026-12-26 01:27/01:28 limit auta 5-100 MB",
- "package_size": 94908398,
- "package_sha256": "6bf6256344c56f5f5c71829822b9f2aeb500d29883fbab0c16c4d355c0946d49",
+ "version": "model-235-skoda-1000mb-v182-dilene",
+ "notes": "pribram nedotcena, jen Skoda 1000 MB HD zapojeni, oprava manifest sha256 v181 STOP",
+ "package_size": 94911435,
+ "package_sha256": "9012c1ae11e9d5bf882d13e5d90abfad0285e87b31fdd69cb4d91d322d2f6b99",
+ "sha256": "9012c1ae11e9d5bf882d13e5d90abfad0285e87b31fdd69cb4d91d322d2f6b99",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v111/agent.py",
   "sha256": "b307c4daac6596ffb5f70c7765f082467391437952dfc4b877e4e26e28c01e15",
@@ -11,14 +12,14 @@
  },
  "package_parts": [
   {
-   "url": "https://muse.ai/files/1557945014064465/1185369294474887/d6rtfybikcisuenznpltr5mk/tasks.json.part-00",
+   "url": "https://muse.ai/files/1557945014064465/1126570713759648/3d3y2qj4jdyufy4xqn0c38mr/tasks.json.part-00",
    "size": 48000000,
-   "sha256": "960596d36dc9e79d574b68ac4d27baeb8c9f82b7eb84f8db3207f5b0106bb768"
+   "sha256": "b1b9f8dc7cfc4ac2281ac6b405135b7733690ceaa114c113b74479a8e5ea7bd7"
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1860436218505079/opcp2gbmn2ybf1hrhpntu1ue/tasks.json.part-01",
-   "size": 46908398,
-   "sha256": "14b1bdcdf6d1c2a5dd7a8f5ca0159442ef967e04df5fba3f5b0d977d331c84e5"
+   "url": "https://muse.ai/files/1557945014064465/1203643518903111/wmfb2xjcku5vfixuam0x6y3b/tasks.json.part-01",
+   "size": 46911435,
+   "sha256": "519a8ee7cb8c12d0ea996190c0a148186a1d4f413b81dcdd8546cd6343975ae6"
   }
  ]
 }
