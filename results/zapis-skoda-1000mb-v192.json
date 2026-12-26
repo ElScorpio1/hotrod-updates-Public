@@ -1,0 +1,26 @@
+{
+  "id": "zapis-skoda-1000mb-v192",
+  "type": "write_files",
+  "started_at": "2026-12-26T02:44:28+00:00",
+  "output": {
+    "written": [
+      {
+        "path": "Source/HotRod/HotRodCarPawn.cpp",
+        "bytes": 153033,
+        "sha256": "f67e4b65580ac81c"
+      },
+      {
+        "path": "Source/HotRod/HotRodGameMode.cpp",
+        "bytes": 122061,
+        "sha256": "5e04f903206a1255"
+      },
+      {
+        "path": "Source/HotRod/HotRodHUD.cpp",
+        "bytes": 112894,
+        "sha256": "010e41562c2647be"
+      }
+    ]
+  },
+  "status": "ok",
+  "finished_at": "2026-12-26T02:44:28+00:00"
+}
