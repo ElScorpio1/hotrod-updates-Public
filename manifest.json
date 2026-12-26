@@ -1,9 +1,9 @@
 {
- "version": "model-237-skoda-1000mb-v185-dilene",
- "notes": "pribram nedotcena, jen Skoda 1000 MB kola poklice HUD razitko v185",
- "package_size": 95154688,
- "package_sha256": "00bf4277c05aa8b31bed2af9bf20ac51a09e2eb3132d728b54530de1a9955e37",
- "sha256": "00bf4277c05aa8b31bed2af9bf20ac51a09e2eb3132d728b54530de1a9955e37",
+ "version": "model-238-skoda-1000mb-v186-dilene",
+ "notes": "pribram nedotcena, jen Skoda 1000 MB interier kokpit razitko v186",
+ "package_size": 95155299,
+ "package_sha256": "834da9dab559705b780bc49da3f7a07fd18dfb7ad8c8cee6e1b1a1bb619750a1",
+ "sha256": "834da9dab559705b780bc49da3f7a07fd18dfb7ad8c8cee6e1b1a1bb619750a1",
  "agent_script": {
   "url": "https://raw.githubusercontent.com/ElScorpio1/hotrod-updates-Public/main/packages/agent-v111/agent.py",
   "sha256": "b307c4daac6596ffb5f70c7765f082467391437952dfc4b877e4e26e28c01e15",
@@ -12,14 +12,14 @@
  },
  "package_parts": [
   {
-   "url": "https://muse.ai/files/1557945014064465/1526821166181717/rbcqgj915myz6ejaz1d8i68z/tasks.json.part-00",
+   "url": "https://muse.ai/files/1557945014064465/1681829506743000/m38d4e6zdbhbzch8any0g436/tasks.json.part-00",
    "size": 48000000,
-   "sha256": "ddf36fc8485ac6d7852f72b48b7c2039932f1301095cfd5c471a687968e4f0a4"
+   "sha256": "dc0f74472152cfcaee4981259c39bf05d9257c830489cfcf6465546d9009cc55"
   },
   {
-   "url": "https://muse.ai/files/1557945014064465/1729233142189453/6fzxx0yp0jv8wlh2irvu4g1b/tasks.json.part-01",
-   "size": 47154688,
-   "sha256": "06b59d500600f87a51a63799f1ffc1e04c7b06400089e191bdab0b59959e7b32"
+   "url": "https://muse.ai/files/1557945014064465/1837210257587503/26v65cwp86dxzxjkk6drx2qy/tasks.json.part-01",
+   "size": 47155299,
+   "sha256": "06a5e29a6ef97be375e3dfe422f1631d4f1515035522381c3ca46fa0dbd43b56"
   }
  ]
 }
